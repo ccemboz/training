@@ -1,0 +1,28 @@
+{
+  "code": "1.2",
+  "name": "İki zamanlı motor",
+  "desc": "Pistonu hareket ettir, karışımın izini sür ve üç devirde egzoz dalgasının dönüşünü karşılaştır.",
+  "lead": "Krankı bir tur çevir. Pistonun üstünde ve altında neler olduğunu aynı anda izle.",
+  "image": "ders-1-2.webp",
+  "alt": "İki zamanlı motor kesitinde piston, transfer kanalı ve egzoz genleşme odası.",
+  "title": "İki strok, bir krank turu",
+  "paragraphs": [
+    "Piston yükselirken önce transfer, ardından egzoz penceresini kapatır. Silindirde kalan karışım sıkışır. Aynı anda karterin hacmi büyür. Basınç farkı yaprak valfi açınca karbüratörden kartere taze karışım girer.",
+    "Üst ölü noktadan hemen önce buji kıvılcım oluşturur. Yanma basıncı pistonu aşağı iter. Biyel bu kuvveti kranka iletir. Karterin hacmi küçülürken yaprak valf kapanır ve karışım ön sıkıştırmaya uğrar.",
+    "Önce egzoz penceresi açılır ve silindir basıncı düşer. Ardından karterdeki karışım transfer kanalından silindire yükselir. Taze karışımın yanmış gazları egzoza doğru süpürdüğü bu sırada bir miktar karışım da dışarı kaçabilir.",
+    "Genişleyen bölümden dönen düşük basınç dalgası gazların silindirden çıkışına yardımcı olur. Daralan koniden dönen yüksek basınç dalgası uygun anda gelirse egzoza kaçmış karışımın bir bölümünü silindire geri iter."
+  ],
+  "exercise": "Dönüş anını sabitle. 4.500, 7.500 ve 10.000 dev/dk arasında geçiş yaparak egzoz penceresini karşılaştır.",
+  "note": "Gaz akışı ve dalga süreleri örnek modele aittir.",
+  "sources": [
+    [
+      "Yamaha Motor · İki ve dört zamanlı motorlar",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/2st4st.html"
+    ],
+    [
+      "SAE 680469 · İki zamanlı motorlarda egzoz ayarı",
+      "https://saemobilus.sae.org/papers/investigation-tuning-exhaust-system-small-two-stroke-cycle-engines-680469"
+    ]
+  ],
+  "updatedAt": "2026-12-20T16:20:00Z"
+}

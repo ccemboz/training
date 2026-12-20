@@ -1,6 +1,19 @@
 {
-  "latest": "7.2",
+  "latest": "1.2",
   "lessons": [
+    {
+      "code": "1.2",
+      "name": "İki zamanlı motor",
+      "desc": "Pistonu hareket ettir, karışımın izini sür ve üç devirde egzoz dalgasının dönüşünü karşılaştır.",
+      "updatedAt": "2026-12-20T16:20:00Z",
+      "image": "ders-1-2.webp",
+      "alt": "İki zamanlı motor kesitinde piston, transfer kanalı ve egzoz genleşme odası.",
+      "chapter": "Motor",
+      "file": "ders-1-2-iki-zamanli-motor.html",
+      "model": true,
+      "json": "content/ders-1-2.json",
+      "search": "İki zamanlı motor Pistonu hareket ettir, karışımın izini sür ve üç devirde egzoz dalgasının dönüşünü karşılaştır. Krankı bir tur çevir. Pistonun üstünde ve altında neler olduğunu aynı anda izle. İki strok, bir krank turu Piston yükselirken önce transfer, ardından egzoz penceresini kapatır. Silindirde kalan karışım sıkışır. Aynı anda karterin hacmi büyür. Basınç farkı yaprak valfi açınca karbüratörden kartere taze karışım girer. Üst ölü noktadan hemen önce buji kıvılcım oluşturur. Yanma basıncı pistonu aşağı iter. Biyel bu kuvveti kranka iletir. Karterin hacmi küçülürken yaprak valf kapanır ve karışım ön sıkıştırmaya uğrar. Önce egzoz penceresi açılır ve silindir basıncı düşer. Ardından karterdeki karışım transfer kanalından silindire yükselir. Taze karışımın yanmış gazları egzoza doğru süpürdüğü bu sırada bir miktar karışım da dışarı kaçabilir. Genişleyen bölümden dönen düşük basınç dalgası gazların silindirden çıkışına yardımcı olur. Daralan koniden dönen yüksek basınç dalgası uygun anda gelirse egzoza kaçmış karışımın bir bölümünü silindire geri iter."
+    },
     {
       "code": "7.2",
       "name": "Ters (USD) ön amortisör",
