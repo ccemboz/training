@@ -2,7 +2,7 @@
   "name": "Ters (USD) ön amortisör",
   "lead": "Ön tekerlek tümsekten ve çukurdan geçerken aksı, şasiyi ve kartuş kesitini birlikte izle. Ön yükü, sıkışma ve geri açılma sönümlemesini ayrı ayrı değiştir.",
   "desc": "Tümsek ve çukur geçişinde valfleri izle. Ön yük ve sönümleme ayarlarını aynı yolda karşılaştır.",
-  "alt": "Motosikletin ön tekerleği ve çatal grubu.",
+  "alt": "Altın renkli dış boruları ve aks yuvalarıyla iki ters ön amortisör.",
   "title": "Tekerlek yükselirken çatal neden kısalır?",
   "paragraphs": [
     "Ön aks, tekerlekle birlikte yukarı hareket eder. Aksa bağlı krom iç borular, alt ve üst mesnetlerin tuttuğu dış borulara girer. Şasi de yükselir ama tekerlek kadar hızlı yükselmediğinde yay sıkışır ve enerji depolar.",
@@ -25,6 +25,6 @@
     ]
   ],
   "code": "7.2",
-  "image": "on-takim.webp",
-  "updatedAt": "2026-12-20T00:34:48Z"
+  "image": "ders-7-2.webp",
+  "updatedAt": "2026-12-20T11:29:19Z"
 }

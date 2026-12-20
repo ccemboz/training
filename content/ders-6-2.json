@@ -2,7 +2,7 @@
   "name": "Furş, kaster açısı ve trail",
   "lead": "Ön takımı yandan incele. Kaster açısı ve ofseti değiştirerek iki nokta arasındaki mesafeyi ölç.",
   "desc": "Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç.",
-  "alt": "Alt ve üst mesnetlere bağlı altın renkli ön amortisörler, ön teker ve fren diski.",
+  "alt": "Ön aksı, furş borusunu ve çatal açısını gösteren yandan ön takım görünümü.",
   "title": "Eksen zemini nerede keser?",
   "paragraphs": [
     "Direksiyon ekseni furştaki iki rulmanın merkezinden geçer. Kaster açısı (rake), bu eksenle düşey arasındaki açıdır. Modelde mavi kesikli çizgiyi zemine kadar takip et.",
@@ -17,6 +17,6 @@
     ]
   ],
   "code": "6.2",
-  "image": "on-takim.webp",
-  "updatedAt": "2026-12-20T00:00:00Z"
+  "image": "ders-6-2.webp",
+  "updatedAt": "2026-12-20T11:29:18Z"
 }
