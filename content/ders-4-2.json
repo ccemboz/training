@@ -1,0 +1,24 @@
+{
+  "code": "4.2",
+  "name": "Kaydırmalı debriyaj",
+  "desc": "Vites küçültürken rampaları izle. Standart ve kaydırmalı debriyajın disklerini yan yana karşılaştır.",
+  "lead": "Dördüncü vitesten üçüncüye geçtin. Yol hızın neredeyse aynı, ama motorun daha hızlı dönmesi gerekiyor. İki tarafın devri eşitlenene kadar debriyajda ne oluyor?",
+  "title": "Hangi taraf diğerini hızlandırıyor?",
+  "paragraphs": [
+    "Motor, birincil dişliler üzerinden debriyaj tasını döndürür. Balatalı disklerin dış kulakları tasa, çelik sacların iç dişleri göbeğe geçer. Yayların sıkıştırdığı bu paket, torku göbek üzerinden şanzıman giriş miline aktarır.",
+    "Vites küçülttükten sonra motor devri düşük kalırsa arka tekerlek, şanzıman üzerinden motoru hızlandırır. Torkun yönü değişir. Ters tork yeterince arttığında kaydırma rampası baskı plakasını disklerden uzaklaştırır.",
+    "Turuncu çizgiler balataları, mavi çizgiler sacları izler. Kayma sırasında araları açılır. Aralık sabit kaldığında diskler yeniden aynı hızda dönüyor demektir. Çizgiler farklı yerlerde kalabilir.",
+    "Gaz açıldığında ayrı bir rampa çifti, motor torkunun bir bölümünü diskleri sıkıştıran kuvvete dönüştürür. Bu destek, tasarımda daha düşük yay kuvveti kullanılmasına ve debriyaj manetinin hafiflemesine imkân verir."
+  ],
+  "image": "ders-4-2.webp",
+  "alt": "Kaydırmalı debriyajın kesitinde balatalar, çelik saclar, rampalar ve baskı yayları.",
+  "exercise": "4. vitesten 3. vitese geçerken motor devrini hedef devirle eşitle.",
+  "note": "Kuvvetler ve disk aralıkları temsili olarak gösterilmiştir.",
+  "sources": [
+    [
+      "Kawasaki · Assist & Slipper Clutch",
+      "https://www.kawasaki.com/en-us/research-tools/technology"
+    ]
+  ],
+  "updatedAt": "2026-12-20T19:55:00Z"
+}
