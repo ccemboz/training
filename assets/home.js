@@ -30,7 +30,8 @@
  watch.observe(curriculum);
 })();
 
-if(new URLSearchParams(location.search).get('ders')==='1.2'){
+const requestedLesson=new URLSearchParams(location.search).get('ders');
+if(['1.2','4.2'].includes(requestedLesson)){
  history.replaceState(null,'',location.pathname+'#dersler');
- if(Workshop.info.links['1.2']) Workshop.openLesson(Workshop.info.links['1.2']);
+ if(Workshop.info.links[requestedLesson]) Workshop.openLesson(Workshop.info.links[requestedLesson]);
 }
