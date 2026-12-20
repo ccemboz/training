@@ -50,6 +50,28 @@ jobs:
           git diff --exit-code -- content index.json
           mkdir -p _site
           cp -R assets content *.html index.json CNAME .nojekyll _site/
+      - name: Add Google Analytics to published HTML
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+
+          tag = """<!-- Google tag (gtag.js) -->
+          <script async src="https://www.googletagmanager.com/gtag/js?id=G-BY0GK7LW7C"></script>
+          <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-BY0GK7LW7C');
+          </script>"""
+          for page in sorted(Path("_site").rglob("*.html")):
+              html = page.read_text(encoding="utf-8")
+              if "G-BY0GK7LW7C" not in html:
+                  html = re.sub(r"(?i)<head\b[^>]*>", lambda m: m[0]+"\n"+tag+"\n", html, count=1)
+                  page.write_text(html, encoding="utf-8")
+              if html.count(tag) != 1 or html.count("G-BY0GK7LW7C") != 2:
+                  raise ValueError(f"Missing or duplicate Analytics tag in {page}")
+              print("Analytics verified:", page)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
