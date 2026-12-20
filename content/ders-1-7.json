@@ -1,0 +1,32 @@
+{
+  "code": "1.7",
+  "name": "Soğutma",
+  "desc": "Hava, yağ ve su soğutmayı karşılaştır. Termostatın açılışını ve fanın devreye girişini izle.",
+  "lead": "Motor ısısını nereye verir?",
+  "title": "Trafikte durunca fan hemen çalışır mı?",
+  "paragraphs": [
+    "Silindir kanatları havayla temas eden yüzeyi büyütür.",
+    "Motor yağı sıcak parçalardan aldığı ısıyı yağ soğutucusuna taşır.",
+    "Termostat radyatöre giden sıvı akışını düzenler. Fan, radyatörden geçen hava miktarını artırır.",
+    "Antifriz donma ve korozyona karşı koruma sağlar."
+  ],
+  "image": "ders-1-7.webp",
+  "alt": "Kesitte motor, soğutma sıvısı hortumları, radyatör ve fan.",
+  "exercise": "105. saniyede fanı devre dışı bırak ve silindir kapağı sıcaklığını karşılaştır.",
+  "note": "Sıcaklıklar temsili simülasyon değerleridir.",
+  "sources": [
+    [
+      "Yamaha",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/airWaterCooling.html"
+    ],
+    [
+      "MAHLE",
+      "https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/klima/mah-kompaktwissen-ec-fahrzeugkuehlung-en-screen.pdf#page=13"
+    ],
+    [
+      "Honda",
+      "https://cdn.powersports.honda.com/documentum/MWOM/ml.remawmom.2010_31mcs670_st1300-a.pdf#page=111"
+    ]
+  ],
+  "updatedAt": "2026-12-20T21:04:00Z"
+}

@@ -1,6 +1,19 @@
 {
-  "latest": "4.2",
+  "latest": "1.7",
   "lessons": [
+    {
+      "code": "1.7",
+      "name": "Soğutma",
+      "desc": "Hava, yağ ve su soğutmayı karşılaştır. Termostatın açılışını ve fanın devreye girişini izle.",
+      "updatedAt": "2026-12-20T21:04:00Z",
+      "image": "ders-1-7.webp",
+      "alt": "Kesitte motor, soğutma sıvısı hortumları, radyatör ve fan.",
+      "chapter": "Motor",
+      "file": "ders-1-7-sogutma.html",
+      "model": true,
+      "json": "content/ders-1-7.json",
+      "search": "Soğutma Hava, yağ ve su soğutmayı karşılaştır. Termostatın açılışını ve fanın devreye girişini izle. Motor ısısını nereye verir? Trafikte durunca fan hemen çalışır mı? Silindir kanatları havayla temas eden yüzeyi büyütür. Motor yağı sıcak parçalardan aldığı ısıyı yağ soğutucusuna taşır. Termostat radyatöre giden sıvı akışını düzenler. Fan, radyatörden geçen hava miktarını artırır. Antifriz donma ve korozyona karşı koruma sağlar."
+    },
     {
       "code": "4.2",
       "name": "Kaydırmalı debriyaj",
