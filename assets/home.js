@@ -29,3 +29,8 @@
  const watch=new IntersectionObserver(entries=>{for(const entry of entries){navLinks.forEach(l=>l.classList.toggle('active',l.dataset.nav===(entry.isIntersecting?'course':'home')));}}, {rootMargin:'0px 0px -35% 0px'});
  watch.observe(curriculum);
 })();
+
+if(new URLSearchParams(location.search).get('ders')==='1.2'){
+ history.replaceState(null,'',location.pathname+'#dersler');
+ if(Workshop.info.links['1.2']) Workshop.openLesson(Workshop.info.links['1.2']);
+}
