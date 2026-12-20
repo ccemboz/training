@@ -1,0 +1,6 @@
+[hidden]{display:none!important}
+#reading{display:flow-root;max-width:980px;line-height:1.7}
+#reading p,#reading h2{margin:1em 0}
+#reading img{position:relative;float:right;width:43%;height:auto;margin:0 0 1.4rem 2rem;border-radius:10px}
+#reading ul{padding-left:1rem;overflow-wrap:anywhere}
+@media(max-width:700px){#reading img{display:block;float:none;width:100%;margin:0 0 1rem}}

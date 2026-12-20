@@ -1,0 +1,26 @@
+{
+  "name": "Şasi tipleri",
+  "lead": "Aynı tekerlekler ve aynı motor üzerinde altı farklı taşıyıcı yapıyı karşılaştır.",
+  "desc": "Altı şasi tipinde kuvvetin furştan salıncak pivotuna nasıl taşındığını gör.",
+  "alt": "Üçgen borulardan oluşan turuncu bir motosiklet kafes şasisi.",
+  "title": "Yük hangi yoldan geçer?",
+  "paragraphs": [
+    "Frenlemede ön tekerleğin aldığı kuvvet, ön amortisör ve direksiyon rulmanları üzerinden furşa ulaşır. Arkada salıncak, kuvvetleri pivotuna ve süspansiyon bağlantılarına aktarır.",
+    "Şasi bu noktalar arasında yük taşır. Çift beşikte motoru alttan saran boruları görürsün. Bazı tasarımlarda ise motor gövdesi bağlantı noktaları arasında yükün bir bölümünü üstlenir."
+  ],
+  "exercise": "Önce çift beşiği, sonra elmas şasiyi seç. Yük yolunu açık tutarak motorun altındaki borulara ve yükün motora nereden girdiğine bak.",
+  "note": "Hareketli noktalar örnek bir yük yolunu gösterir. Bir parçanın gerçek gerilimi ölçü, malzeme ve bağlantı biçimine bağlıdır. Bir şasi birden fazla yapısal özelliği bir arada taşıyabilir.",
+  "sources": [
+    [
+      "Yamaha Motor · Furş ve salıncak pivotu",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/deltaBox.html"
+    ],
+    [
+      "KTM · Kafes şasi",
+      "https://www.ktm.com/en-nl/tech-guide/chromium-molybdenum-steel-trellisframe.html"
+    ]
+  ],
+  "code": "6.1",
+  "image": "sasi.webp",
+  "updatedAt": "2026-12-20T00:00:00Z"
+}

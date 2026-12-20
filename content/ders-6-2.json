@@ -1,0 +1,22 @@
+{
+  "name": "Furş, kaster açısı ve trail",
+  "lead": "Ön takımı yandan incele. Kaster açısı ve ofseti değiştirerek iki nokta arasındaki mesafeyi ölç.",
+  "desc": "Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç.",
+  "alt": "Alt ve üst mesnetlere bağlı altın renkli ön amortisörler, ön teker ve fren diski.",
+  "title": "Eksen zemini nerede keser?",
+  "paragraphs": [
+    "Direksiyon ekseni furştaki iki rulmanın merkezinden geçer. Kaster açısı (rake), bu eksenle düşey arasındaki açıdır. Modelde mavi kesikli çizgiyi zemine kadar takip et.",
+    "Eksenin zemini kestiği nokta ile lastiğin temas merkezi arasındaki yatay mesafeye trail denir. Eksen zemini temas merkezinin önünde kesiyorsa trail pozitiftir. Turuncu çizgi bu mesafeyi gösterir."
+  ],
+  "exercise": "Kasteri 24°’de tutup ofseti 30 mm’den 60 mm’ye çıkar. Trail yaklaşık 101 mm’den 68 mm’ye iner. Sonra aşırı ofset örneğini seçip iki noktanın yer değiştirmesini izle.",
+  "note": "Sahnede motosiklet dik, zemin düz ve lastik yarıçapı sabittir. Hazır ayarlar örnek değerdir. Lastik, hız ve yük dağılımı gerçek motosikletin direksiyon tepkisini de etkiler.",
+  "sources": [
+    [
+      "Cossalter, Lot ve Massaro · Motorcycle Dynamics, §1.1",
+      "https://catalogimages.wiley.com/images/db/pdf/9781119950189.excerpt.pdf#page=3"
+    ]
+  ],
+  "code": "6.2",
+  "image": "on-takim.webp",
+  "updatedAt": "2026-12-20T00:00:00Z"
+}

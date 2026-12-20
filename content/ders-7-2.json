@@ -1,0 +1,30 @@
+{
+  "name": "Ters (USD) ön amortisör",
+  "lead": "Ön tekerlek tümsekten ve çukurdan geçerken aksı, şasiyi ve kartuş kesitini birlikte izle. Ön yükü, sıkışma ve geri açılma sönümlemesini ayrı ayrı değiştir.",
+  "desc": "Tümsek ve çukur geçişinde valfleri izle. Ön yük ve sönümleme ayarlarını aynı yolda karşılaştır.",
+  "alt": "Motosikletin ön tekerleği ve çatal grubu.",
+  "title": "Tekerlek yükselirken çatal neden kısalır?",
+  "paragraphs": [
+    "Ön aks, tekerlekle birlikte yukarı hareket eder. Aksa bağlı krom iç borular, alt ve üst mesnetlerin tuttuğu dış borulara girer. Şasi de yükselir ama tekerlek kadar hızlı yükselmediğinde yay sıkışır ve enerji depolar.",
+    "USD, İngilizce upside down ifadesinin kısaltmasıdır. Klasik çatalda mesnetler ince iç boruları tutar. Burada geniş dış borular üstte kalır.",
+    "Yay sıkışırken depoladığı enerjiyi uzarken geri verir. Kartuş içindeki yağ dar geçitlerden akarken harekete direnç gösterir. Bu direnç salınımı azaltır ve mekanik enerjinin bir kısmını ısıya dönüştürür.",
+    "Mil kartuşa girer. Pistonun altındaki yağın bir bölümü çekvalften üst hazneye geçer. İçeri giren milin kapladığı hacim kadar yağ da taban valfindeki ince çelik pulların kenarlarını esneterek dış hazneye akar.",
+    "Yay uzarken mil dışarı çıkar. Üst haznedeki yağ, pistondaki geri açılma pullarını esneterek alt hazneye geçer. Taban çekvalfi açılır ve dış hazneden gelen yağ milin boşalttığı hacmi doldurur.",
+    "Çukura girerken tekerlek aşağı iner ve çatal uzar. Çıkışta yol yeniden yükselir ve çatal sıkışır. Hangi valfin çalıştığını anlamak için aksın mesnetlere yaklaşıp yaklaşmadığını izle."
+  ],
+  "exercise": "Yolu orta ayarlarda geç. Yalnızca geri açılma sönümlemesini artırıp aynı yolu tekrarla. Tümsekten sonra çatalın ne kadar hızlı uzadığını karşılaştır. Sonra ön yükü değiştir ve başlangıç çökmesine bak.",
+  "note": "Modelde strok 120 mm ile sınırlıdır. Valf pullarının esnemesi görünürlük için büyütülmüştür.",
+  "sources": [
+    [
+      "Race Tech · Kartuş ve valf parçaları",
+      "https://racetech.com/wp-content/uploads/ip-fmgv-s2050c-1c1r1cart.pdf"
+    ],
+    [
+      "Yamaha Motor · Teleskopik ön çatal",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/telescopic.html"
+    ]
+  ],
+  "code": "7.2",
+  "image": "on-takim.webp",
+  "updatedAt": "2026-12-20T00:34:48Z"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Karbüratör",
+  "lead": "Gaz kolunu açtığında sürgüyle gaz iğnesi birlikte yükselir. Kesiti döndürerek havanın ve yakıtın motora giderken izlediği yolları takip et.",
+  "desc": "Gazı aç, sürgüyü kaldır ve yakıtın hava akımına nerede katıldığını izle.",
+  "alt": "Hava giriş çanı, gaz teli ayarı ve şamandıra haznesi görülen sürgülü motosiklet karbüratörü.",
+  "title": "Yakıt hava akımına nasıl katılır?",
+  "paragraphs": [
+    "Hava, filtreden gelip karbüratörün dar boğazından (venturi) geçerken hızlanır. Boğazdaki basınç, havalandırılan şamandıra haznesindeki basınçtan daha düşüktür. Bu fark yakıtı hazneden boğaza taşır. Hava akımı yakıtı küçük damlacıklara ayırır.",
+    "Rölantide sürgünün altında dar bir hava aralığı kalır. Yakıtın çoğu, sürgünün motor tarafına açılan rölanti kanalından gelir. Gaz açılınca sürgü ve ona bağlı konik iğne yükselir. İğne ile memesi arasındaki geçit genişler. Tam gaza yaklaşırken yakıt akışını en çok ana memenin deliği sınırlar.",
+    "Soğuk motorda yakıtın daha azı buharlaşır. Bu karbüratörde jikle açılınca ayrı bir piston kalkar. Gaz kapalıyken bu kanal, sürgünün motor tarafına yakıtça zengin karışım verir."
+  ],
+  "exercise": "Yarım gazda gaz iğnesini seç ve rölantiye dön. Gazı değiştirmeden jikleyi aç. Bu kez hangi piston hareket etti? Şamandıra haznesindeki seviyeyi yükseltip yakıt girişini kapatan iğneyi bul.",
+  "note": "Bu kesit mekanik sürgülü, ayrı jikle devreli bir örneği gösterir. Gaz yüzdesi sürgünün açılma miktarıdır. Devrelerin etkileri örtüşür. Renkli izler akış yönünü gösterir, debi veya hava-yakıt oranı ölçmez.",
+  "sources": [
+    [
+      "Mikuni · VM karbüratörün yakıt devreleri",
+      "https://shop.mikuni.com/wp-content/uploads/2024/09/VM-CARBURETOR.pdf#page=7"
+    ],
+    [
+      "Dell’Orto · Venturi ve yakıt beslemesi",
+      "https://www.dellorto.it/wp-content/uploads/2020/12/dellorto_manual.pdf#page=6"
+    ]
+  ],
+  "code": "2.1",
+  "image": "karburator.webp",
+  "updatedAt": "2026-12-20T00:00:00Z"
+}

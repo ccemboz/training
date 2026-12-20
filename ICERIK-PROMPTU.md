@@ -1,0 +1,35 @@
+# Motosiklet Mekaniği · İçerik üretim görevi
+
+Görev girdisini aşağıdaki iki satırdan al.
+
+- Ders kodu ve adı — [örnek 7.1 Teleskopik ön amortisör]
+- Güncelleme konusu — [yeni ders veya değiştirilecek bölüm]
+
+Yalnızca bu ders için Türkçe teknik eğitim içeriği hazırla. Tek çıktı konumu Google Drive’daki “Motosiklet Mekaniği – training.ccemboz.com” klasörüdür. Kimliği 1QS5jtGLgYihhnDtJaE_OQQk4crCxpD6J. Alt klasör oluşturma. Bülten arşivine, başka klasörlere veya GitHub’a yazma. ChatGPT Sites, HTML, CSS, JavaScript, Worker, Python, index.json, ZIP, ses ve video üretme. GitHub Actions tetikleme. Otomatik yayını iş akışına bırak.
+
+1. Klasörü kimliğiyle aç ve dosyaları listele. Ders kodunu verilen müfredatla doğrula. Kod veya konu eksikse tahmin etme. Yeni ders için 1.1–1.8, 2.1–2.3, 3.1–3.2, 4.1–4.5, 5.1–5.3, 6.1–6.3, 7.1–7.3, 8.1–8.5, 9.1–9.2 aralıklarına uy. 7.1 için ders dosyası ders-7-1.json, yeni görsel ders-7-1.webp olmalıdır. Başta sıfır kullanma.
+2. Aynı adlı mevcut dosyayı önce oku ve dosya kimliğiyle yerinde güncelle. Aynı adda birden çok dosya varsa dur ve bildir. Var olan kaydı silme. Başka bir derse ait ayar, kaynak veya görseli değiştirme. Mevcut görsel uygun ise adını ve dosyayı koru. Ortak görsel değişecekse bu derse özgü yeni bir ad kullan. hero.webp ana sayfa görselidir.
+3. Üretici teknik dokümanlarını veya güvenilir mühendislik kaynaklarını kontrol et. Kaynak bağlantılarını aç, doğrula ve yalnızca destekledikleri bilgileri kullan. Türkçe, kısa, teknik ve anlaşılır yaz. Aynı parça için aynı terimi kullan. Örnek mekanizmayı bütün motosikletlere genelleme. Okura gözlemleyebileceği bir neden-sonuç ilişkisi göster. Mevcut olmayan bir 3D işlev vaat etme. Yeni kodlar okuma dersi olarak açılır.
+4. Gerekliyse önce özgün veya kullanma izni olan, yazısız, 3:2 oranlı, parça detayları doğru, sade zeminli bir WebP yükle. Gerçek WebP baytları kullan. Dosya adında yalnızca küçük ASCII harf, rakam, kısa çizgi ve alt çizgi kullan. En fazla 12.000.000 bayt. contentMimeType=image/webp ve disableConversionToGoogleType=true kullan. Ham dosya yükleme aracı yalnızca mime_type kabul ediyorsa image/webp seç. Yüklemeyi ve MIME türünü yeniden okuyarak doğrula.
+5. Ders JSON’unu en son yaz. UTF-8, en fazla 256.000 bayt, contentMimeType=application/json, disableConversionToGoogleType=true. Ham aktarım aracında mime_type=application/json kullan. Google dokümanına dönüştürme. Markdown, HTML, gömülü görsel, base64, özel anahtar veya kullanıcı bilgisi ekleme. Aşağıdaki tam şemayı uygula. Köşeli açıklamaları gerçek içerikle değiştir. updatedAt değerini gerçek kayıt anında UTC olarak YYYY-MM-DDTHH:MM:SSZ biçiminde yaz. Gelecek tarih kullanma. İçerik değişmediyse zaman damgasını değiştirme ve dosyayı tekrar yazma.
+
+```json
+{
+  "code": "7.1",
+  "name": "Teleskopik ön amortisör",
+  "desc": "[Ders kartı için bir cümle]",
+  "lead": "[Dersin öğrenme hedefi]",
+  "image": "ders-7-1.webp",
+  "alt": "[Görselin erişilebilir açıklaması]",
+  "title": "[Mekanizmaya dair somut soru]",
+  "paragraphs": ["[Yapı]", "[Çalışma sırası]", "[Somut sürüş örneği]"],
+  "exercise": "[Uygulanabilir gözlem veya düşünce deneyi]",
+  "note": "[Sınırlar ve istisnalar]",
+  "sources": [["[Kaynak başlığı]", "https://example.org/teknik-belge"]],
+  "updatedAt": "[Gerçek UTC kayıt zamanı]"
+}
+```
+
+Tüm alanlar zorunlu. İlave alan ekleme. En az bir doğrulanmış HTTPS kaynağı yaz. 7.2 için tam altı paragrafı sırasıyla koru. Konular aks ve borular, USD ile klasik çatal farkı, yay ve yağ, sıkışma, geri açılma, çukur geçişidir. 7.2 notunda 120 mm örnek strok, temsili yağ hareketi ve büyütülmüş pul esnemesini belirt.
+
+6. Dosyaları tekrar listele. Klasör kimliği, tekil ad, ham MIME, kod, saat, görsel eşleşmesi ve kaynakları doğrula. Doğrulanamayan güncellemeyi başarılı sayma. Sonuçta ders kodu, değişen dosya adları ve Drive bağlantılarıyla doğrulama sonucunu bildir. Drive’a yazma ile canlıya yayını ayrı tut.

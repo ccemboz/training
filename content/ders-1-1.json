@@ -1,0 +1,26 @@
+{
+  "name": "Tek silindirli dört zamanlı motor",
+  "lead": "Krankı çevir. Piston, supaplar ve eksantrik milleri aynı anda nasıl hareket ediyor, kesitte izle.",
+  "desc": "Bir pistonun iki krank turunda neler yaptığını kesitte izle.",
+  "alt": "Segmanları ve biyeliyle birlikte gümüş renkli bir piston.",
+  "title": "Dört zaman, iki krank turu",
+  "paragraphs": [
+    "Piston önce aşağı iner ve silindire taze karışım dolar. Sonra yukarı çıkıp karışımı sıkıştırır. Buji ateşlediğinde yükselen basınç pistonu aşağı iter. Son çıkışında piston, yanmış gazları egzoz kanalına sürer.",
+    "Bu dört hareket sırasında krank mili iki tur, eksantrik milleri bir tur döner. Modeldeki iki üstten eksantrik milinden (DOHC) biri emme, diğeri egzoz supabını açar."
+  ],
+  "exercise": "Krankı 345°’ye getir. Kıvılcım çaktığında pistonun hâlâ yukarı çıktığına dikkat et. Ardından 360°’yi geçerek hareketin yön değiştirdiği noktayı bul.",
+  "note": "Bu ağır çekim modelde bir emme ve bir egzoz supabı gösterilir. Ateşleme ve supap açıları örnek değerdir. ÜÖN üst ölü noktayı, AÖN alt ölü noktayı belirtir.",
+  "sources": [
+    [
+      "Yamaha Motor · Dört zamanlı motor",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/2st4st.html"
+    ],
+    [
+      "TVS Motor · Eksantrik düzenleri",
+      "https://www.tvsmotor.com/media/blog/sohc-vs-dohc-differences-explained"
+    ]
+  ],
+  "code": "1.1",
+  "image": "piston.webp",
+  "updatedAt": "2026-12-20T00:00:00Z"
+}

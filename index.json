@@ -1,0 +1,70 @@
+{
+  "latest": "7.2",
+  "lessons": [
+    {
+      "code": "7.2",
+      "name": "Ters (USD) ön amortisör",
+      "desc": "Tümsek ve çukur geçişinde valfleri izle. Ön yük ve sönümleme ayarlarını aynı yolda karşılaştır.",
+      "updatedAt": "2026-12-20T00:34:48Z",
+      "image": "on-takim.webp",
+      "alt": "Motosikletin ön tekerleği ve çatal grubu.",
+      "chapter": "Süspansiyon",
+      "file": "ders-7-2-ters-on-amortisor.html",
+      "model": true,
+      "json": "content/ders-7-2.json",
+      "search": "Ters (USD) ön amortisör Tümsek ve çukur geçişinde valfleri izle. Ön yük ve sönümleme ayarlarını aynı yolda karşılaştır. Ön tekerlek tümsekten ve çukurdan geçerken aksı, şasiyi ve kartuş kesitini birlikte izle. Ön yükü, sıkışma ve geri açılma sönümlemesini ayrı ayrı değiştir. Tekerlek yükselirken çatal neden kısalır? Ön aks, tekerlekle birlikte yukarı hareket eder. Aksa bağlı krom iç borular, alt ve üst mesnetlerin tuttuğu dış borulara girer. Şasi de yükselir ama tekerlek kadar hızlı yükselmediğinde yay sıkışır ve enerji depolar. USD, İngilizce upside down ifadesinin kısaltmasıdır. Klasik çatalda mesnetler ince iç boruları tutar. Burada geniş dış borular üstte kalır. Yay sıkışırken depoladığı enerjiyi uzarken geri verir. Kartuş içindeki yağ dar geçitlerden akarken harekete direnç gösterir. Bu direnç salınımı azaltır ve mekanik enerjinin bir kısmını ısıya dönüştürür. Mil kartuşa girer. Pistonun altındaki yağın bir bölümü çekvalften üst hazneye geçer. İçeri giren milin kapladığı hacim kadar yağ da taban valfindeki ince çelik pulların kenarlarını esneterek dış hazneye akar. Yay uzarken mil dışarı çıkar. Üst haznedeki yağ, pistondaki geri açılma pullarını esneterek alt hazneye geçer. Taban çekvalfi açılır ve dış hazneden gelen yağ milin boşalttığı hacmi doldurur. Çukura girerken tekerlek aşağı iner ve çatal uzar. Çıkışta yol yeniden yükselir ve çatal sıkışır. Hangi valfin çalıştığını anlamak için aksın mesnetlere yaklaşıp yaklaşmadığını izle."
+    },
+    {
+      "code": "6.2",
+      "name": "Furş, kaster açısı ve trail",
+      "desc": "Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç.",
+      "updatedAt": "2026-12-20T00:00:00Z",
+      "image": "on-takim.webp",
+      "alt": "Alt ve üst mesnetlere bağlı altın renkli ön amortisörler, ön teker ve fren diski.",
+      "chapter": "Şasi ve geometri",
+      "file": "ders-6-2-furs-kaster-trail.html",
+      "model": true,
+      "json": "content/ders-6-2.json",
+      "search": "Furş, kaster açısı ve trail Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç. Ön takımı yandan incele. Kaster açısı ve ofseti değiştirerek iki nokta arasındaki mesafeyi ölç. Eksen zemini nerede keser? Direksiyon ekseni furştaki iki rulmanın merkezinden geçer. Kaster açısı (rake), bu eksenle düşey arasındaki açıdır. Modelde mavi kesikli çizgiyi zemine kadar takip et. Eksenin zemini kestiği nokta ile lastiğin temas merkezi arasındaki yatay mesafeye trail denir. Eksen zemini temas merkezinin önünde kesiyorsa trail pozitiftir. Turuncu çizgi bu mesafeyi gösterir."
+    },
+    {
+      "code": "6.1",
+      "name": "Şasi tipleri",
+      "desc": "Altı şasi tipinde kuvvetin furştan salıncak pivotuna nasıl taşındığını gör.",
+      "updatedAt": "2026-12-20T00:00:00Z",
+      "image": "sasi.webp",
+      "alt": "Üçgen borulardan oluşan turuncu bir motosiklet kafes şasisi.",
+      "chapter": "Şasi ve geometri",
+      "file": "ders-6-1-sasi-tipleri.html",
+      "model": true,
+      "json": "content/ders-6-1.json",
+      "search": "Şasi tipleri Altı şasi tipinde kuvvetin furştan salıncak pivotuna nasıl taşındığını gör. Aynı tekerlekler ve aynı motor üzerinde altı farklı taşıyıcı yapıyı karşılaştır. Yük hangi yoldan geçer? Frenlemede ön tekerleğin aldığı kuvvet, ön amortisör ve direksiyon rulmanları üzerinden furşa ulaşır. Arkada salıncak, kuvvetleri pivotuna ve süspansiyon bağlantılarına aktarır. Şasi bu noktalar arasında yük taşır. Çift beşikte motoru alttan saran boruları görürsün. Bazı tasarımlarda ise motor gövdesi bağlantı noktaları arasında yükün bir bölümünü üstlenir."
+    },
+    {
+      "code": "2.1",
+      "name": "Karbüratör",
+      "desc": "Gazı aç, sürgüyü kaldır ve yakıtın hava akımına nerede katıldığını izle.",
+      "updatedAt": "2026-12-20T00:00:00Z",
+      "image": "karburator.webp",
+      "alt": "Hava giriş çanı, gaz teli ayarı ve şamandıra haznesi görülen sürgülü motosiklet karbüratörü.",
+      "chapter": "Hava ve yakıt",
+      "file": "ders-2-1-karburator.html",
+      "model": true,
+      "json": "content/ders-2-1.json",
+      "search": "Karbüratör Gazı aç, sürgüyü kaldır ve yakıtın hava akımına nerede katıldığını izle. Gaz kolunu açtığında sürgüyle gaz iğnesi birlikte yükselir. Kesiti döndürerek havanın ve yakıtın motora giderken izlediği yolları takip et. Yakıt hava akımına nasıl katılır? Hava, filtreden gelip karbüratörün dar boğazından (venturi) geçerken hızlanır. Boğazdaki basınç, havalandırılan şamandıra haznesindeki basınçtan daha düşüktür. Bu fark yakıtı hazneden boğaza taşır. Hava akımı yakıtı küçük damlacıklara ayırır. Rölantide sürgünün altında dar bir hava aralığı kalır. Yakıtın çoğu, sürgünün motor tarafına açılan rölanti kanalından gelir. Gaz açılınca sürgü ve ona bağlı konik iğne yükselir. İğne ile memesi arasındaki geçit genişler. Tam gaza yaklaşırken yakıt akışını en çok ana memenin deliği sınırlar. Soğuk motorda yakıtın daha azı buharlaşır. Bu karbüratörde jikle açılınca ayrı bir piston kalkar. Gaz kapalıyken bu kanal, sürgünün motor tarafına yakıtça zengin karışım verir."
+    },
+    {
+      "code": "1.1",
+      "name": "Tek silindirli dört zamanlı motor",
+      "desc": "Bir pistonun iki krank turunda neler yaptığını kesitte izle.",
+      "updatedAt": "2026-12-20T00:00:00Z",
+      "image": "piston.webp",
+      "alt": "Segmanları ve biyeliyle birlikte gümüş renkli bir piston.",
+      "chapter": "Motor",
+      "file": "ders-1-1-tek-silindir.html",
+      "model": true,
+      "json": "content/ders-1-1.json",
+      "search": "Tek silindirli dört zamanlı motor Bir pistonun iki krank turunda neler yaptığını kesitte izle. Krankı çevir. Piston, supaplar ve eksantrik milleri aynı anda nasıl hareket ediyor, kesitte izle. Dört zaman, iki krank turu Piston önce aşağı iner ve silindire taze karışım dolar. Sonra yukarı çıkıp karışımı sıkıştırır. Buji ateşlediğinde yükselen basınç pistonu aşağı iter. Son çıkışında piston, yanmış gazları egzoz kanalına sürer. Bu dört hareket sırasında krank mili iki tur, eksantrik milleri bir tur döner. Modeldeki iki üstten eksantrik milinden (DOHC) biri emme, diğeri egzoz supabını açar."
+    }
+  ]
+}

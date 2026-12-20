@@ -1,0 +1,31 @@
+(() => {
+ const {select,all,icon,info,completed,read} = window.Workshop;
+ const pins=all('.hotspot');let active=0;
+ function choose(i){
+   active=(i+pins.length)%pins.length;
+   pins.forEach((pin,n)=>pin.setAttribute('aria-pressed',String(n===active)));
+   select('#photo-index').textContent=String(active+1).padStart(2,'0')+' / '+String(pins.length).padStart(2,'0');
+   select('#photo-caption').textContent=pins[active].dataset.caption;
+ }
+ pins.forEach((pin,i)=>pin.addEventListener('click',()=>choose(i)));
+ select('#photo-prev').addEventListener('click',()=>choose(active-1));
+ select('#photo-next').addEventListener('click',()=>choose(active+1));
+ const cards=all('.lesson-card'),filterButtons=all('[data-filter]');
+ filterButtons.forEach(button=>button.addEventListener('click',()=>{
+   const filter=button.dataset.filter;let count=0;
+   cards.forEach(card=>{card.hidden=filter!=='all'&&filter!==card.dataset.group;if(!card.hidden)count++;});
+   filterButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+   select('#card-count').textContent=String(count).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
+ }));
+ function updateProgress(){
+   const done=completed();cards.forEach(c=>c.querySelector('.card-complete').hidden=!done.includes(c.dataset.code));
+   const last=read('atolye-son-ders'),resume=select('#hero-start');
+   if(Workshop.isOpen()&&last&&info.links[last]&&!done.includes(last)){
+     resume.href=info.links[last];resume.setAttribute('data-lesson','');resume.innerHTML=icon('play',17)+'Derse devam et';
+   }else{resume.href='#dersler';resume.removeAttribute('data-lesson');resume.innerHTML=icon('cube',18)+'Dersleri keşfet';}
+ }
+ window.addEventListener('pageshow',updateProgress);document.addEventListener('workshop-signout',updateProgress);updateProgress();
+ const navLinks=all('.top-nav [data-nav]'),curriculum=select('#mufredat');
+ const watch=new IntersectionObserver(entries=>{for(const entry of entries){navLinks.forEach(l=>l.classList.toggle('active',l.dataset.nav===(entry.isIntersecting?'course':'home')));}}, {rootMargin:'0px 0px -35% 0px'});
+ watch.observe(curriculum);
+})();

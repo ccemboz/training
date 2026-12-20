@@ -1,0 +1,91 @@
+{
+  "chapters": [
+    [
+      "Motor",
+      [
+        "Tek silindirli dört zamanlı motor",
+        "İki zamanlı motor",
+        "Paralel iki silindir ve krank açısı",
+        "V2 motor",
+        "Sıralı dört silindir",
+        "Boxer motor",
+        "Soğutma",
+        "Yağlama"
+      ]
+    ],
+    [
+      "Hava ve yakıt",
+      [
+        "Karbüratör",
+        "Yakıt enjeksiyonu",
+        "Elektronik gaz kelebeği"
+      ]
+    ],
+    [
+      "Ateşleme",
+      [
+        "CDI ateşleme",
+        "Ateşleme avansı"
+      ]
+    ],
+    [
+      "Aktarma",
+      [
+        "Kavrama",
+        "Kaydırmalı kavrama",
+        "Sıralı şanzıman",
+        "Çift kavramalı şanzıman (DCT)",
+        "CVT varyatör",
+        "Quickshifter"
+      ]
+    ],
+    [
+      "Son tahrik",
+      [
+        "Zincir",
+        "Kayış",
+        "Kardan"
+      ]
+    ],
+    [
+      "Şasi ve geometri",
+      [
+        "Şasi tipleri",
+        "Furş, kaster açısı ve trail",
+        "Salıncak"
+      ]
+    ],
+    [
+      "Süspansiyon",
+      [
+        "Teleskopik ön amortisör",
+        "Ters (USD) ön amortisör",
+        "Arka amortisör ve bağlantı"
+      ]
+    ],
+    [
+      "Fren ve elektronik",
+      [
+        "Disk fren",
+        "ABS",
+        "Kombine fren",
+        "IMU ve virajda ABS",
+        "Çekiş kontrolü"
+      ]
+    ],
+    [
+      "Sürüş dinamiği",
+      [
+        "Ters direksiyon (Counter-Steering)",
+        "Yatış ve viraj"
+      ]
+    ]
+  ],
+  "models": {
+    "1.1": "ders-1-1-tek-silindir.html",
+    "2.1": "ders-2-1-karburator.html",
+    "6.1": "ders-6-1-sasi-tipleri.html",
+    "6.2": "ders-6-2-furs-kaster-trail.html",
+    "7.2": "ders-7-2-ters-on-amortisor.html"
+  }
+}
