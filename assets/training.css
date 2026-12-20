@@ -8,3 +8,5 @@
 @media(max-width:710px){.mast .cc-logo{width:42px;height:42px}}
 @media(max-width:390px){.mast .cc-logo{width:32px;height:32px}.mast{font-size:.85rem}}
 @media(max-width:345px){.mast{font-size:.76rem}.mast .cc-logo{width:28px;height:28px}}
+@media(max-width:450px){.top-inner .mast{font-size:clamp(.75rem,3.6vw,.98rem);gap:5px;letter-spacing:-.045em}}
+@media(max-width:360px){.top-inner .mast{font-size:.72rem}.top-inner .cc-logo{width:27px;height:27px}}
