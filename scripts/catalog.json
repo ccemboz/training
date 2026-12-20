@@ -72,13 +72,6 @@
         "IMU ve virajda ABS",
         "Çekiş kontrolü"
       ]
-    ],
-    [
-      "Sürüş dinamiği",
-      [
-        "Ters direksiyon (Counter-Steering)",
-        "Yatış ve viraj"
-      ]
     ]
   ],
   "models": {
