@@ -59,7 +59,7 @@
       "Süspansiyon",
       [
         "Ön amortisör: geleneksel ve ters (USD)",
-        "Arka amortisör ve bağlantı",
+        "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
         "Gidon amortisörü"
       ]
     ],
@@ -86,6 +86,7 @@
     "4.3": "ders-4-3-sirali-sanziman.html",
     "6.1": "ders-6-1-sasi-tipleri.html",
     "6.2": "ders-6-2-furs-kaster-trail.html",
-    "7.1": "ders-7-1-on-amortisor.html"
+    "7.1": "ders-7-1-on-amortisor.html",
+    "7.2": "ders-7-2-arka-amortisor.html"
   }
 }

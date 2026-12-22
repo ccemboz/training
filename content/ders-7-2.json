@@ -1,0 +1,48 @@
+{
+  "code": "7.2",
+  "name": "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
+  "desc": "Beş düzeni aynı tümsekten geçir. Bağlantı kollarının arkayı nasıl sertleştirdiğini gör.",
+  "lead": "Aynı tümsekte amortisör neden her düzende farklı sıkışıyor?",
+  "title": "Tekerlek kalkınca kuvvet hangi yoldan gidiyor?",
+  "paragraphs": [
+    "Çift amortisör tekerleğe yakın durur ve onunla neredeyse aynı boyda sıkışır. Tek amortisör salıncağın önüne taşınınca aynı tümsekte çok daha az sıkışır.",
+    "Pro-Link’te amortisörün altı dirsekli kola oturur, üstü şasiye bağlıdır. Salıncak kalktıkça dirsekli kol amortisörü giderek daha hızlı sıkıştırır, arka sona doğru sertleşir.",
+    "Full Floater’da amortisörün üstü iticiye, altı salıncağa bağlıdır, yani iki ucu da hareketlidir. Unit Pro-Link’te üst uç da salıncaktadır ve amortisörün kuvveti şasinin üst tarafına binmez.",
+    "Doğrudan bağlantıda kol yoktur, sertleşmeyi amortisörün içi sağlar. Yük arttığında arka çöker, ön yük onu yeniden kaldırır ama yayın sertliğini değiştirmez."
+  ],
+  "image": "ders-7-2.webp",
+  "alt": "Pro-Link arka süspansiyon modeli: amortisör, sarı şasi bağlantıları, turkuaz salıncak desteği ve turuncu bağlantı kolları.",
+  "exercise": "Yolcu ekle, ön yükü artırarak çökmeyi yeşil bölgeye getir. Sonra çantayı da ekle ve ayarın neden yetmediğini bul.",
+  "note": "Kol boyları, yay sertliği ve yükler örnektir. Oranlar ve grafikler bu değerlerden hesaplanır.",
+  "sources": [
+    [
+      "Cycle World · Arka süspansiyonda oran",
+      "https://issues.cycleworld.com/article/1985/7/1/how-motorcycle-work-8"
+    ],
+    [
+      "Honda · Unit Pro-Link",
+      "https://hondanews.com/en-US/powersports/releases/release-1d8eaac52a3cafb93ff233004c34c535-unit-pro-link"
+    ],
+    [
+      "Cycle World · Full Floater",
+      "https://issues.cycleworld.com/article/1981/2/1/suzukis-full-floating-single-shock-suspension-system"
+    ],
+    [
+      "PulpMX · Uni-Trak",
+      "https://pulpmx.com/2019/01/23/maxxis-tires-classic-ink-uni-trak/"
+    ],
+    [
+      "Dirt Bike · PDS ve bağlantı kolları",
+      "https://dirtbikemagazine.com/ktm-suspension-shootout-pds-vs-linkage"
+    ],
+    [
+      "Motorcycle.com · Çökme ayarı",
+      "https://blog.motorcycle.com/how-to/mo-wrenching-how-to-set-suspension-sag"
+    ],
+    [
+      "RevZilla · Ön yük ve yay sertliği",
+      "https://www.revzilla.com/common-tread/motorcycle-suspension-vocabulary-explained"
+    ]
+  ],
+  "updatedAt": "2026-12-22T18:30:07Z"
+}

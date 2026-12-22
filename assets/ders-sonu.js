@@ -5,6 +5,13 @@
  'use strict';
  const host=document.getElementById('mufredat');if(!host)return;
  const code=host.dataset.ders,DONE='atolye-tamamlanan';
+ // 7.2 USD dersi 7.1 oldu: eski kaydı bir kez taşı (assets/catalog.js ile aynı)
+ try{if(!localStorage.getItem('atolye-7-1-tasindi')){
+   const v=JSON.parse(localStorage.getItem(DONE)||'[]');
+   if(Array.isArray(v)&&v.includes('7.2'))localStorage.setItem(DONE,JSON.stringify([...new Set(v.map(c=>c==='7.2'?'7.1':c))]));
+   if(code!=='7.2'&&localStorage.getItem('atolye-son-ders')==='7.2')localStorage.setItem('atolye-son-ders','7.1');
+   localStorage.setItem('atolye-7-1-tasindi','1');
+ }}catch{}
  const css=`
 :host{--ink:#f0f2eb;--muted:#c0c6bd;--soft:#a8afa6;--hair:#3d453f;--card:#202523;--wash:#272e29;--accent:#ff7944;--accent-ink:#ff9a6e;--accent-pale:#392a22;--green:#98dfbd;--green-bg:#213c30;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
  display:block;width:min(1160px,94%);margin:0 auto;padding-bottom:3rem;scroll-margin-top:16px;color-scheme:dark;color:var(--ink);font:16px/1.55 'Inter TR',Inter,Arial,sans-serif;text-align:left}

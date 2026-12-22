@@ -31,7 +31,7 @@
 })();
 
 const requestedLesson=new URLSearchParams(location.search).get('ders');
-if(['1.2','1.7','1.8','2.2','4.1','4.2','4.3'].includes(requestedLesson)){
+if(['1.2','1.7','1.8','2.2','4.1','4.2','4.3','7.2'].includes(requestedLesson)){
  history.replaceState(null,'',location.pathname+'#dersler');
  if(Workshop.info.links[requestedLesson]) Workshop.openLesson(Workshop.info.links[requestedLesson]);
 }

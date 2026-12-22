@@ -1,5 +1,5 @@
 {
-  "latest": "7.1",
+  "latest": "7.2",
   "chapters": [
     [
       "Motor",
@@ -60,7 +60,7 @@
       "Süspansiyon",
       [
         "Ön amortisör: geleneksel ve ters (USD)",
-        "Arka amortisör ve bağlantı",
+        "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
         "Gidon amortisörü"
       ]
     ],
@@ -76,6 +76,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "7.2",
+      "name": "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
+      "desc": "Beş düzeni aynı tümsekten geçir. Bağlantı kollarının arkayı nasıl sertleştirdiğini gör.",
+      "updatedAt": "2026-12-22T18:30:07Z",
+      "image": "ders-7-2.webp",
+      "alt": "Pro-Link arka süspansiyon modeli: amortisör, sarı şasi bağlantıları, turkuaz salıncak desteği ve turuncu bağlantı kolları.",
+      "chapter": "Süspansiyon",
+      "file": "ders-7-2-arka-amortisor.html",
+      "model": true,
+      "json": "content/ders-7-2.json",
+      "search": "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link Beş düzeni aynı tümsekten geçir. Bağlantı kollarının arkayı nasıl sertleştirdiğini gör. Aynı tümsekte amortisör neden her düzende farklı sıkışıyor? Tekerlek kalkınca kuvvet hangi yoldan gidiyor? Çift amortisör tekerleğe yakın durur ve onunla neredeyse aynı boyda sıkışır. Tek amortisör salıncağın önüne taşınınca aynı tümsekte çok daha az sıkışır. Pro-Link’te amortisörün altı dirsekli kola oturur, üstü şasiye bağlıdır. Salıncak kalktıkça dirsekli kol amortisörü giderek daha hızlı sıkıştırır, arka sona doğru sertleşir. Full Floater’da amortisörün üstü iticiye, altı salıncağa bağlıdır, yani iki ucu da hareketlidir. Unit Pro-Link’te üst uç da salıncaktadır ve amortisörün kuvveti şasinin üst tarafına binmez. Doğrudan bağlantıda kol yoktur, sertleşmeyi amortisörün içi sağlar. Yük arttığında arka çöker, ön yük onu yeniden kaldırır ama yayın sertliğini değiştirmez."
+    },
     {
       "code": "7.1",
       "name": "Ön amortisör: geleneksel ve ters (USD)",

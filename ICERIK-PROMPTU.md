@@ -2,7 +2,7 @@
 
 Görev girdisini aşağıdaki iki satırdan al.
 
-- Ders kodu ve adı — [örnek 7.2 Arka amortisör ve bağlantı]
+- Ders kodu ve adı — [örnek 7.2 Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link]
 - Güncelleme konusu — [yeni ders veya değiştirilecek bölüm]
 
 Yalnızca bu ders için Türkçe teknik eğitim içeriği hazırla. Tek çıktı konumu Google Drive’daki “Motosiklet Mekaniği – training.ccemboz.com” klasörüdür. Kimliği 1QS5jtGLgYihhnDtJaE_OQQk4crCxpD6J. Alt klasör oluşturma. Bülten arşivine, başka klasörlere veya GitHub’a yazma. ChatGPT Sites, HTML, CSS, JavaScript, Worker, Python, index.json, ZIP, ses ve video üretme. GitHub Actions tetikleme. Otomatik yayını iş akışına bırak.
@@ -16,7 +16,7 @@ Yalnızca bu ders için Türkçe teknik eğitim içeriği hazırla. Tek çıktı
 ```json
 {
   "code": "7.2",
-  "name": "Arka amortisör ve bağlantı",
+  "name": "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
   "desc": "[Ders kartı için bir cümle]",
   "lead": "[Dersin öğrenme hedefi]",
   "image": "ders-7-2.webp",
