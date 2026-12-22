@@ -38,3 +38,74 @@ body>.wrap{width:min(1160px,94%)}
 main:has(>.kirinti){width:min(1160px,94%)}
 .wrap>.intro{padding-top:0;margin-top:0}
 @media(max-width:710px){.ust .ust-bag{gap:.8rem}.ust .ust-bag a{font-size:.82rem;letter-spacing:-.015em}}
+/* Tema ve Çıkış düğmeleri */
+.ust .ust-arac{display:flex;align-items:center;gap:7px;flex:none}
+.ust .ust-bag{margin-left:auto}
+.ust .ust-arac button{display:inline-flex;align-items:center;justify-content:center;gap:.59rem;min-width:0;margin:0;color:#f0f2eb;background:transparent;border-radius:5px;font:590 .92rem/1.22 Inter,Arial,sans-serif;letter-spacing:0;cursor:pointer}
+.ust #ust-tema{width:44px;height:44px;padding:0;border:1px solid transparent;color:#c0c6bd}
+.ust #ust-cikis{min-height:42px;padding:.6rem 1.14rem;border:1px solid #3d453f}
+.ust .ust-arac button:hover{background:#272e29}.ust #ust-cikis:hover{border-color:#f0f2eb}
+.ust .ust-arac svg{display:block;width:19px;height:19px;flex:none}.ust #ust-cikis svg{width:17px;height:17px}
+@media(max-width:1020px){
+ header.ust{height:auto;position:static}html{scroll-padding-top:16px}
+ .ust .ust-ic{display:flex;flex-wrap:wrap;gap:0 12px;padding:8px 0 2px}
+ .ust .ust-arac{margin-left:auto}
+ .ust .ust-bag{order:3;width:100%;margin:0;overflow-x:auto;scrollbar-width:none}
+}
+@media(max-width:710px){.ust .ust-arac{gap:1px}.ust #ust-cikis{min-height:44px;padding:.42rem .63rem}.ust #ust-cikis svg{display:none}}
+
+/* Açık tema. Çizimler ve 3D modeller koyu zeminde kalır, sayfanın geri kalanı açılır. */
+:root[data-theme=light]{color-scheme:light;--muted:#555c56;--edge:#d6d8d1;--ora:#ad3813}
+:root[data-theme=dark]{color-scheme:dark}
+[data-theme=light] body{background:#f8f8f4;color:#202320}
+[data-theme=light] header.ust{background:#f8f8f4;border-bottom-color:#d6d8d1}
+[data-theme=light] .ust .marka,[data-theme=light] .ust .ust-arac button,[data-theme=light] .ust .ust-bag a:hover{color:#202320}
+[data-theme=light] .ust .marka b{color:#f05a27}
+[data-theme=light] .ust .ust-bag a,[data-theme=light] .ust #ust-tema,[data-theme=light] .kirinti,[data-theme=light] .kirinti a,[data-theme=light] p.giris{color:#555c56}
+[data-theme=light] .ust #ust-cikis{border-color:#d6d8d1}
+[data-theme=light] .ust .ust-arac button:hover{background:#eeefe9}
+[data-theme=light] p.bolum{color:#ad3813}[data-theme=light] p.bolum:before{background:#f05a27}
+[data-theme=light] :is(p,li,details,footer,label,em){color:#454c46}
+[data-theme=light] :is(.end,#metrics,#feedback,#waveNote){color:#454c46}
+[data-theme=light] #waveNote{background:#f2f3ed}[data-theme=light] #tune{background:#f2f3ed}
+[data-theme=light] .wrap span{color:#555c56}[data-theme=light] .wrap .row span{color:#cedbd8}
+[data-theme=light] .track{background:#d6d8d1}
+[data-theme=light] :is(small,b,output,summary){color:#ad3813}
+[data-theme=light] :is(aside a,.tips strong,#phase,#moving,#back,#replay,#rpmVal,.lab output,.tile button,#settings button[aria-pressed=true]){color:#ad3813}
+[data-theme=light] .wrap .row b{color:#ff9667}
+[data-theme=light] #panel:before{color:#ad3813}
+[data-theme=light] [id^=caption]{color:#7d3517}
+[data-theme=light] main a:not([id^=return]),[data-theme=light] .wrap a{color:#3c433e}
+[data-theme=light] aside a{color:#ad3813}
+[data-theme=light] :is(button,select){background:#fff;border-color:#cdd0c8;color:#202320}
+[data-theme=light] :is(button:hover,button:focus-visible){border-color:#f05a27}
+[data-theme=light] :is(button[aria-pressed=true],button.active,button[aria-current=step],#run,#play,.next,#next,[id^=next]){background:#ff8750;border-color:transparent;color:#151b19}
+[data-theme=light] :is(article,.card,.lab,.tile,#exam,#quiz,[id^=drive],[id^=stage]){background:#fff;border-color:#d6d8d1}
+[data-theme=light] :is(#panel,.unit,[id^=lab],[id^=exam],footer){border-color:#d6d8d1}
+[data-theme=light] aside{background:#f2f3ed}
+[data-theme=light] :is([class^=stats] div,.readouts div){background:#eeefe9;color:#555c56}
+[data-theme=light] :is([class^=stats] strong,.readouts strong,.sl b,.labrow label,.lab label,#ncard aside strong,#pumpcard aside strong){color:#202320}
+[data-theme=light] :is(#ncard aside div,#pumpcard aside div){color:#555c56}
+[data-theme=light] [class^=stats] .alarm{color:#b52f1c}[data-theme=light] [class^=stats] .ok{color:#17634d}[data-theme=light] [class^=stats] .up{color:#8a5a00}
+[data-theme=light] #safety{background:#fbece3;border-left-color:#f05a27;color:#202320}
+[data-theme=light] [id^=choices] :is(.right,.good),[data-theme=light] #answers .yes{border-color:#17634d;background:#e1f0e7;color:#17634d}
+[data-theme=light] [id^=choices] :is(.wrong,.bad),[data-theme=light] #answers .no{border-color:#c0452a;background:#fbe9e4;color:#a3321b}
+[data-theme=light] :is(button,a):focus-visible{outline-color:#202320}
+/* Satır içi ve betikle verilen vurgu renklerinin açık zemindeki karşılıkları */
+[data-theme=light] :is([style*="color:#ffda64"],[style*="color:#f0b429"],[style*="color: rgb(255, 218, 100)"],[style*="color: rgb(255, 212, 106)"]){color:#8a5a00!important}
+[data-theme=light] :is([style*="color:#ff9962"],[style*="color:#ff9666"],[style*="color: rgb(255, 159, 126)"],[style*="color: rgb(255, 134, 111)"],[style*="color: rgb(255, 132, 104)"],[style*="color: rgb(255, 187, 125)"]){color:#ad3813!important}
+[data-theme=light] :is([style*="color:#56cfff"],[style*="color:#48dffb"]){color:#0b6586!important}
+[data-theme=light] :is(#fanStateLab,[style*="color: rgb(114, 224, 196)"],[style*="color: rgb(96, 234, 218)"],[style*="color: rgb(98, 224, 160)"]){color:#17634d!important}
+[data-theme=light] [style*="color: rgb(238, 238, 238)"]{color:#202320!important}
+/* Koyu kalan çizim alanları */
+[data-theme=light] main svg[viewBox]:not([viewBox="0 0 24 24"]):not(#intro svg){background:#172120;border-radius:12px}
+[data-theme=light] .card svg[viewBox]:not([viewBox="0 0 24 24"]){box-sizing:border-box;padding:8px}
+[data-theme=light] canvas{background:#182021}
+[data-theme=light] #mufredat{color-scheme:light;--ink:#202320;--muted:#555c56;--soft:#70756e;--hair:#d6d8d1;--card:#fff;--wash:#eeefe9;--accent:#f05a27;--accent-ink:#ad3813;--accent-pale:#fbece3;--green:#17634d;--green-bg:#e1f0e7}
+[data-theme=light] [id^=caption]{color:#7d3517!important}
+[data-theme=light] .wrap .jump{background:none;border:0;color:#ad3813}
+[data-theme=light] #settings button[aria-pressed=true]{color:#151b19}
+[data-theme=light] .wrap #axis span:nth-child(2){color:#17634d}
+[data-theme=light] aside #note,[data-theme=light] #force small{color:#555c56}
+[data-theme=light] #force div{background:#d6d8d1}
+[data-theme=light] #labels span[style]{color:#ff9666!important}[data-theme=light] #labels span[style*="#48dffb"]{color:#48dffb!important}
