@@ -31,7 +31,7 @@
     [
       "Aktarma",
       [
-        "Kavrama",
+        "Debriyaj",
         "Kaydırmalı debriyaj",
         "Sıralı şanzıman",
         "Çift kavramalı şanzıman (DCT)",
@@ -81,6 +81,7 @@
     "1.8": "ders-1-8-yaglama.html",
     "2.1": "ders-2-1-karburator.html",
     "2.2": "ders-2-2-yakit-enjeksiyonu.html",
+    "4.1": "ders-4-1-debriyaj.html",
     "4.2": "ders-4-2-kaydirmali-debriyaj.html",
     "6.1": "ders-6-1-sasi-tipleri.html",
     "6.2": "ders-6-2-furs-kaster-trail.html",

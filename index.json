@@ -1,6 +1,19 @@
 {
-  "latest": "2.2",
+  "latest": "4.1",
   "lessons": [
+    {
+      "code": "4.1",
+      "name": "Debriyaj",
+      "desc": "Maneti çek, diskleri izle. Kavrama noktasını bul ve motorun ne zaman stop ettiğini gör.",
+      "updatedAt": "2026-12-22T14:19:21Z",
+      "image": "ders-4-1.webp",
+      "alt": "Kesitte debriyaj tası, debriyaj seti, yaylar, sarı itme mili, itme kolu, debriyaj teli ve manet.",
+      "chapter": "Aktarma",
+      "file": "ders-4-1-debriyaj.html",
+      "model": true,
+      "json": "content/ders-4-1.json",
+      "search": "Debriyaj Maneti çek, diskleri izle. Kavrama noktasını bul ve motorun ne zaman stop ettiğini gör. Motor dönerken motosiklet nasıl durur? Kavrama noktasında ne olur? Debriyaj tası motorla, göbek şanzımanla döner. Aralarındaki balatalı diskler ve çelik saclar yayların baskısıyla kilitlenir, iki taraf birlikte döner. Maneti çektiğinde itme mili baskı plakasını yaylara karşı açar. Diskler ayrılır, motor döner ama şanzımana tork geçmez. Manet bırakılırken diskler önce kayar, sonra kilitlenir. Aradaki hız farkı ısıya dönüşür. Çok hızlı bırakırsan motor stop eder, uzun süre kaydırırsan diskler ısınır. Honda E-Clutch’ta aynı işi iki küçük elektrik motoru yapar. Maneti çektiğin anda kumanda yine sana geçer."
+    },
     {
       "code": "2.2",
       "name": "Yakıt enjeksiyonu",
