@@ -14,5 +14,5 @@
  const sync=()=>show(read()??(dark.matches?'dark':'light'));
  btn.onclick=()=>{const next=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('atolye-tema',next)}catch{}show(next)};
  dark.addEventListener('change',sync);addEventListener('storage',e=>{if(e.key==='atolye-tema')sync()});sync();
- document.getElementById('ust-cikis').onclick=()=>{for(const s of['localStorage','sessionStorage'])try{window[s].removeItem('devir-giris')}catch{}location.replace('index.html')};
+ document.getElementById('ust-cikis').onclick=()=>{for(const s of['localStorage','sessionStorage'])try{window[s].removeItem('devir-giris-2')}catch{}location.replace('index.html')};
 })();

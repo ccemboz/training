@@ -2,7 +2,7 @@
 function checkWorkshop(){
  let ok=false;
  for(const name of ['localStorage','sessionStorage']){
-  try{if(window[name].getItem('devir-giris')==='1')ok=true}catch{}
+  try{if(window[name].getItem('devir-giris-2')==='1')ok=true}catch{}
  }
  if(!ok){
   document.documentElement.hidden=true;

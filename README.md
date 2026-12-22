@@ -22,6 +22,10 @@ git pull --rebase -X ours origin main && git push origin main
 
 Marka yazısı her sayfada aynıdır: “CCemBoz.com” metin renginde, “Training” turuncu. Tek dosyalık ders sayfaları `assets/ust.css` dosyasını kullanır. Sayfa sırasıyla `header.ust` (logo, marka, sayfa içi bağlantılar `.ust-bag` içinde), `.kirinti` (Anasayfaya dön, Ders n / 33), `p.bolum`, `h1.baslik` ve `p.giris` ile açılır. `.ust-arac` içinde tema ve Çıkış düğmeleri bulunur, `assets/ust.js` bunları çalıştırır. Açık tema renkleri de `assets/ust.css` içindedir. Çizimler ve 3D modeller iki temada da koyu zeminde kalır. Örnek: ders-7-2-arka-amortisor.html. Sekme adı “7.2 · Ders adı | CCemBoz.com Training” biçimindedir. Simge, açıklama ve paylaşım etiketleri de eklenir.
 
+## Atölye şifresi
+
+Şifrenin SHA-256 özeti yedi HTML dosyasındaki `accessHash` alanındadır. Şifre değişince özet hepsinde güncellenir. Eski oturumları kapatmak için `devir-giris-2` kaydının sonundaki sayı bütün HTML ve JS dosyalarında bir artırılır.
+
 ## Ders sonu standardı
 
 Her ders sayfası “Dersi tamamla”, “Sıradaki hazır ders” ve “Müfredat” alanıyla biter. Tek dosyalık ders sayfalarında son görünür öğeden sonra şu satır eklenir, üst menüye de `#mufredat` bağlantısı konur:

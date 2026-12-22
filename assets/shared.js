@@ -44,7 +44,8 @@
     });
   });
   const gate=select('#access'),password=select('#access-password'),message=select('#access-message'), gateSubmit=select('#access-submit');
-  const KEY='devir-giris'; // Keep compatibility with the original project's access preference.
+  const KEY='devir-giris-2'; // Şifre değişince sondaki sayıyı bütün dosyalarda artır: eski oturumlar kapanır.
+  storage('localStorage','removeItem','devir-giris');storage('sessionStorage','removeItem','devir-giris');
   let sessionOK=read(KEY)==='1'||storage('sessionStorage','getItem',KEY)==='1';
   const here=info.current, homeFile='index.html';
   let pending='', success=false,busy=false;
