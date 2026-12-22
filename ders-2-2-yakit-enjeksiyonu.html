@@ -264,7 +264,7 @@ function draw(){
  'Gaz az açık, devir sabit. Tek enjektör yetiyor. Lambda sensörü karışımı denetliyor.',
  rpm<5500?'Gaz sonuna kadar açık. Devir yükseliyor, üst enjektör henüz kapalı.':'Üst enjektör devrede. Alt enjektör her çevrimin %'+Math.round(f1*100)+'’ında açık, rölantide bu oran %'+Math.round(IDLE.low/IDLE.cycle*100)+' idi. Yukarıdan püsküren yakıtın havayla karışmak için daha uzun yolu var.',
  clock<1.7?'Motosiklet viteste, gaz açık.':cut?'Gaz kapalı. Motoru arka tekerlek döndürüyor. İki enjektör de sustu, yakıt harcanmıyor.':'Devir rölantiye yaklaştı. Alt enjektör yeniden püskürtüyor, motor kendi başına dönüyor.',
- lean<1?'Rölantide duran motosiklet.':on?'Motosiklet yatıyor. Yatma açısı sensörü izliyor, eşik bu örnekte 60°.':'Eşik aşıldı. ECU pompayı ve enjektörleri durdurdu, motor sustu.',
+ lean<1?'Rölantide duran motosiklet.':on?'Motosiklet yatıyor. Yatma açısı sensörü izliyor, eşik bu örnekte 60°.':'Eşik aşıldı. ECU pompayı ve enjektörleri durdurdu, motor stop etti.',
  'Rölanti. Alt enjektör iki krank turunda bir kez, yalnızca '+tr(Q.low)+' ms püskürtüyor. Çevrimin geri kalanında kapalı. Şimdi Tam gaz’a geç.'][mode];
  $('#play22').textContent=run?'Duraklat':'Oynat'
 }
