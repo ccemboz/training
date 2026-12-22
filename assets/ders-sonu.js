@@ -15,6 +15,7 @@
  const css=`
 :host{--ink:#f0f2eb;--muted:#c0c6bd;--soft:#a8afa6;--hair:#3d453f;--card:#202523;--wash:#272e29;--accent:#ff7944;--accent-ink:#ff9a6e;--accent-pale:#392a22;--green:#98dfbd;--green-bg:#213c30;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
  display:block;width:min(1160px,94%);margin:0 auto;padding-bottom:3rem;scroll-margin-top:16px;color-scheme:dark;color:var(--ink);font:16px/1.55 'Inter TR',Inter,Arial,sans-serif;text-align:left}
+.site-not{margin-top:4rem;padding:1.6rem 0 0;border-top:1px solid var(--hair);color:var(--muted);font-size:.83rem}
 *{box-sizing:border-box}[hidden]{display:none!important}a{color:inherit}h2,p,ol{margin:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .finish-line{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.5rem;border-top:1px solid var(--hair);padding:1.15rem 0}
@@ -73,6 +74,6 @@ summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto 30px;al
   if(!t)was.clear();empty.hidden=sum!==0;count.textContent=t?sum+' ders bulundu.':all};
  const field=make('label',{className:'field'},svg('<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',18),box);
  const section=make('section',{className:'curriculum'},make('div',{},make('p',{className:'eyebrow',textContent:'Ders programı'}),make('h2',{textContent:'Müfredat'}),make('p',{className:'lead',textContent:'Motordan fren sistemlerine '+(words[data.chapters.length]||data.chapters.length)+' bölüm. Bir bölümü aç ya da aradığın dersi bul.'}),field,count),chapters);
- section.setAttribute('aria-label','Müfredat');root.append(section);
+ section.setAttribute('aria-label','Müfredat');root.append(section,make('footer',{className:'site-not',textContent:'Bu site bağımsız ve kişisel bir eğitim projesidir. Görseller şematiktir, ölçüler orantılı değildir.'}));
  if(location.hash==='#mufredat')host.scrollIntoView();
 })();

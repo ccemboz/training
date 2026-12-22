@@ -81,7 +81,7 @@
     text('#card-count',idx.lessons.length+' / '+idx.lessons.length);
   }else{
     const d=record;
-    document.title=d.code+' · '+d.name;
+    document.title=d.code+' · '+d.name+' | CCemBoz.com Training';
     text('.lesson-head h1',d.name);text('.lesson-lead',d.lead);
     if(reader){
      text('.lesson-head .eyebrow',d.code+' · '+current.chapter);
