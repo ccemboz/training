@@ -1,0 +1,44 @@
+{
+  "code": "4.3",
+  "name": "Sıralı şanzıman",
+  "desc": "Pedala bas, tamburu izle. Çatalın dişliyi nasıl ittiğini, boş vitesin nerede durduğunu gör.",
+  "lead": "Pedala her basışta neden yalnızca bir vites değişir?",
+  "title": "Pedala bastığında içeride ne olur?",
+  "paragraphs": [
+    "Altı dişli çifti sürekli birbirine geçiktir. Her çiftin bir dişlisi milinin üstünde serbest döner, bu yüzden boş viteste çıkış miline tork geçmez.",
+    "Pedal, vites tamburunu bir adım çevirir. Tamburun kanalı vites çatalını yana kaydırır, çatal da dişliyi iter. Dişlinin yanındaki tırnaklar komşu dişlinin yuvasına girince vites kilitlenir.",
+    "Boş vites birinciyle ikincinin arasında, yarım adımdadır. Yuvası sığ olduğu için pedala fazla basınca kolayca atlanır.",
+    "Pedal yarıda kalırsa eski vites çıkar, yenisi girmez: sahte boş. Vites kendiliğinden atıyorsa tırnaklar ya da çatal aşınmış olabilir."
+  ],
+  "image": "ders-4-3.webp",
+  "alt": "Sıralı şanzıman modelinde pedal, vites tamburu, üç sarı çatal, turuncu giriş mili, mavi çıkış mili ve altı dişli çifti.",
+  "exercise": "120 km/sa hızda vitesi birer birer küçült. Motorun hangi viteste devir sınırını aştığını bul.",
+  "note": "Oranlar Honda CB650R kılavuzundan alındı. Dişli yerleşimi ve tırnak deneyi temsilidir.",
+  "sources": [
+    [
+      "Honda · CB650R vites oranları",
+      "https://www.manualslib.com/manual/3425726/Honda-Cb650ra.html?page=183"
+    ],
+    [
+      "Cycle World · Vites kutusu",
+      "https://cycleworld.com/how-does-motorcycle-gearbox-work"
+    ],
+    [
+      "Motorcyclist · Sahte boş",
+      "https://www.motorcyclistonline.com/motorcycle-transmissions-and-false-neutrals-mc-garage-videos"
+    ],
+    [
+      "Cycle World · Vites atması",
+      "https://www.cycleworld.com/service-284/"
+    ],
+    [
+      "Honda · CB900F arıza tablosu",
+      "https://www.manualslib.com/manual/1160143/Honda-Cb900f.html?page=226"
+    ],
+    [
+      "MotoAmerica · Ters vites",
+      "https://motoamerica.com/?p=22003"
+    ]
+  ],
+  "updatedAt": "2026-12-22T16:20:34Z"
+}

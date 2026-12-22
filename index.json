@@ -1,6 +1,19 @@
 {
-  "latest": "4.1",
+  "latest": "4.3",
   "lessons": [
+    {
+      "code": "4.3",
+      "name": "Sıralı şanzıman",
+      "desc": "Pedala bas, tamburu izle. Çatalın dişliyi nasıl ittiğini, boş vitesin nerede durduğunu gör.",
+      "updatedAt": "2026-12-22T16:20:34Z",
+      "image": "ders-4-3.webp",
+      "alt": "Sıralı şanzıman modelinde pedal, vites tamburu, üç sarı çatal, turuncu giriş mili, mavi çıkış mili ve altı dişli çifti.",
+      "chapter": "Aktarma",
+      "file": "ders-4-3-sirali-sanziman.html",
+      "model": true,
+      "json": "content/ders-4-3.json",
+      "search": "Sıralı şanzıman Pedala bas, tamburu izle. Çatalın dişliyi nasıl ittiğini, boş vitesin nerede durduğunu gör. Pedala her basışta neden yalnızca bir vites değişir? Pedala bastığında içeride ne olur? Altı dişli çifti sürekli birbirine geçiktir. Her çiftin bir dişlisi milinin üstünde serbest döner, bu yüzden boş viteste çıkış miline tork geçmez. Pedal, vites tamburunu bir adım çevirir. Tamburun kanalı vites çatalını yana kaydırır, çatal da dişliyi iter. Dişlinin yanındaki tırnaklar komşu dişlinin yuvasına girince vites kilitlenir. Boş vites birinciyle ikincinin arasında, yarım adımdadır. Yuvası sığ olduğu için pedala fazla basınca kolayca atlanır. Pedal yarıda kalırsa eski vites çıkar, yenisi girmez: sahte boş. Vites kendiliğinden atıyorsa tırnaklar ya da çatal aşınmış olabilir."
+    },
     {
       "code": "4.1",
       "name": "Debriyaj",
