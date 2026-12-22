@@ -38,8 +38,8 @@
   const wheel=`<g transform="translate(${CX} ${P})"><circle r="113" fill="none" stroke="#0c1112" stroke-width="32"/><circle r="126" fill="none" stroke="#2a3336" stroke-width="4"/><circle r="97" fill="none" stroke="#7b8890" stroke-width="8"/><g transform="rotate(${spin})">${[0,60,120,180,240,300].map(a=>`<path d="M0 -20L-9 -94H9Z" transform="rotate(${a})" fill="#5d6a71" stroke="#10181a" stroke-width="2"/>`).join('')}</g><circle r="64" fill="none" stroke="url(#dk${n})" stroke-width="20"/><circle r="64" fill="none" stroke="#39454a" stroke-width="3" stroke-dasharray="4 13"/><circle r="26" fill="url(#cl${n})" ${K}/></g>`;
   const foot=`<path d="M${CX-20} ${P-66}h-22q-10 0 -12 10l-6 34q-2 14 14 12l24-6z" fill="#c6402f" ${K}/><circle cx="${CX}" cy="${P}" r="24" fill="${mv}" ${K}/><circle cx="${CX}" cy="${P}" r="10" fill="#e9eef0" ${K}/>`;
   const G=wheel+leg+foot,sk=`translate(${CX} ${163+Y}) skewX(${-skew}) translate(${-CX} ${-163-Y})`;
-  let r='';for(let x=-20;x<=660;x+=10)r+=(x>-20?'L':'M')+x+' '+(599-(mode===0?road(x,c):0)).toFixed(1);
-  let out=`<path d="${r}V700H-20Z" fill="#39434a"/><path d="${r}" fill="none" stroke="#8d989d" stroke-width="5"/>`;
+  let r='';for(let x=-420;x<=1060;x+=10)r+=(x>-420?'L':'M')+x+' '+(599-(mode===0?road(x,c):0)).toFixed(1);
+  let out=`<path d="${r}V700H-420Z" fill="#39434a"/><path d="${r}" fill="none" stroke="#8d989d" stroke-width="5"/>`;
   out+=stem;out+=skew?`<g clip-path="url(#up${n})">${leg}</g><g clip-path="url(#dn${n})"><g transform="${sk}">${G}</g></g>`:G;
   out+=`<text x="${narrow?250:610}" y="642" text-anchor="${narrow?'middle':'end'}" fill="#aab5b8" class="kd">Gidiş yönü →</text>`;out+=clampY(62,26)+clampY(146,32);
   if(skew){const xb=CX-Math.tan(skew*Math.PI/180)*307;out+=`<path d="M${CX} 178V470" stroke="#fff" stroke-width="2" stroke-dasharray="6 7" opacity=".75"/><path d="M${xb-20} 632h-110m20-13l-20 13 20 13" fill="none" stroke="#ff7a5c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`}
@@ -63,12 +63,12 @@
   A.innerHTML=scene(0,u,b,c,sk[0],spin);B.innerHTML=scene(1,u,b,c,sk[1],spin)}
  function set(m){mode=m;t=m===1?1.8:0;all('[data-k]').forEach((e,i)=>e.setAttribute('aria-pressed',i===m));cap.textContent=text[m];bar.parentElement.hidden=m!==0;draw()}
  function tick(now){const dt=Math.min(.05,(now-prev)/1000);prev=now;if(run&&seen){t+=dt*(mode===0?.8:1);draw()}requestAnimationFrame(tick)}
- const fit=()=>{narrow=root.clientWidth<680;[A,B].forEach(e=>e.setAttribute('viewBox',narrow?'104 0 292 660':'0 0 640 660'));draw()};addEventListener('resize',fit);
+ const fit=()=>{const w=root.clientWidth;if(!w)return;narrow=w<680;[A,B].forEach(e=>e.setAttribute('viewBox',narrow?'104 0 292 660':'0 0 640 660'));draw()};new ResizeObserver(fit).observe(root);
  const sync=()=>play.textContent=run?'Durdur':'Oynat';
  all('[data-k]').forEach((e,i)=>e.onclick=()=>{set(i)});play.onclick=()=>{run=!run;sync()};
  cut.onclick=()=>{open=!open;cut.setAttribute('aria-pressed',open);draw()};
  bar.oninput=()=>{run=false;sync();t=bar.value/1000*4.4;draw()};
  new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(root);
- set(0);t=1.95;fit();sync();requestAnimationFrame(tick);
+ set(0);t=1.95;draw();fit();sync();requestAnimationFrame(tick);
  window.forkCompare={at(m,x){run=false;set(m);t=x;draw()}};
 })();
