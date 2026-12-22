@@ -40,7 +40,7 @@
     const row=li.firstElementChild;
     row.children[1].textContent=d.name;
     if(info.current===d.code){
-     row.className='lesson-row here';row.setAttribute('aria-current','page');row.lastElementChild.textContent='Buradasın';
+     const here=element('div');here.className='lesson-row here';here.setAttribute('aria-current','page');here.append(...row.childNodes);here.lastElementChild.textContent='Buradasın';row.replaceWith(here);
     }else{
      const a=element('a');a.href=d.file;a.className='lesson-row ready';a.dataset.lesson='';
      a.append(...row.childNodes);a.lastElementChild.textContent='Dersi aç';row.replaceWith(a);
