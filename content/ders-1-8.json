@@ -1,0 +1,26 @@
+{
+  "code": "1.8",
+  "name": "Yağlama",
+  "desc": "Soğuk motorda yağın yolunu izle. Pompanın, tahliye valfinin ve krank yatağının içine bak.",
+  "lead": "Yağ motorda nereye gider?",
+  "title": "Marşa bastığında yağ en son nereye ulaşır?",
+  "paragraphs": [
+    "Islak karterli motorda yağ, motorun altındaki karterde bekler. Pompa yağı süzgeçten çeker, filtreden geçirip krank yataklarına ve eksantrik millerine gönderir.",
+    "Soğuk yağ koyudur ve dar kanallardan zor geçer. Basınç yükselince tahliye valfi açılır, yağın fazlası kartere döner.",
+    "Krank dönerken yağı yatağın daralan aralığına sürükler. Oluşan film basıncı mili metal yüzeyden ayırır. Motor dururken bu film yoktur.",
+    "Kuru karterli motorda yağ ayrı bir tankta durur. İki zamanlı motorda yağ yakıta karışır ve geri dönmez."
+  ],
+  "image": "ders-1-8.webp",
+  "alt": "Kesitte motor, karter, trokoid yağ pompası, tahliye valfi, yağ filtresi ve basınç göstergesi.",
+  "exercise": "Soğuk çalıştırmayı başlat. İkaz lambası söndüğünde yağın henüz ulaşmadığı noktaları bul.",
+  "note": "Basınç, sıcaklık ve dolum süreleri temsili simülasyon değerleridir.",
+  "sources": [
+    ["Honda · Yağ basıncı ikazı", "https://webom.hondamotopub.com/webom/HMEE/MLN250/html/GTS005001.html"],
+    ["Honda · Motor yağı", "https://webom.hondamotopub.com/webom/HMEE/MLC250/html/GMT005005.html"],
+    ["Honda R&D · CRF1000L kuru karter", "https://global.honda/en/technical-review/papers/10001818/"],
+    ["MAHLE · Krank yatakları", "https://workshop-heroes.mahle.com/en/article/kickoff-for-a-long-life"],
+    ["Anton Paar · SAE J300", "https://wiki.anton-paar.com/en/sae-viscosity-grades/"],
+    ["Lubrizol · JASO MA ve MB", "https://360.lubrizol.com/2016/Understanding-JASO-MA-and-MB-Specific-Performance-for-the-Right-Applications"]
+  ],
+  "updatedAt": "2026-12-22T12:24:50Z"
+}

@@ -1,6 +1,19 @@
 {
-  "latest": "1.7",
+  "latest": "1.8",
   "lessons": [
+    {
+      "code": "1.8",
+      "name": "Yağlama",
+      "desc": "Soğuk motorda yağın yolunu izle. Pompanın, tahliye valfinin ve krank yatağının içine bak.",
+      "updatedAt": "2026-12-22T12:24:50Z",
+      "image": "ders-1-8.webp",
+      "alt": "Kesitte motor, karter, trokoid yağ pompası, tahliye valfi, yağ filtresi ve basınç göstergesi.",
+      "chapter": "Motor",
+      "file": "ders-1-8-yaglama.html",
+      "model": true,
+      "json": "content/ders-1-8.json",
+      "search": "Yağlama Soğuk motorda yağın yolunu izle. Pompanın, tahliye valfinin ve krank yatağının içine bak. Yağ motorda nereye gider? Marşa bastığında yağ en son nereye ulaşır? Islak karterli motorda yağ, motorun altındaki karterde bekler. Pompa yağı süzgeçten çeker, filtreden geçirip krank yataklarına ve eksantrik millerine gönderir. Soğuk yağ koyudur ve dar kanallardan zor geçer. Basınç yükselince tahliye valfi açılır, yağın fazlası kartere döner. Krank dönerken yağı yatağın daralan aralığına sürükler. Oluşan film basıncı mili metal yüzeyden ayırır. Motor dururken bu film yoktur. Kuru karterli motorda yağ ayrı bir tankta durur. İki zamanlı motorda yağ yakıta karışır ve geri dönmez."
+    },
     {
       "code": "1.7",
       "name": "Soğutma",
