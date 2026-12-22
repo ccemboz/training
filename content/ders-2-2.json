@@ -1,0 +1,44 @@
+{
+  "code": "2.2",
+  "name": "Yakıt enjeksiyonu",
+  "desc": "Kontağı aç, yakıtın izini sür. İki enjektörün, pompanın ve ECU’nun birlikte nasıl çalıştığını gör.",
+  "lead": "Yakıtın miktarına kim karar verir?",
+  "title": "İkinci enjektör ne zaman devreye girer?",
+  "paragraphs": [
+    "Depodaki elektrikli pompa yakıtı filtreden geçirip hatta basar. Regülatör basıncı sabit tutar, fazlası depoya döner.",
+    "ECU devir, motor yükü ve sıcaklık bilgisine bakıp enjektörün kaç milisaniye açık kalacağını hesaplar. Süre uzadıkça püsküren yakıt artar.",
+    "Lambda sensörü egzozdaki oksijeni izler. Karışım fakirse süre uzar, zenginse kısalır.",
+    "Bu örnekte üst enjektör 5.500 dev/dk’nin üzerinde ve gaz genişçe açıkken çalışır. Gaz kapanınca püskürtme durur, motosiklet devrilince pompa da susar."
+  ],
+  "image": "ders-2-2.webp",
+  "alt": "Kesitte motor, emme kanalı, iki enjektör, gaz kelebeği, ECU ve içinde yakıt pompası olan depo.",
+  "exercise": "Rölanti ile Tam gaz arasında geçiş yap. Pulse grafiğinde püskürtmelerin sayısını ve genişliğini karşılaştır.",
+  "note": "Püskürtme süreleri ve devir eşiği temsili değerlerdir, motosikletten motosiklete değişir.",
+  "sources": [
+    [
+      "Honda · CBR600RR PGM-DSFI",
+      "https://www.honda.co.jp/factbook/motor/cbr600rr/200307/010.html"
+    ],
+    [
+      "Honda · CBR125R yakıt sistemi",
+      "https://www.manualslib.com/manual/1244336/Honda-Cbr125r.html?page=95"
+    ],
+    [
+      "Honda · Yatma açısı sensörü",
+      "https://www.manualslib.com/manual/1244336/Honda-Cbr125r.html?page=157"
+    ],
+    [
+      "Honda R&D · O₂ geri beslemesi",
+      "https://global.honda/en/technical-review/PDF/023-2/023-2_46e.pdf"
+    ],
+    [
+      "Motorcycle.com · Direkt enjeksiyon",
+      "https://www.motorcycle.com/ask-mo-anything/ask-mo-anything-why-is-there-no-gas-direct-injection-on-motorcycles.html"
+    ],
+    [
+      "Honda · Rakım ve karbüratör",
+      "https://www.manualslib.com/manual/1095866/Honda-Trx90x.html?page=204"
+    ]
+  ],
+  "updatedAt": "2026-12-22T13:16:50Z"
+}
