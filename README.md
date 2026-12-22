@@ -18,6 +18,16 @@ git commit -m "Training static site and Drive sync"
 git pull --rebase -X ours origin main && git push origin main
 ```
 
+## Ders sonu standardı
+
+Her ders sayfası “Dersi tamamla”, “Sıradaki hazır ders” ve “Müfredat” alanıyla biter. Tek dosyalık ders sayfalarında son görünür öğeden sonra şu satır eklenir, üst menüye de `#mufredat` bağlantısı konur:
+
+```html
+<div id="mufredat" data-ders="4.3"></div><script src="assets/ders-sonu.js" defer></script>
+```
+
+Bölüm ve ders adları scripts/catalog.json dosyasından index.json’a, oradan bütün derslere geçer. Yeni ders yayınlanınca listeler ve sıradaki ders bağlantıları kendiliğinden güncellenir.
+
 ## Veri ve test
 
 [İçerik prompt’u](ICERIK-PROMPTU.md) tüm JSON alanlarını açıklar. scripts/catalog.json bölüm sınırlarıyla model yollarını tutar. Model kodları 1.1, 2.1, 6.1, 6.2 ve 7.2 için korunur. Diğer geçerli dersler ders.html?kod=7.1 örneğindeki gibi otomatik açılır. Yeni 3D mekanizmalar ayrıca depoda geliştirilir. İlerleme ve tema tarayıcıya özeldir. Önceki alan adındaki kayıtlar otomatik taşınmaz. Statik giriş ekranı gizlilik sağlamaz. Yayınlanan dosyalar herkese açıktır.

@@ -1,5 +1,80 @@
 {
   "latest": "4.3",
+  "chapters": [
+    [
+      "Motor",
+      [
+        "Tek silindirli dört zamanlı motor",
+        "İki zamanlı motor",
+        "Paralel iki silindir ve krank açısı",
+        "V2 motor",
+        "Sıralı dört silindir",
+        "Boxer motor",
+        "Soğutma",
+        "Yağlama"
+      ]
+    ],
+    [
+      "Hava ve yakıt",
+      [
+        "Karbüratör",
+        "Yakıt enjeksiyonu",
+        "Elektronik gaz kelebeği"
+      ]
+    ],
+    [
+      "Ateşleme",
+      [
+        "CDI ateşleme",
+        "Ateşleme avansı"
+      ]
+    ],
+    [
+      "Aktarma",
+      [
+        "Debriyaj",
+        "Kaydırmalı debriyaj",
+        "Sıralı şanzıman",
+        "Çift kavramalı şanzıman (DCT)",
+        "CVT varyatör",
+        "Quickshifter"
+      ]
+    ],
+    [
+      "Son tahrik",
+      [
+        "Zincir",
+        "Kayış",
+        "Kardan"
+      ]
+    ],
+    [
+      "Şasi ve geometri",
+      [
+        "Şasi tipleri",
+        "Furş, kaster açısı ve trail",
+        "Salıncak"
+      ]
+    ],
+    [
+      "Süspansiyon",
+      [
+        "Teleskopik ön amortisör",
+        "Ters (USD) ön amortisör",
+        "Arka amortisör ve bağlantı"
+      ]
+    ],
+    [
+      "Fren ve elektronik",
+      [
+        "Disk fren",
+        "ABS",
+        "Kombine fren",
+        "IMU ve virajda ABS",
+        "Çekiş kontrolü"
+      ]
+    ]
+  ],
   "lessons": [
     {
       "code": "4.3",

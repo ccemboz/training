@@ -88,7 +88,7 @@ def index(stage):
             "search":" ".join([d["name"],d["desc"],d["lead"],d["title"],*d["paragraphs"]])})
     require(set(CAT["models"])<={r["code"] for r in rows} and (stage/"hero.webp").is_file(),"Missing core content")
     rows.sort(key=lambda r:(r["updatedAt"],r["code"]),reverse=True)
-    return json.dumps({"latest":rows[0]["code"],"lessons":rows},ensure_ascii=False,indent=2)+"\n"
+    return json.dumps({"latest":rows[0]["code"],"chapters":CAT["chapters"],"lessons":rows},ensure_ascii=False,indent=2)+"\n"
 
 def main():
     p=argparse.ArgumentParser()

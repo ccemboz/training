@@ -39,6 +39,13 @@
      a.append(...row.childNodes);a.lastElementChild.textContent='Dersi aç';row.replaceWith(a);
     }
   }
+  if(!home){
+    all('.curr-item').find(el=>el.dataset.title.startsWith(current.code+' '))?.closest('.chapter').setAttribute('open','');
+    const order=[...idx.lessons].sort((a,b)=>a.code.localeCompare(b.code,'tr',{numeric:true}));
+    const next=order[(order.findIndex(d=>d.code===current.code)+1)%order.length],line=$('.finish-line');
+    let a=line.querySelector('a');if(!a){a=element('a');a.dataset.lesson='';line.append(a);}
+    a.href=next.file;a.replaceChildren(element('small','Sıradaki hazır ders'),element('b',next.code+' · '+next.name));
+  }
   course.textContent=JSON.stringify(info);
   all('.chapter').forEach(ch=>{
     const n=ch.querySelectorAll('.ready,.here').length;
