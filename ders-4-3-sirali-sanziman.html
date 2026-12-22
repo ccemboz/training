@@ -93,16 +93,16 @@ addEventListener('pageshow',e=>{if(e.persisted)checkWorkshop()});
 </div>
 <p id="safety"><strong>Vites atan motosikletle yola devam etme.</strong> Sollarken ya da virajın ortasında çekiş bir anda kesilebilir. Kopan tırnak parçası kutunun içinde dolaşıp daha büyük hasar da verebilir. Ayağını sürüş boyunca pedala dayama: çatalı sürekli iter, yüzeyini aşındırır.</p></section>
 <div id="sources"><a href="https://www.manualslib.com/manual/3425726/Honda-Cb650ra.html?page=183">Honda · CB650R vites oranları</a><a href="https://cycleworld.com/how-does-motorcycle-gearbox-work">Cycle World · Vites kutusu</a><a href="https://www.motorcyclistonline.com/motorcycle-transmissions-and-false-neutrals-mc-garage-videos">Motorcyclist · Sahte boş</a><a href="https://www.cycleworld.com/service-284/">Cycle World · Vites atması</a><a href="https://www.manualslib.com/manual/1160143/Honda-Cb900f.html?page=226">Honda · CB900F arıza tablosu</a><a href="https://serviceinfo.harley-davidson.com/sip/service/procedure/2190491636023444172/BLAISE/469949/en_US?nid=5091">Harley-Davidson · Boş vites</a><a href="https://motoamerica.com/?p=22003">MotoAmerica · Ters vites</a><a href="https://lifeatlean.com/?p=292">Life at Lean · Yol ve yarış vitesi</a><a href="#model43">Modele dön ↑</a></div>
-<section id="lab43"><small>DENEY &nbsp; / &nbsp; ÜÇ SORU</small>
+<section id="lab43"><small>DENEY &nbsp; / &nbsp; İKİ SORU</small>
 <h2 id="labh"></h2><p id="labp"></p>
-<div class="modes" style="margin-bottom:14px"><button data-lab="0">Tırnak ve yuva</button><button data-lab="1">Vites ve hız</button><button data-lab="2">Fazla küçültme</button></div>
+<div class="modes" style="margin-bottom:14px"><button data-lab="0">Vites ve hız</button><button data-lab="1">Fazla küçültme</button></div>
 <div class="card"><small id="labs"></small>
 <div class="readouts"><div style="color:#ff9962"><span id="l0"></span><strong id="num0"></strong></div><div style="color:#ffda64"><span id="l1"></span><strong id="num1"></strong></div><div style="color:#56cfff"><span id="l2"></span><strong id="num2"></strong></div></div>
 <div class="chartbox"><svg viewBox="0 0 815 325" id="curveLab" role="img" aria-label="Deney grafiği"></svg></div>
 <div class="sl two"><label><span id="at"></span> <b id="av"></b><input type="range" id="labA"></label><label><span id="bt"></span> <b id="bv"></b><input type="range" id="labB"></label></div>
 <div class="labrow" id="pre"></div>
 <p id="labCaption"></p><p class="tips" id="labtip"></p></div>
-<details class="tips"><summary>Bu değerler nasıl hesaplandı?</summary><p>Hız hesabında CB650R’nin kılavuzdaki oranları var: 3,071 / 2,352 / 1,888 / 1,560 / 1,370 / 1,214. Birincil dişli 1,690, zincir 2,800. Lastik çevresi 180/55-17 ölçüsünden 1,98 metre alındı. Lastiğin ezilmesi ve patinaj hesapta yok. 12.000 devirlik sınır örnek olarak seçildi.</p><p>Tırnak deneyi temsilidir. Dört tırnak, 20 derecelik açıklık ve 4 mm tam giriş varsayıldı. Tırnağın yuvanın hemen başına denk geldiği en iyi durum hesaplanıyor. Pedala uygulanan kuvvet, çatalın kayma hızına basit bir formülle çevriliyor. Belirli bir motosikleti anlatmaz.</p></details></section>
+<details class="tips"><summary>Bu değerler nasıl hesaplandı?</summary><p>Hız hesabında CB650R’nin kılavuzdaki oranları var: 3,071 / 2,352 / 1,888 / 1,560 / 1,370 / 1,214. Birincil dişli 1,690, zincir 2,800. Lastik çevresi 180/55-17 ölçüsünden 1,98 metre alındı. Lastiğin ezilmesi ve patinaj hesapta yok. 12.000 devirlik sınır örnek olarak seçildi.</p></details></section>
 <section id="exam43"><small id="progress43"></small><h2 id="q43" tabindex="-1"></h2><div id="choices43"></div><p id="feedback43" role="status"></p><div class="labrow"><button id="next43" hidden>Sonraki soru</button><button id="review43" hidden>Konuyu incele ↗</button></div></section>
 <a id="return43" href="#exam43" hidden>Teste geri dön ↓</a><div id="bottom43"><a href="#top43">Başa dön ↑</a><a href="https://training.ccemboz.com/ders-4-2-kaydirmali-debriyaj.html">← 4.2 Kaydırmalı debriyaj</a><a href="https://training.ccemboz.com/#dersler">Tüm dersler →</a></div></main>
 <div id="mufredat" data-ders="4.3"></div><script src="assets/ders-sonu.js" defer></script>
@@ -273,25 +273,12 @@ requestAnimationFrame(frame);
 })();</script><script>(()=>{
 const el=id=>document.getElementById(id),A=el('labA'),B=el('labB');let lab=0;
 const info=[
-{h:'Tırnak yuvaya ne zaman girer?',p:'Dönen tırnağın önünden yuva geçiyor. Yuva çabuk geçerse tırnak girecek zamanı bulamaz. Devir farkını ve ayağının kararlılığını değiştir.',s:'TIRNAĞIN YOLU · MM',l:['Sonuç','Yuvanın önünde geçen süre','Giren derinlik'],a:['Tırnak ile yuva arasındaki devir farkı',50,2500,50,1200],b:['Pedala uyguladığın kuvvet',20,250,10,60],tip:'Kuvveti 60 N’da tut, devir farkını düşür. Debriyajı çekmek ve gazı doğru ayarlamak tam olarak bu farkı küçültür. Sonra farkı büyük bırakıp yalnız kuvveti artır.'},
 {h:'Hangi viteste hangi hız?',p:'Altı çizgi, altı vites. Bir devir ve bir vites seç, çizginin üstünde hızı oku. Örnek motosiklet Honda CB650R.',s:'MOTOR DEVRİ VE HIZ · KM/SA',l:['Hız','Tork kaç katına çıkıyor','Bir üst viteste devir'],a:['Motor devri',1500,12000,100,6000],b:['Vites',1,6,1,3],tip:'Devri 9.000’e getir, vitesi birer birer büyüt. Üst viteste devrin ne kadar düştüğüne bak. Aradaki fark birincide büyük, altıncıya doğru küçülür.'},
 {h:'Fazla küçültürsen devir nereye çıkar?',p:'Debriyajı bıraktığın anda tekerlek motoru kendi hızına zorlar. Devir sınırlayıcı burada seni koruyamaz, çünkü o yalnızca yakıtı ya da ateşlemeyi keser.',s:'BU HIZDA HER VİTESİN İSTEDİĞİ DEVİR',l:['Gereken devir','Durum','İnebileceğin en küçük vites'],a:['Hız',20,200,5,120],b:['Seçtiğin vites',1,6,1,2],tip:'120 km/sa’te ikinci vites sınırın hemen altında, birinci çok üstünde. Aynı hatayı 60 km/sa’te dene, bu kez motor kurtulur.'}];
 const text=(x,y,t,c='#d3ded9',a='middle',s=17)=>`<text x="${x}" y="${y}" fill="${c}" font-size="${s}" text-anchor="${a}">${t}</text>`;
-function dog(dn,F){const tw=20/(6*dn)*1000,v=.15+F/250,d=Math.min(4,v*tw);return{tw,v,d,r:d>=4?0:d>=1.5?1:d>=.8?2:3}}
 function paint(){
  const a=+A.value,b=+B.value;let s='',n;
- if(lab===0){el('av').textContent=tr(a,0)+' dev/dk';el('bv').textContent=b+' N';const q=dog(a,b),X=g=>70+g*7.2,Y=m=>118+m*32,cols=['#62e0a0','#ffda64','#ff9962','#ff6a54'],cl=cols[q.r];
-  // fixed gear with one slot of 44 deg; dog 24 deg wide, enters at left edge
-  s+=`<path d="M40 ${Y(0)}H${X(8)}V${Y(4.4)}H${X(52)}V${Y(0)}H790V290H40Z" fill="#46545a" stroke="#0c1416" stroke-width="2.5"/>`+text(X(30),281,'Yuva','#cdd7d4')+text(X(76),215,'Karşı dişli','#cdd7d4');
-  for(const m of[0,2,4])s+=`<path d="M40 ${Y(m)}H${X(8)}" stroke="#fff" opacity=".25"/>`+text(28,Y(m)+6,m,'#b9c5c1','middle',14);
-  const end=q.d>=4?Math.max(2,20*4/(q.v*q.tw)):20,dx=X(8);const ghost=(sh,dp,o)=>`<rect x="${dx+sh*7.2}" y="${Y(dp)-58}" width="${24*7.2}" height="58" rx="5" fill="${cl}" opacity="${o}" stroke="#0c1416" stroke-width="2"/>`;
-  s+=ghost(0,0,.28)+ghost(end/2,q.d/2,.4);
-  if(q.r<2)s+=ghost(20,4,1);else if(q.r===2)s+=ghost(20,q.d,1);else s+=ghost(34,-.25,1);
-  s+=`<path d="M${dx} 30h60m-13 -9l13 9l-13 9" fill="none" stroke="#fff" stroke-width="3"/>`+text(dx+74,36,'Tırnak bu yöne kayıyor','#eff4ed','start',15);
-  if(q.r>=2)s+=text(X(56),92,q.r===2?'Köşeden tutuyor':'Sekti, girmedi',cl,'start',17);else s+=text(X(56),92,q.r?'Duvara çarparak girdi':'Tam girdi',cl,'start',17);
-  n=[['Temiz geçiş','Sert ama girdi','Kenarda kaldı','Sahte boş'][q.r],tr(q.tw)+' ms',tr(q.r<2?4:q.d)+' mm'];
-  el('labCaption').textContent=['Tırnak, yuvanın duvarına varmadan sonuna kadar girdi. Pedalda hafif bir tık hissedersin.','Tırnak tam girmeden duvara dayandı, sonra kayarak yerine oturdu. Sesi duyarsın, köşeler her seferinde biraz aşınır.','Yalnız ucu tuttu. Gazı açınca yük köşeye biner ve tırnak geri atabilir: vites atmasının başlangıcı budur.','Yuva geçip gitti, tırnak yüzeye çarpıp sekti. Eski vites çıktığı, yenisi girmediği için motor boşta bağırır.'][q.r]}
- else if(lab===1){el('av').textContent=tr(a,0)+' dev/dk';el('bv').textContent=b+'. vites';const X=r=>70+(r-0)*.0575,Y=v=>275-v*.93,C=['#ff866f','#ffb35a','#ffda64','#72e0c4','#56cfff','#b7a2ff'];
+ if(lab===0){el('av').textContent=tr(a,0)+' dev/dk';el('bv').textContent=b+'. vites';const X=r=>70+(r-0)*.0575,Y=v=>275-v*.93,C=['#ff866f','#ffb35a','#ffda64','#72e0c4','#56cfff','#b7a2ff'];
   for(const v of[0,50,100,150,200,250])s+=`<path d="M70 ${Y(v)}H760" stroke="#48514e"/>`+text(40,Y(v)+6,v,undefined,undefined,15);for(const r of[2000,4000,6000,8000,10000,12000])s+=text(X(r),308,tr(r,0),undefined,undefined,15);
   for(let g=1;g<=6;g++){const on=g===b;s+=`<path d="M${X(1000)} ${Y(kmh(1000,g))}L${X(12000)} ${Y(kmh(12000,g))}" stroke="${C[g-1]}" stroke-width="${on?6:2.5}" opacity="${on?1:.5}"/>`+text(X(12000)+18,Y(kmh(12000,g))+6,g,C[g-1])}
   const v=kmh(a,b),r2=b<6?rpmAt(v,b+1):0;s+=`<path d="M${X(a)} 275V${Y(v)}H70" fill="none" stroke="#fff" stroke-dasharray="5 6" stroke-width="2"/>`;if(b<6)s+=`<path d="M${X(a)} ${Y(v)}H${X(r2)}" stroke="#fff" stroke-width="3"/><circle cx="${X(r2)}" cy="${Y(v)}" r="7" fill="${C[b]}" stroke="#102021" stroke-width="2"/>`;s+=`<circle cx="${X(a)}" cy="${Y(v)}" r="9" fill="${C[b-1]}" stroke="#102021" stroke-width="2"/>`;
@@ -304,7 +291,7 @@ function paint(){
   el('labCaption').textContent=r>L?'Debriyajı bırakırsan motor sınırın '+tr(Math.round((r-L)/100)*100,0)+' devir üstüne zorlanır. Supaplar pistona çarpabilir. Arka lastik de kilitlenip kayabilir.':r>L*.9?'Motor dayanır, ama arka tekerleğe binen motor freni çok sert olur. Yağmurda ya da yatıkken arka kayar.':r<2000?'Motor bu viteste zorlanır, titrer. Gaz verince toparlanamaz, bir vites küçült.':'Devir güvenli bölgede. Yine de debriyajı bırakırken gazı biraz açıp devri yaklaştırırsan geçiş yumuşar.'}
  el('curveLab').innerHTML=s;n.forEach((q,i)=>el('num'+i).textContent=q)
 }
-const pres=[[['Debriyaj çekili, kararlı ayak',250,120],['Çekingen ayak',1200,30],['Debriyajsız, gaz açık',2300,150]],[['Şehir: 3. vites',4000,3],['Yolda: 6. vites',5500,6],['Birinci, sona kadar',12000,1]],[['Sakin: 80’de üçüncü',80,3],['120’de ikinci',120,2],['120’de yanlışlıkla birinci',120,1]]];
+const pres=[[['Şehir: 3. vites',4000,3],['Yolda: 6. vites',5500,6],['Birinci, sona kadar',12000,1]],[['Sakin: 80’de üçüncü',80,3],['120’de ikinci',120,2],['120’de yanlışlıkla birinci',120,1]]];
 function setLab(i){lab=i;const o=info[i];el('labh').textContent=o.h;el('labp').textContent=o.p;el('labs').textContent=o.s;o.l.forEach((q,j)=>el('l'+j).textContent=q);[[A,o.a,'at'],[B,o.b,'bt']].forEach(([e,v,t])=>{el(t).textContent=v[0];e.min=v[1];e.max=v[2];e.step=v[3];e.value=v[4]});el('labtip').innerHTML='<strong>Deneyin püf noktası</strong> · ';el('labtip').append(o.tip);
  el('pre').replaceChildren(...pres[i].map(([t,a,b])=>{const e=document.createElement('button');e.textContent=t;e.onclick=()=>{A.value=a;B.value=b;paint()};return e}));all('[data-lab]').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));paint()}
 A.oninput=B.oninput=paint;all('[data-lab]').forEach((b,i)=>b.onclick=()=>setLab(i));setLab(0);

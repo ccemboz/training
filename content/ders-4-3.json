@@ -13,7 +13,7 @@
   "image": "ders-4-3.webp",
   "alt": "Sıralı şanzıman modelinde pedal, vites tamburu, üç sarı çatal, turuncu giriş mili, mavi çıkış mili ve altı dişli çifti.",
   "exercise": "120 km/sa hızda vitesi birer birer küçült. Motorun hangi viteste devir sınırını aştığını bul.",
-  "note": "Oranlar Honda CB650R kılavuzundan alındı. Dişli yerleşimi ve tırnak deneyi temsilidir.",
+  "note": "Oranlar Honda CB650R kılavuzundan alındı. Dişli yerleşimi temsilidir.",
   "sources": [
     [
       "Honda · CB650R vites oranları",
@@ -40,5 +40,5 @@
       "https://motoamerica.com/?p=22003"
     ]
   ],
-  "updatedAt": "2026-12-22T16:20:34Z"
+  "updatedAt": "2026-12-22T17:26:09Z"
 }
