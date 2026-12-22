@@ -1,0 +1,46 @@
+{
+  "name": "Ön amortisör: geleneksel ve ters (USD)",
+  "lead": "Önce iki tipi yan yana gör: hangi boru sabit, hangisi tekerlekle gezer? Sonra USD’nin içine gir, ön yükü ve sönümlemeyi değiştir.",
+  "desc": "Geleneksel ve USD’yi yan yana gör. Tümsekte, frende ve keçe kaçırınca ne değiştiğini izle, sonra ayarları dene.",
+  "alt": "Altın renkli dış boruları ve aks yuvalarıyla iki ters ön amortisör.",
+  "title": "Tekerlek yükselirken ön amortisör neden kısalır?",
+  "paragraphs": [
+    "Ön aks, tekerlekle birlikte yukarı hareket eder. Aksa bağlı krom iç borular, alt ve üst mesnetlerin tuttuğu dış borulara girer. Şasi de yükselir ama tekerlek kadar hızlı yükselmediğinde yay sıkışır ve enerji depolar.",
+    "USD, İngilizce upside down ifadesinin kısaltmasıdır. Geleneksel ön amortisörde mesnetler ince iç boruları tutar. Burada geniş dış borular üstte kalır.",
+    "Yay sıkışırken depoladığı enerjiyi uzarken geri verir. Kartuş içindeki yağ dar geçitlerden akarken harekete direnç gösterir. Bu direnç salınımı azaltır ve mekanik enerjinin bir kısmını ısıya dönüştürür.",
+    "Mil kartuşa girer. Pistonun altındaki yağın bir bölümü çekvalften üst hazneye geçer. İçeri giren milin kapladığı hacim kadar yağ da taban valfindeki ince çelik pulların kenarlarını esneterek dış hazneye akar.",
+    "Yay uzarken mil dışarı çıkar. Üst haznedeki yağ, pistondaki geri açılma pullarını esneterek alt hazneye geçer. Taban çekvalfi açılır ve dış hazneden gelen yağ milin boşalttığı hacmi doldurur.",
+    "Çukura girerken tekerlek aşağı iner ve ön amortisör uzar. Çıkışta yol yeniden yükselir ve ön amortisör sıkışır. Hangi valfin çalıştığını anlamak için aksın mesnetlere yaklaşıp yaklaşmadığını izle."
+  ],
+  "exercise": "Yolu orta ayarlarda geç. Yalnızca geri açılma sönümlemesini artırıp aynı yolu tekrarla. Tümsekten sonra ön amortisörün ne kadar hızlı uzadığını karşılaştır. Sonra ön yükü değiştir ve başlangıç çökmesine bak.",
+  "note": "Modelde strok 120 mm ile sınırlıdır. Valf pullarının esnemesi görünürlük için büyütülmüştür.",
+  "sources": [
+    [
+      "Race Tech · Kartuş ve valf parçaları",
+      "https://racetech.com/wp-content/uploads/ip-fmgv-s2050c-1c1r1cart.pdf"
+    ],
+    [
+      "Yamaha Motor · Teleskopik ön amortisör",
+      "https://global.yamaha-motor.com/business/mc/mc-tech/standard-technology/telescopic.html"
+    ],
+    [
+      "BMW Motorrad · USD ön amortisör",
+      "https://bmwmotorcycles.com/en/engineering/detail/suspension/usd-fork.html"
+    ],
+    [
+      "Motorcycle Mojo · Neden ters?",
+      "https://motorcyclemojo.com/2016/01/why-invert-a-fork/"
+    ],
+    [
+      "RevZilla · Ters ön amortisör",
+      "https://www.revzilla.com/common-tread/why-things-are-inverted-forks"
+    ],
+    [
+      "TVS Motor · Artılar ve eksiler",
+      "https://tvsmotor.com/media/blog/upside-down-telescopic-forks-advantages-and-disadvantages"
+    ]
+  ],
+  "code": "7.1",
+  "image": "ders-7-1.webp",
+  "updatedAt": "2026-12-22T17:30:56Z"
+}

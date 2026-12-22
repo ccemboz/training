@@ -1,4 +1,11 @@
 (async()=>{
+ // 7.2 USD dersi 7.1 oldu: ilerleme kaydını bir kez taşı
+ try{if(!localStorage.getItem('atolye-7-1-tasindi')){
+   const key='atolye-tamamlanan',v=JSON.parse(localStorage.getItem(key)||'[]');
+   if(Array.isArray(v)&&v.includes('7.2'))localStorage.setItem(key,JSON.stringify([...new Set(v.map(c=>c==='7.2'?'7.1':c))]));
+   if(localStorage.getItem('atolye-son-ders')==='7.2')localStorage.setItem('atolye-son-ders','7.1');
+   localStorage.setItem('atolye-7-1-tasindi','1');
+ }}catch{}
  const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
  const text=(s,t)=>{const e=$(s);if(e)e.textContent=t};
  const element=(tag,t)=>{const el=document.createElement(tag);if(t!=null)el.textContent=t;return el};
@@ -81,7 +88,7 @@
      const img=element('img');img.src='content/'+d.image;img.alt=d.alt;
      const ul=element('ul');sources(ul,d);
      reader.append(img,element('h2',d.title),...d.paragraphs.map(p=>element('p',p)),element('h2','Kendini dene'),element('p',d.exercise),element('p',d.note),element('h2','Kaynaklar'),ul);
-    }else if(d.code==='7.2'){
+    }else if(d.code==='7.1'){
      text('.usd-read article h2',d.title);
      all('.usd-read article p:not(.eyebrow)').forEach((p,i)=>p.textContent=d.paragraphs[i]);
      text('.quiz + .usd-meta',d.note);
@@ -110,7 +117,7 @@
      button.onclick=()=>{Workshop.markCompleted(record.code);update()};update();
     };
     document.addEventListener('workshop-access',start);if(Workshop.requireAccess())start();
-  }else await script(home?'home':info.current==='7.2'?'usd-page':'lesson');
+  }else await script(home?'home':info.current==='7.1'?'usd-page':'lesson');
  }catch(e){
   console.error(e);
   const msg=element('p','Ders verileri yüklenemedi. ');msg.className='shell';msg.setAttribute('role','alert');

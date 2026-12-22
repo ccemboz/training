@@ -8,9 +8,9 @@
  ['Rebound · %90','Tümseğin ardından turuncu eğrinin ne kadar hızlı düştüğünü izle. Rebound değerini %10’a indirip tekrar oynat. En yüksek açılma hızındaki değişimi karşılaştır.']
  ];
  const questions=[
- ['Aynı yükle düz zeminde çatalın daha az çökmesini istiyorsun.',0,'Ön yük arttıkça aynı yük altında çatal daha az çöker.'],
- ['Tümseğe çıkarken çatal çok hızlı sıkışıyor.',1,'Sıkışma sönümünü artırmak içeri doğru hareketi yavaşlatır.'],
- ['Tümsekten sonra çatal çok hızlı uzuyor.',2,'Geri açılma sönümü yayın çatalı uzatma hızını kontrol eder.']
+ ['Aynı yükle düz zeminde ön amortisörün daha az çökmesini istiyorsun.',0,'Ön yük arttıkça aynı yük altında ön amortisör daha az çöker.'],
+ ['Tümseğe çıkarken ön amortisör çok hızlı sıkışıyor.',1,'Sıkışma sönümünü artırmak içeri doğru hareketi yavaşlatır.'],
+ ['Tümsekten sonra ön amortisör çok hızlı uzuyor.',2,'Geri açılma sönümü yayın ön amortisörü uzatma hızını kontrol eder.']
  ];
  const choices=['Ön yükü artır','Compression’ı artır','Rebound’u artır'];
  questions.forEach(([q,answer,why],i)=>{
@@ -27,9 +27,9 @@
  function setup(){
   if(ready)return;ready=true;
   get('fork-work').hidden=get('finish-line').hidden=false;
-  Workshop.write('atolye-son-ders','7.2');
-  const done=()=>{const yes=Workshop.completed().includes('7.2');get('complete').setAttribute('aria-pressed',yes);get('complete').textContent=yes?'Ders tamamlandı':'Dersi tamamla'};
-  get('complete').onclick=()=>{Workshop.markCompleted('7.2');done()};done();
+  Workshop.write('atolye-son-ders','7.1');
+  const done=()=>{const yes=Workshop.completed().includes('7.1');get('complete').setAttribute('aria-pressed',yes);get('complete').textContent=yes?'Ders tamamlandı':'Dersi tamamla'};
+  get('complete').onclick=()=>{Workshop.markCompleted('7.1');done()};done();
   const sim=()=>frame.contentWindow.forkLesson;
   const tests=document.querySelectorAll('[data-test]');
   function run(action,value){

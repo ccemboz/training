@@ -75,7 +75,7 @@ def index(stage):
         code=d["code"]
         require(code in ALLOWED and path.name=="ders-"+code.replace(".","-")+".json",path.name+" code mismatch")
         require(isinstance(d["paragraphs"],list) and d["paragraphs"] and all(map(valid_text,d["paragraphs"])),path.name)
-        if code=="7.2":require(len(d["paragraphs"])==6,"7.2 needs six paragraphs")
+        if code=="7.1":require(len(d["paragraphs"])==6,"7.1 needs six paragraphs")
         require(isinstance(d["sources"],list) and d["sources"],"Missing sources")
         for pair in d["sources"]:
             require(isinstance(pair,list) and len(pair)==2 and all(map(valid_text,pair)) and pair[1].startswith("https://") and urlsplit(pair[1]).hostname,path.name+" invalid source")
