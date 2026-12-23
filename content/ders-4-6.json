@@ -1,0 +1,36 @@
+{
+  "code": "4.6",
+  "name": "Quickshifter",
+  "desc": "Pedala bas, sensörün motoru nasıl susturduğunu ağır çekimde izle. Kesme süresini değiştir, üç vites geçişini yarıştır.",
+  "lead": "Debriyajı çekmeden, gazı kesmeden vites nasıl geçer?",
+  "title": "Haber önden gider, dişli arkadan",
+  "paragraphs": [
+    "Gaz açıkken motorun torku dişlilerin tırnaklarını birbirine bastırır, vites kolay çıkmaz. Quickshifter (debriyajsız hızlı vites) bu yükü bir anlığına kaldırır.",
+    "Vites çubuğundaki sensör pedala basıldığını anlar. Bilgisayar ateşlemeyi ya da yakıtı milisaniyeler boyunca keser, dişli kayar ve güç geri gelir.",
+    "Kesinti kısa olursa tırnaklar tam girmeden çarpar. Uzun olursa motosiklet silkelenir.",
+    "Bazı sistemler vites küçültürken otomatik ara gaz da verir. Kalkışta ve dururken debriyaj yine gerekir."
+  ],
+  "image": "ders-4-6.webp",
+  "alt": "Şanzımanın içi: vites dişlisinin kırmızılaşan tırnakları, kayan halkanın sarı tırnakları ve vites çatalı.",
+  "exercise": "Kesme süresini 35, 68 ve 130 milisaniyeye getir. Tork döndüğünde tırnağın nerede olduğunu karşılaştır.",
+  "note": "Kuvvet, devir ve tırnağın oturma süreleri örnek değerdir. Gerçek süre motosiklete ve vitese göre değişir.",
+  "sources": [
+    [
+      "Quickshifter nedir, nasıl çalışır?",
+      "https://www.harley-davidson.com/us/en/content/expert-advice/what-is-a-motorcycle-quickshifter.html"
+    ],
+    [
+      "Geçiş süreleri",
+      "https://www.rideapart.com/news/253952/ask-rideapart-how-do-motorcycle-quick-shifters-work/"
+    ],
+    [
+      "Kesme süresi ayarı · Kullanım kılavuzu",
+      "https://www.scribd.com/document/562426451/HM-Plus-PC-User-Guide"
+    ],
+    [
+      "Vites büyütme şartları · 1000 cc spor motosiklet kılavuzu",
+      "https://manualslib.com/manual/2755477/Yamaha-Yzf-R1.html?page=20"
+    ]
+  ],
+  "updatedAt": "2026-12-23T10:28:29Z"
+}
