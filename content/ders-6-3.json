@@ -1,0 +1,44 @@
+{
+  "code": "6.3",
+  "name": "Salıncak",
+  "desc": "Beş salıncağı karşılaştır, tekerleği sök, gaz verince arkanın neden çöktüğünü ya da kalktığını gör.",
+  "lead": "Gaz verince ağırlık arkaya biniyor. Arka neden her zaman çökmüyor?",
+  "title": "Tekerleği sökünce geride ne kalıyor?",
+  "paragraphs": [
+    "Çift kollu salıncakta tekerlek aksla birlikte sökülür. Tek kolluda göbek, dişli ve zincir kolda kalır, yalnız tekerlek çıkar. Şaftlı tek kolda zincirin yerini kolun içinden geçen şaft alır.",
+    "Hızlanırken yük arkaya geçer ve arkayı bastırır. Zincirin çekişi ile eğik duran salıncak ise arkayı kaldırmaya çalışır. Hangisi ağır basarsa arka o yöne gider.",
+    "Klasik şaftlı sistemde dişli kutusu kola sabittir, gaz verince arka yükselir. Paralever’deki ikinci kol bu etkiyi azaltır.",
+    "Uzun salıncak dingil mesafesini uzatır ve ön tekerleğin kalkmasını geciktirir. Motosiklet yattığında ise kolun yana esnemesi tümseği yutmaya yardım eder."
+  ],
+  "image": "ders-6-3.webp",
+  "alt": "Tek kollu salıncak modeli: sökülmüş arka tekerlek, turuncu tekerlek somunu, kolda kalan göbek, fren diski ve zincir.",
+  "exercise": "Salıncak açısını 4 dereceye indir, sonra yalnız pivotu yükselterek arkayı sıfıra getirmeyi dene. Hangi ayarın daha güçlü olduğunu bul.",
+  "note": "Motosikletin ölçüleri ve ağırlığı örnektir. Gazdaki hareket ve ön tekerleğin kalkma sınırı bu değerlerden hesaplanır.",
+  "sources": [
+    [
+      "Honda · Pro-Arm",
+      "https://global.honda/jp/tech/Pro_arm/"
+    ],
+    [
+      "MoreBikes · Tek kollu salıncak",
+      "https://morebikes.co.uk/?p=281319"
+    ],
+    [
+      "SuspAct · Gazda çökme",
+      "https://suspact.com/Anti_Squat.html"
+    ],
+    [
+      "Cycle World · Paralever",
+      "https://magazine.cycleworld.com/article/1988/07/1/bmw-paralever"
+    ],
+    [
+      "Cycle World · Ön tekerin kalkma sınırı",
+      "https://cycleworld.com/blogs/ask-kevin/motorcycle-wheelie-limit-explained"
+    ],
+    [
+      "Cycle World · Yana esneme",
+      "https://issues.cycleworld.com/article/2012/8/1/eraser-stick-management"
+    ]
+  ],
+  "updatedAt": "2026-12-23T06:01:10Z"
+}

@@ -1,5 +1,5 @@
 {
-  "latest": "7.2",
+  "latest": "6.3",
   "chapters": [
     [
       "Motor",
@@ -45,7 +45,7 @@
       [
         "Zincir",
         "Kayış",
-        "Kardan"
+        "Şaft"
       ]
     ],
     [
@@ -76,6 +76,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "6.3",
+      "name": "Salıncak",
+      "desc": "Beş salıncağı karşılaştır, tekerleği sök, gaz verince arkanın neden çöktüğünü ya da kalktığını gör.",
+      "updatedAt": "2026-12-23T06:01:10Z",
+      "image": "ders-6-3.webp",
+      "alt": "Tek kollu salıncak modeli: sökülmüş arka tekerlek, turuncu tekerlek somunu, kolda kalan göbek, fren diski ve zincir.",
+      "chapter": "Şasi ve geometri",
+      "file": "ders-6-3-salincak.html",
+      "model": true,
+      "json": "content/ders-6-3.json",
+      "search": "Salıncak Beş salıncağı karşılaştır, tekerleği sök, gaz verince arkanın neden çöktüğünü ya da kalktığını gör. Gaz verince ağırlık arkaya biniyor. Arka neden her zaman çökmüyor? Tekerleği sökünce geride ne kalıyor? Çift kollu salıncakta tekerlek aksla birlikte sökülür. Tek kolluda göbek, dişli ve zincir kolda kalır, yalnız tekerlek çıkar. Şaftlı tek kolda zincirin yerini kolun içinden geçen şaft alır. Hızlanırken yük arkaya geçer ve arkayı bastırır. Zincirin çekişi ile eğik duran salıncak ise arkayı kaldırmaya çalışır. Hangisi ağır basarsa arka o yöne gider. Klasik şaftlı sistemde dişli kutusu kola sabittir, gaz verince arka yükselir. Paralever’deki ikinci kol bu etkiyi azaltır. Uzun salıncak dingil mesafesini uzatır ve ön tekerleğin kalkmasını geciktirir. Motosiklet yattığında ise kolun yana esnemesi tümseği yutmaya yardım eder."
+    },
     {
       "code": "7.2",
       "name": "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
