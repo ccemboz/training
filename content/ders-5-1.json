@@ -1,0 +1,44 @@
+{
+  "code": "5.1",
+  "name": "Zincir ve kayış",
+  "desc": "Baklayı parçalarına ayır, salıncağı oynatıp zincirin nerede gerildiğini gör, dişli oranını ve aşınmayı dene.",
+  "lead": "Salıncak hareket ederken zincir neden bir gerilip bir gevşiyor?",
+  "title": "Gücü arka tekerleğe ne taşıyor?",
+  "paragraphs": [
+    "Ön dişli pivotun biraz önünde durur. Salıncak inip kalkarken aks ile ön dişlinin arası değişir, zincirin boyu değişmez. Üçü aynı çizgiye gelince zincir en gergin hâlini alır.",
+    "Zincirin uzayan yeri plakaları değil, pim ile burcun arasıdır. O-ring’ler fabrikada doldurulan gresi orada tutar. Aralar açıldıkça makaralar arka dişlinin dişlerine tırmanır, sonunda atlar.",
+    "Kayışta çekişi içindeki kordlar taşır, dişler yükü kasnaktan alır. Yağ istemez ve sessizdir. Taştan ve keskin kıvrılmadan zarar görür.",
+    "520, 525 ve 530 zincirin adımı aynı, iç genişliği farklıdır. Zincir ve dişliler aynı ölçüden seçilir."
+  ],
+  "image": "ders-5-1.webp",
+  "alt": "Parçalarına ayrılmış zincir baklası: dış ve iç plakalar, turuncu O-ring’ler, makaralar, mavi burçlar ve pimlerdeki sarı gres.",
+  "exercise": "Boşluğu yan ayakta 20 mm’ye ayarla, sonra tekerleği sürücünün bindiği konuma getir. Zincirde boşluk kalıp kalmadığına bak.",
+  "note": "Motosikletin ölçüleri örnektir. Gerçek boşluk aralığı ve ölçüm şekli kullanım kılavuzunda yazar.",
+  "sources": [
+    [
+      "Cycle World · Son aktarma nasıl çalışır?",
+      "https://issues.cycleworld.com/article/1984/10/1/how-motorcycles-work-5"
+    ],
+    [
+      "Horizons Unlimited · Zincir boşluğu",
+      "https://horizonsunlimited.com/node/2542"
+    ],
+    [
+      "Motorcyclist · Zincir bakımı",
+      "https://motorcyclistonline.com/drive-chain-maintenance-drive-time"
+    ],
+    [
+      "Kawasaki · 20 bakla sınırı",
+      "https://www.manualowl.com/am/Kawasaki/2015-KX250F/Manual/10131?page=92"
+    ],
+    [
+      "Harley-Davidson · Kayış kontrolü",
+      "https://serviceinfo.harley-davidson.com/sip/service/procedure/2153250976973228711/BLAISE/1824280/en_US?nid=11453"
+    ],
+    [
+      "Indian · Kayış değişimi",
+      "https://www.indianmotorcycle.com/en-ca/self-help/article/KA-01217/"
+    ]
+  ],
+  "updatedAt": "2026-12-23T06:21:10Z"
+}

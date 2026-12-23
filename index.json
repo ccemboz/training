@@ -1,5 +1,5 @@
 {
-  "latest": "6.3",
+  "latest": "5.1",
   "chapters": [
     [
       "Motor",
@@ -43,8 +43,7 @@
     [
       "Son tahrik",
       [
-        "Zincir",
-        "Kayış",
+        "Zincir ve kayış",
         "Şaft"
       ]
     ],
@@ -76,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "5.1",
+      "name": "Zincir ve kayış",
+      "desc": "Baklayı parçalarına ayır, salıncağı oynatıp zincirin nerede gerildiğini gör, dişli oranını ve aşınmayı dene.",
+      "updatedAt": "2026-12-23T06:21:10Z",
+      "image": "ders-5-1.webp",
+      "alt": "Parçalarına ayrılmış zincir baklası: dış ve iç plakalar, turuncu O-ring’ler, makaralar, mavi burçlar ve pimlerdeki sarı gres.",
+      "chapter": "Son tahrik",
+      "file": "ders-5-1-zincir-ve-kayis.html",
+      "model": true,
+      "json": "content/ders-5-1.json",
+      "search": "Zincir ve kayış Baklayı parçalarına ayır, salıncağı oynatıp zincirin nerede gerildiğini gör, dişli oranını ve aşınmayı dene. Salıncak hareket ederken zincir neden bir gerilip bir gevşiyor? Gücü arka tekerleğe ne taşıyor? Ön dişli pivotun biraz önünde durur. Salıncak inip kalkarken aks ile ön dişlinin arası değişir, zincirin boyu değişmez. Üçü aynı çizgiye gelince zincir en gergin hâlini alır. Zincirin uzayan yeri plakaları değil, pim ile burcun arasıdır. O-ring’ler fabrikada doldurulan gresi orada tutar. Aralar açıldıkça makaralar arka dişlinin dişlerine tırmanır, sonunda atlar. Kayışta çekişi içindeki kordlar taşır, dişler yükü kasnaktan alır. Yağ istemez ve sessizdir. Taştan ve keskin kıvrılmadan zarar görür. 520, 525 ve 530 zincirin adımı aynı, iç genişliği farklıdır. Zincir ve dişliler aynı ölçüden seçilir."
+    },
     {
       "code": "6.3",
       "name": "Salıncak",
