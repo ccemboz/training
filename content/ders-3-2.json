@@ -1,0 +1,36 @@
+{
+  "code": "3.2",
+  "name": "Ateşleme avansı",
+  "desc": "Kıvılcımın anını değiştir, alevi ve basıncı izle. Rötarı, vuruntuyu ve erken tutuşmayı karşılaştır, en iyi avansı kendin bul.",
+  "lead": "Buji neden piston tepeye varmadan çakıyor?",
+  "title": "Aynı motor, beş farklı an",
+  "paragraphs": [
+    "Karışım bir anda patlamaz, yanarak ilerler. Kıvılcım bu yüzden piston üst ölü noktaya varmadan çakar. Bu öne alma açısına avans denir.",
+    "Rötarda alev pistona yetişemez, enerji egzoza gider. Fazla avansta basınç, yükselen pistona karşı çalışır.",
+    "Vuruntuda köşedeki karışım alevi beklemeden yanar. Erken tutuşmada ise karışımı buji değil, kızgın bir nokta başlatır.",
+    "Devir arttıkça piston aynı sürede daha çok yol alır, avans da büyür."
+  ],
+  "image": "ders-3-2.webp",
+  "alt": "Kesit silindir: bujiden yayılan turuncu alev, köşelerde mavi yanmamış karışım, supaplar ve piston.",
+  "exercise": "4.000 devirde avansı 5, 29 ve 58 dereceye getir. Basınç tepesinin yerini ve elde edilen işi karşılaştır.",
+  "note": "Basınç ve tork eğrileri örnek bir motor için hesaplandı. Vuruntu sınırı her motorda farklıdır.",
+  "sources": [
+    [
+      "Avans, yanma süresi ve basınç tepesi · Mühendislik kaynağı",
+      "https://taylorandfrancis.com/knowledge/Engineering_and_technology/Automotive_engineering/Ignition_timing"
+    ],
+    [
+      "Ateşleme avansı nasıl çalışır?",
+      "https://www.hpacademy.com/courses/bare-minimum-tuning-knowledge/ignition-timing-explained/"
+    ],
+    [
+      "15° ve 35° avans · 125 cc servis kılavuzu",
+      "https://www.scribd.com/document/546630938/hyosumg-RX125"
+    ],
+    [
+      "Motosiklette vuruntu sensörü",
+      "https://www.cycleworld.com/2015/07/15/ask-kevin-do-motorcycle-engines-use-knock-sensors"
+    ]
+  ],
+  "updatedAt": "2026-12-23T11:10:11Z"
+}

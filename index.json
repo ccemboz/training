@@ -1,5 +1,5 @@
 {
-  "latest": "3.1",
+  "latest": "3.2",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "3.2",
+      "name": "Ateşleme avansı",
+      "desc": "Kıvılcımın anını değiştir, alevi ve basıncı izle. Rötarı, vuruntuyu ve erken tutuşmayı karşılaştır, en iyi avansı kendin bul.",
+      "updatedAt": "2026-12-23T11:10:11Z",
+      "image": "ders-3-2.webp",
+      "alt": "Kesit silindir: bujiden yayılan turuncu alev, köşelerde mavi yanmamış karışım, supaplar ve piston.",
+      "chapter": "Ateşleme",
+      "file": "ders-3-2-atesleme-avansi.html",
+      "model": true,
+      "json": "content/ders-3-2.json",
+      "search": "Ateşleme avansı Kıvılcımın anını değiştir, alevi ve basıncı izle. Rötarı, vuruntuyu ve erken tutuşmayı karşılaştır, en iyi avansı kendin bul. Buji neden piston tepeye varmadan çakıyor? Aynı motor, beş farklı an Karışım bir anda patlamaz, yanarak ilerler. Kıvılcım bu yüzden piston üst ölü noktaya varmadan çakar. Bu öne alma açısına avans denir. Rötarda alev pistona yetişemez, enerji egzoza gider. Fazla avansta basınç, yükselen pistona karşı çalışır. Vuruntuda köşedeki karışım alevi beklemeden yanar. Erken tutuşmada ise karışımı buji değil, kızgın bir nokta başlatır. Devir arttıkça piston aynı sürede daha çok yol alır, avans da büyür."
+    },
     {
       "code": "3.1",
       "name": "CDI ateşleme",
