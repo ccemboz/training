@@ -1,5 +1,5 @@
 {
-  "latest": "3.2",
+  "latest": "4.4",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "4.4",
+      "name": "Çift kavramalı şanzıman (DCT)",
+      "desc": "İki debriyajın yer değiştirmesini ağır çekimde izle. Devir teslim anını sen ayarla, D ve S modunu karşılaştır.",
+      "updatedAt": "2026-12-23T11:28:41Z",
+      "image": "ders-4-4.webp",
+      "alt": "Kesik çift debriyaj, iç içe iki mil, turuncu tek ve mavi çift vites dişlileri, çatallar ve vites tamburu.",
+      "chapter": "Aktarma",
+      "file": "ders-4-4-cift-kavramali-sanziman.html",
+      "model": true,
+      "json": "content/ders-4-4.json",
+      "search": "Çift kavramalı şanzıman (DCT) İki debriyajın yer değiştirmesini ağır çekimde izle. Devir teslim anını sen ayarla, D ve S modunu karşılaştır. Güç hiç kesilmeden vites nasıl değişir? Tek ve çift vitesler ayrı yollarda Çift kavramalı şanzımanda iki debriyaj var. Biri 1, 3 ve 5. vitesi, öteki 2, 4 ve 6. vitesi sürer. İki grubun milleri iç içe geçer ve birbirinden bağımsız döner. Vites emri gelince sıradaki vites, debriyajı açıkken takılır. Buna ön seçim denir. Sonra bir debriyaj bırakırken öteki kavrar. Tork aktarıldığı için tekerlekteki çekiş kesilmez. Debriyajları yağ basıncı sıkıştırır. Motor susunca ikisi de açılır, bu yüzden park freni gerekir."
+    },
     {
       "code": "3.2",
       "name": "Ateşleme avansı",
