@@ -1,0 +1,36 @@
+{
+  "code": "4.5",
+  "name": "CVT varyatör",
+  "desc": "Hızı artır, kayışın iki kasnak arasında nasıl yer değiştirdiğini izle. Baga ağırlığını değiştir, yokuşa çık, 3’lü ve 5’li pabucu karşılaştır.",
+  "lead": "Vites yoksa scooter hızlanırken oranı kim değiştiriyor?",
+  "title": "Kayış yer değiştiriyor, oran değişiyor",
+  "paragraphs": [
+    "Ön kasnağın içindeki baga (galet) denen küçük silindirler, motor hızlandıkça merkezkaç kuvvetiyle dışa savrulur. Hareketli yüzü iter, kayış önde dışa tırmanır.",
+    "Kayışın boyu değişmediği için arkada içe gömülür. Oran basamaksız uzar, motor devri neredeyse sabit kalırken scooter hızlanır.",
+    "Yokuşta arka kasnaktaki yay ve tork kamı yüzleri kapatır, oran yeniden kısalır.",
+    "Kayış daralınca ya da bagalar aşınınca kayış dış kenara çıkamaz ve son hız düşer."
+  ],
+  "image": "ders-4-5.webp",
+  "alt": "Sökülmüş ön kasnak: sırt plakası, sarı bagalar, hareketli yüz, dişli kayış ve sabit yüz.",
+  "exercise": "Hızı 45 km/h’de tut, hafif, standart ve ağır bagayı sırayla dene. Motor devrini üçünde karşılaştır.",
+  "note": "Oran sınırları 150 cc’lik bir scooter’ın kılavuzundan. Devir, hız ve kuvvetler örnek değerdir.",
+  "sources": [
+    [
+      "Kayışlı CVT ve elektronik kumanda · Teknik makale",
+      "https://global.honda/en/technical-review/PDF/017-1/017-1_73e.pdf"
+    ],
+    [
+      "Kayış oranı · 150 cc scooter servis kılavuzu",
+      "https://www.todomecanica.com/component/k2/download/7684_2922bc3c055f9ba07aa6905bea244953.html"
+    ],
+    [
+      "Kayış ve baga sınırları · 125 cc servis verisi",
+      "https://www.scribd.com/document/707377911/Sm-Nsc125-Elite-Repa"
+    ],
+    [
+      "Kuru santrifüj debriyajda titreme · Araştırma",
+      "https://saemobilus.sae.org/papers/a-study-dry-centrifugal-clutch-judder-2005-32-0057"
+    ]
+  ],
+  "updatedAt": "2026-12-23T10:18:38Z"
+}

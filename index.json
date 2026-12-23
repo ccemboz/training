@@ -1,5 +1,5 @@
 {
-  "latest": "2.3",
+  "latest": "4.5",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "4.5",
+      "name": "CVT varyatör",
+      "desc": "Hızı artır, kayışın iki kasnak arasında nasıl yer değiştirdiğini izle. Baga ağırlığını değiştir, yokuşa çık, 3’lü ve 5’li pabucu karşılaştır.",
+      "updatedAt": "2026-12-23T10:18:38Z",
+      "image": "ders-4-5.webp",
+      "alt": "Sökülmüş ön kasnak: sırt plakası, sarı bagalar, hareketli yüz, dişli kayış ve sabit yüz.",
+      "chapter": "Aktarma",
+      "file": "ders-4-5-cvt-varyator.html",
+      "model": true,
+      "json": "content/ders-4-5.json",
+      "search": "CVT varyatör Hızı artır, kayışın iki kasnak arasında nasıl yer değiştirdiğini izle. Baga ağırlığını değiştir, yokuşa çık, 3’lü ve 5’li pabucu karşılaştır. Vites yoksa scooter hızlanırken oranı kim değiştiriyor? Kayış yer değiştiriyor, oran değişiyor Ön kasnağın içindeki baga (galet) denen küçük silindirler, motor hızlandıkça merkezkaç kuvvetiyle dışa savrulur. Hareketli yüzü iter, kayış önde dışa tırmanır. Kayışın boyu değişmediği için arkada içe gömülür. Oran basamaksız uzar, motor devri neredeyse sabit kalırken scooter hızlanır. Yokuşta arka kasnaktaki yay ve tork kamı yüzleri kapatır, oran yeniden kısalır. Kayış daralınca ya da bagalar aşınınca kayış dış kenara çıkamaz ve son hız düşer."
+    },
     {
       "code": "2.3",
       "name": "Elektronik gaz kelebeği",
