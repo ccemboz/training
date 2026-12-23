@@ -1,0 +1,44 @@
+{
+  "code": "5.2",
+  "name": "Şaft",
+  "desc": "Salıncağın içini aç, mafsalı bük, aynayla mahrutiyi dönerken gör. Şaftın neden titrediğini ve arkayı neden kaldırdığını dene.",
+  "lead": "Salıncak inip kalkarken içindeki şaft nasıl dönmeye devam ediyor?",
+  "title": "Gücün geçtiği yol",
+  "paragraphs": [
+    "Şaft bükülmez, uçlarındaki mafsallar bükülür. İki çatalın arasındaki istavroz, miller arasındaki açı değişirken de dönüşü karşıya geçirir.",
+    "Açılı çalışan tek mafsal şaftı bir hızlandırıp bir yavaşlatır. İki mafsalın açısı eşitse ve çatallar doğru hizadaysa tekerlek tarafı düzgün döner.",
+    "Arkadaki küçük dişliye mahruti, büyüğüne ayna denir. Dönüşü 90 derece çevirip yavaşlatırlar. Kutunun kendi yağı vardır.",
+    "Şaft temiz ve sessizdir ama ağır ve pahalıdır. Yağı, mafsalları ve körükleri kontrol ister. İçeri giren su pas yapar."
+  ],
+  "image": "ders-5-2.webp",
+  "alt": "Kapağı açılmış arka dişli kutusu: altın renkli ayna, turuncu mahruti, istavrozlu mafsal ve şaftın başlangıcı.",
+  "exercise": "Ön mafsalı 25 dereceye getir, arka mafsalın açısını sıfırdan 25’e çıkar. Tekerlek tarafındaki dalgalanmanın ne zaman bittiğini bul.",
+  "note": "Motosikletin ölçüleri örnektir. Yağ tipi ve bakım aralığı kullanım kılavuzunda yazar.",
+  "sources": [
+    [
+      "Cycle World · Son aktarma nasıl çalışır?",
+      "https://issues.cycleworld.com/article/1984/10/1/how-motorcycles-work-5"
+    ],
+    [
+      "Cycle World · Paralever",
+      "https://www.cycleworld.com/bmw-paralever/"
+    ],
+    [
+      "Motorcycle Mojo · Şaft, kayış, zincir",
+      "https://motorcyclemojo.com/?p=60824"
+    ],
+    [
+      "RideApart · Şaft",
+      "https://www.rideapart.com/news/372926/party-in-back-gettin-shaft/"
+    ],
+    [
+      "NHTSA · Şaft değişim aralığı bülteni",
+      "https://static.nhtsa.gov/odi/tsbs/2023/MC-10248094-0001.pdf"
+    ],
+    [
+      "Bennetts · Şaftta pas",
+      "https://bennetts.co.uk/bikesocial/news-and-views/news/2022/august/bmw-driveshaft-service-check"
+    ]
+  ],
+  "updatedAt": "2026-12-23T07:58:46Z"
+}

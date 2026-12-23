@@ -1,5 +1,5 @@
 {
-  "latest": "5.1",
+  "latest": "5.2",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "5.2",
+      "name": "Şaft",
+      "desc": "Salıncağın içini aç, mafsalı bük, aynayla mahrutiyi dönerken gör. Şaftın neden titrediğini ve arkayı neden kaldırdığını dene.",
+      "updatedAt": "2026-12-23T07:58:46Z",
+      "image": "ders-5-2.webp",
+      "alt": "Kapağı açılmış arka dişli kutusu: altın renkli ayna, turuncu mahruti, istavrozlu mafsal ve şaftın başlangıcı.",
+      "chapter": "Son tahrik",
+      "file": "ders-5-2-saft.html",
+      "model": true,
+      "json": "content/ders-5-2.json",
+      "search": "Şaft Salıncağın içini aç, mafsalı bük, aynayla mahrutiyi dönerken gör. Şaftın neden titrediğini ve arkayı neden kaldırdığını dene. Salıncak inip kalkarken içindeki şaft nasıl dönmeye devam ediyor? Gücün geçtiği yol Şaft bükülmez, uçlarındaki mafsallar bükülür. İki çatalın arasındaki istavroz, miller arasındaki açı değişirken de dönüşü karşıya geçirir. Açılı çalışan tek mafsal şaftı bir hızlandırıp bir yavaşlatır. İki mafsalın açısı eşitse ve çatallar doğru hizadaysa tekerlek tarafı düzgün döner. Arkadaki küçük dişliye mahruti, büyüğüne ayna denir. Dönüşü 90 derece çevirip yavaşlatırlar. Kutunun kendi yağı vardır. Şaft temiz ve sessizdir ama ağır ve pahalıdır. Yağı, mafsalları ve körükleri kontrol ister. İçeri giren su pas yapar."
+    },
     {
       "code": "5.1",
       "name": "Zincir ve kayış",
