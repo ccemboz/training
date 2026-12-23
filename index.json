@@ -1,5 +1,5 @@
 {
-  "latest": "4.6",
+  "latest": "3.1",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "3.1",
+      "name": "CDI ateşleme",
+      "desc": "Volanı çevir, enerjinin kondansatörde birikip bujide çakmasını izle. Tırnak aralığını aç, kıvılcımı kesilen motosiklette arızayı bul.",
+      "updatedAt": "2026-12-23T10:58:41Z",
+      "image": "ders-3-1.webp",
+      "alt": "CDI kutusunun içi: gerilim yükseltici, diyot, dolu kondansatör ve turuncuya dönen elektronik anahtar.",
+      "chapter": "Ateşleme",
+      "file": "ders-3-1-cdi-atesleme.html",
+      "model": true,
+      "json": "content/ders-3-1.json",
+      "search": "CDI ateşleme Volanı çevir, enerjinin kondansatörde birikip bujide çakmasını izle. Tırnak aralığını aç, kıvılcımı kesilen motosiklette arızayı bul. 12 voltluk akü, bujide binlerce voltluk kıvılcımı nasıl çaktırır? Dol, bekle, çak: hepsi bir turda CDI, kondansatör boşalmalı ateşleme demek. Kutu, volandan ya da aküden gelen enerjiyi kondansatörde yüzlerce voltta biriktirir. Volandaki çıkıntı tetik sensörünün önünden geçince elektronik anahtar açılır ve kondansatör bobine boşalır. Bobin gerilimi binlerce volta çıkarır, kıvılcım bujinin tırnakları arasından atlar. Kıvılcım hızlı yükselir ama kısa sürer. Endüktif ateşlemenin kıvılcımı daha yavaş yükselir, daha uzun yanar."
+    },
     {
       "code": "4.6",
       "name": "Quickshifter",
