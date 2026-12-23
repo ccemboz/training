@@ -1,0 +1,36 @@
+{
+  "code": "1.4",
+  "name": "V2 motor",
+  "desc": "90°, 60° ve 45° V2 motoru yan yana dene. Ateşleme ritmini, titreşimi, motorun boyunu ve arka silindirin ısısını karşılaştır.",
+  "lead": "İki silindiri neden V biçiminde dizelim?",
+  "title": "İki silindir tek muyluyu paylaşıyor",
+  "paragraphs": [
+    "V2 motorda iki silindir aynı krankın üstünde V biçiminde durur. Biyeller çoğu zaman tek muyluya yan yana bağlanır, motor bu sayede dar kalır.",
+    "90° V2 doğru karşı ağırlıkla denge mili olmadan dengelenir ama uzundur. Açı daraldıkça motor kısalır, titreşim artar.",
+    "Dar V2’de denge mili kullanılır ya da muylular kaydırılır. Kural, 180° eksi V açısının iki katıdır.",
+    "Ortak muyluda ateşleme aralıkları 360° eksi ve artı V açısıdır."
+  ],
+  "image": "ders-1-4.webp",
+  "alt": "Kesit 90 derece V2 motor. Ortak muyluya bağlı iki biyel, iki silindir kapağı, supaplar, bujiler, mavi emme ve bakır renkli egzoz boruları.",
+  "exercise": "Denge deneyinde V açısını 45°’ye getir. Muyluları kaydırarak sarı izi tek noktaya indir.",
+  "note": "Ateşleme aralıkları ve muylu kaydırma kuralı kaynaklı. Kuvvet, boy ve sıcaklık değerleri örnektir.",
+  "sources": [
+    [
+      "V2 motor · Açılar, denge ve yerleşim",
+      "https://en.wikipedia.org/wiki/V-twin_engine"
+    ],
+    [
+      "Kaydırılmış muylu dar V’yi nasıl dengeler?",
+      "https://issues.cycleworld.com/article/1983/3/1/offset-crankpins-allow-hondas-45-v-twin-to-have-perfect-primary-balance-but-not-perfect-smoothness"
+    ],
+    [
+      "İki silindirli motorların mimarisi",
+      "https://cycleworld.com/story/blogs/ask-kevin/motorcycle-engine-twin-cylinder-explained"
+    ],
+    [
+      "Krank milleri ve ateşleme sıraları",
+      "https://motorcyclemojo.com/2014/09/crankshafts-and-firing-orders/"
+    ]
+  ],
+  "updatedAt": "2026-12-23T12:52:06Z"
+}

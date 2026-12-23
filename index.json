@@ -1,5 +1,5 @@
 {
-  "latest": "1.3",
+  "latest": "1.4",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.4",
+      "name": "V2 motor",
+      "desc": "90°, 60° ve 45° V2 motoru yan yana dene. Ateşleme ritmini, titreşimi, motorun boyunu ve arka silindirin ısısını karşılaştır.",
+      "updatedAt": "2026-12-23T12:52:06Z",
+      "image": "ders-1-4.webp",
+      "alt": "Kesit 90 derece V2 motor. Ortak muyluya bağlı iki biyel, iki silindir kapağı, supaplar, bujiler, mavi emme ve bakır renkli egzoz boruları.",
+      "chapter": "Motor",
+      "file": "ders-1-4-v2-motor.html",
+      "model": true,
+      "json": "content/ders-1-4.json",
+      "search": "V2 motor 90°, 60° ve 45° V2 motoru yan yana dene. Ateşleme ritmini, titreşimi, motorun boyunu ve arka silindirin ısısını karşılaştır. İki silindiri neden V biçiminde dizelim? İki silindir tek muyluyu paylaşıyor V2 motorda iki silindir aynı krankın üstünde V biçiminde durur. Biyeller çoğu zaman tek muyluya yan yana bağlanır, motor bu sayede dar kalır. 90° V2 doğru karşı ağırlıkla denge mili olmadan dengelenir ama uzundur. Açı daraldıkça motor kısalır, titreşim artar. Dar V2’de denge mili kullanılır ya da muylular kaydırılır. Kural, 180° eksi V açısının iki katıdır. Ortak muyluda ateşleme aralıkları 360° eksi ve artı V açısıdır."
+    },
     {
       "code": "1.3",
       "name": "Paralel iki silindir ve krank açısı",
