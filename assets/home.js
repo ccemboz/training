@@ -31,7 +31,7 @@
 })();
 
 const requestedLesson=new URLSearchParams(location.search).get('ders');
-if(['1.2','1.3','1.4','1.7','1.8','2.2','2.3','3.1','3.2','4.1','4.2','4.3','4.4','4.5','4.6','5.1','5.2','6.3','7.2','7.3'].includes(requestedLesson)){
+if(['1.2','1.3','1.4','1.5','1.7','1.8','2.2','2.3','3.1','3.2','4.1','4.2','4.3','4.4','4.5','4.6','5.1','5.2','6.3','7.2','7.3'].includes(requestedLesson)){
  history.replaceState(null,'',location.pathname+'#dersler');
  if(Workshop.info.links[requestedLesson]) Workshop.openLesson(Workshop.info.links[requestedLesson]);
 }

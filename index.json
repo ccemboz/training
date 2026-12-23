@@ -1,5 +1,5 @@
 {
-  "latest": "1.4",
+  "latest": "1.5",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.5",
+      "name": "Sıralı dört silindir",
+      "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, denge millerini ve yüksek devrin nedenini gör.",
+      "updatedAt": "2026-12-23T14:25:21Z",
+      "image": "ders-1-5.webp",
+      "alt": "Kesit sıralı dört silindirli motor. Çift eksantrikli kapak, supaplar, dört piston, düz krank ve eksantrik zinciri.",
+      "chapter": "Motor",
+      "file": "ders-1-5-sirali-dort-silindir.html",
+      "model": true,
+      "json": "content/ders-1-5.json",
+      "search": "Sıralı dört silindir Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, denge millerini ve yüksek devrin nedenini gör. Dört silindir neden pürüzsüz çalışır, neden ince ince titrer? Aynı motor, iki farklı krank Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir. Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen denge milleri siler. Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir. Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
+    },
     {
       "code": "1.4",
       "name": "V2 motor",

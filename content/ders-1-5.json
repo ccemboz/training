@@ -1,0 +1,36 @@
+{
+  "code": "1.5",
+  "name": "Sıralı dört silindir",
+  "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, denge millerini ve yüksek devrin nedenini gör.",
+  "lead": "Dört silindir neden pürüzsüz çalışır, neden ince ince titrer?",
+  "title": "Aynı motor, iki farklı krank",
+  "paragraphs": [
+    "Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir.",
+    "Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen denge milleri siler.",
+    "Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir.",
+    "Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
+  ],
+  "image": "ders-1-5.webp",
+  "alt": "Kesit sıralı dört silindirli motor. Çift eksantrikli kapak, supaplar, dört piston, düz krank ve eksantrik zinciri.",
+  "exercise": "Atalet torku deneyinde 10.000 devirde düz kranktan crossplane kranka geç. Sarı dalganın nasıl düzleştiğine bak.",
+  "note": "Ateşleme aralıkları ve denge özellikleri kaynaklı. Kuvvet, tork, devir ve güç değerleri örnek bir motor için hesaplandı.",
+  "sources": [
+    [
+      "Sıralı dört silindirli motor · Denge ve tarihçe",
+      "https://en.wikipedia.org/wiki/Inline-four_engine"
+    ],
+    [
+      "Crossplane krank · Yapısı ve ateşleme aralıkları",
+      "https://en.wikipedia.org/wiki/Crossplane"
+    ],
+    [
+      "Crossplane dört silindir neden nadir?",
+      "https://www.enginelabs.com/?p=6142"
+    ],
+    [
+      "Yalpalama ve düz krank farkı",
+      "https://www.jalopnik.com/2331221/why-4-cylinder-cross-plane-crank-engines-rare/"
+    ]
+  ],
+  "updatedAt": "2026-12-23T14:25:21Z"
+}
