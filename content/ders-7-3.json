@@ -1,0 +1,44 @@
+{
+  "code": "7.3",
+  "name": "Gidon amortisörü",
+  "desc": "Gidonu çevir, amortisörün içinde yağın nereden geçtiğini gör. Bir tümsekten sonra sallanmanın neden büyüdüğünü ve nasıl söndüğünü dene.",
+  "lead": "Gidon neden kendi kendine bir sağa bir sola sallanmaya başlar?",
+  "title": "Gidonun hızını kim keser?",
+  "paragraphs": [
+    "Bir tümsek ön tekerleği yana iter. Lastik onu düzeltirken ortayı geçip öbür yana taşar. Her taşma bir öncekinden büyükse gidon çırpmaya başlar.",
+    "Gidon amortisörü gidonun hızlı dönmesine direnir. İçindeki yağ dar bir geçitten geçmek zorundadır. Ayar vidası bu geçidi kısar ya da açar.",
+    "Sert ayar savrulmayı keser ama gidonu ağırlaştırır. Elektronik tip valfi hıza ve hızlanmaya göre ayarlar, yavaşken gidon hafif kalır.",
+    "Bütün motosikletin kıvrıldığı yavaş harekete yalpa denir. Klasik gidon amortisörü yalpayı çözmez. Yeni başlayan bir sallanmada önce lastiğe ve furş rulmanına bakılır."
+  ],
+  "image": "ders-7-3.webp",
+  "alt": "Üst mesnetle şasi arasına yatay bağlanmış altın renkli gidon amortisörü, mavi ayar vidası ve yakıt deposu.",
+  "exercise": "Hızı 220 km/h’de tut, amortisörün sertliğini sıfırdan 6’ya çıkar. Sallanmanın çırpmaktan sönmeye ne zaman geçtiğini bul.",
+  "note": "Deneydeki hızlar örnektir, güvenlik sınırı değildir. Sallanmanın başladığı hız motosiklete, lastiğe, yüke ve yola göre değişir.",
+  "sources": [
+    [
+      "Elektronik gidon amortisörü ölçümleri",
+      "https://global.honda/en/technical-review/PDF/016-1/016-1_55e.pdf"
+    ],
+    [
+      "Cambridge Üniversitesi · Sallanma ve yalpa",
+      "https://www.eng.cam.ac.uk/news/control-motorcycle-steering-instabilities"
+    ],
+    [
+      "RevZilla · Gidon amortisörü",
+      "https://www.revzilla.com/common-tread/what-is-a-steering-stabilizer"
+    ],
+    [
+      "Continental · Denge sorunları",
+      "https://www.continental-tires.com/products/b2c/tire-knowledge/motorcycle-stability-issues"
+    ],
+    [
+      "Michelin · Titreşim, sallanma, yalpa",
+      "https://www.michelinman.com/motorcycle/tips-and-advice/motorcycle-riding-tips-and-advice/recognize-handling-difficulties"
+    ],
+    [
+      "Adventure Bike Rider · Gidon çırpması",
+      "https://www.adventurebikerider.com/?p=371064"
+    ]
+  ],
+  "updatedAt": "2026-12-23T09:21:33Z"
+}
