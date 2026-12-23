@@ -1,5 +1,5 @@
 {
-  "latest": "7.3",
+  "latest": "2.3",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "2.3",
+      "name": "Elektronik gaz kelebeği",
+      "desc": "Gaz kolunu çevir, sinyalin kelebeğe nasıl ulaştığını izle. Sürüş modlarını değiştir, sensörü boz ve bilgisayarın ne yaptığını gör.",
+      "updatedAt": "2026-12-23T09:50:34Z",
+      "image": "ders-2-3.webp",
+      "alt": "Kapağı açılmış elektronik gaz gövdesi: elektrik motorunun küçük dişlisi, büyük dişliler, mıknatıslı kelebek mili ve sensör kartı.",
+      "chapter": "Hava ve yakıt",
+      "file": "ders-2-3-elektronik-gaz.html",
+      "model": true,
+      "json": "content/ders-2-3.json",
+      "search": "Elektronik gaz kelebeği Gaz kolunu çevir, sinyalin kelebeğe nasıl ulaştığını izle. Sürüş modlarını değiştir, sensörü boz ve bilgisayarın ne yaptığını gör. Gaz kolu ile motor arasında tel yoksa motor ne istediğini nereden biliyor? Koldan kelebeğe giden yol Telli gazda kol kelebeği doğrudan çeker. Elektronik gazda koldaki sensör yalnızca isteği bildirir, kelebeği bilgisayarın yönettiği küçük bir elektrik motoru açar. Sürüş modu, kol ile kelebek arasındaki oranı değiştirir. Çekiş kontrolü ve hız sabitleyici de kelebeği koldan bağımsız oynatabilir. Kolda ve kelebekte ikişer sensör birbirini denetler. Değerler tutmazsa bilgisayar gücü kısar. Motorun akımı kesilirse yay kelebeği kapalıya yakın konuma çeker. Giderken gaz takılı kalır ve kurtulmazsa debriyaj çekilir, motor durdurma düğmesine basılır, sonra kenara çekilinir."
+    },
     {
       "code": "7.3",
       "name": "Gidon amortisörü",

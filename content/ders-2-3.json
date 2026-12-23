@@ -1,0 +1,44 @@
+{
+  "code": "2.3",
+  "name": "Elektronik gaz kelebeği",
+  "desc": "Gaz kolunu çevir, sinyalin kelebeğe nasıl ulaştığını izle. Sürüş modlarını değiştir, sensörü boz ve bilgisayarın ne yaptığını gör.",
+  "lead": "Gaz kolu ile motor arasında tel yoksa motor ne istediğini nereden biliyor?",
+  "title": "Koldan kelebeğe giden yol",
+  "paragraphs": [
+    "Telli gazda kol kelebeği doğrudan çeker. Elektronik gazda koldaki sensör yalnızca isteği bildirir, kelebeği bilgisayarın yönettiği küçük bir elektrik motoru açar.",
+    "Sürüş modu, kol ile kelebek arasındaki oranı değiştirir. Çekiş kontrolü ve hız sabitleyici de kelebeği koldan bağımsız oynatabilir.",
+    "Kolda ve kelebekte ikişer sensör birbirini denetler. Değerler tutmazsa bilgisayar gücü kısar. Motorun akımı kesilirse yay kelebeği kapalıya yakın konuma çeker.",
+    "Giderken gaz takılı kalır ve kurtulmazsa debriyaj çekilir, motor durdurma düğmesine basılır, sonra kenara çekilinir."
+  ],
+  "image": "ders-2-3.webp",
+  "alt": "Kapağı açılmış elektronik gaz gövdesi: elektrik motorunun küçük dişlisi, büyük dişliler, mıknatıslı kelebek mili ve sensör kartı.",
+  "exercise": "Kolu %30’da bırak, yağmur, yol ve spor modunu sırayla dene. Kelebeğin açıklığını üçünde karşılaştır.",
+  "note": "Mod eğrileri ve sensör sınırları örnektir. Gerçek değerler motosiklete, vitese ve devre göre değişir.",
+  "sources": [
+    [
+      "Elektronik gaz sistemi · 250 cc spor motosiklet",
+      "https://global.honda/factbook/motor/CBR250RR/201704/P15.pdf"
+    ],
+    [
+      "Kol sensörü ve direnç hissi",
+      "https://www.honda.co.jp/factbook/motor/CB1000R/201803/P19.pdf"
+    ],
+    [
+      "Çift sensör ve kelebek motoru · Servis kılavuzu",
+      "https://www.manualslib.com/manual/834200/Ducati-Diavel.html?page=278"
+    ],
+    [
+      "Arıza kademeleri · Servis bilgisi",
+      "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190643424278517453/BLAISE/1545159/en_US?nid=27669"
+    ],
+    [
+      "Sürüş modları",
+      "https://ktm.com/en-tw/tech-guide/engine-map-selection.html"
+    ],
+    [
+      "Saskatchewan sürücü kitabı · Takılı kalan gaz",
+      "https://sgi.sk.ca/motorcycle/-/knowledge_base/motorcycle-handbook/mechanical-problems"
+    ]
+  ],
+  "updatedAt": "2026-12-23T09:50:34Z"
+}
