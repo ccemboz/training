@@ -11,7 +11,7 @@
     "Radyal bağlantı ve radyal ana merkez kuvveti artırmaz, esnemeyi azaltır. Fark en çok sert frende hissedilir."
   ],
   "image": "ders-9-2.webp",
-  "alt": "Kesilmiş dört pistonlu sabit kaliper. Diskin iki yanında pistonlar, balatalar ve hidrolik kanalları görünüyor.",
+  "alt": "Altın rengi dört pistonlu fren kaliperi, fren hortumu ve siyah göbekli delikli fren diski.",
   "exercise": "Pistonları seç deneyinde tek pistonlu kayar kaliperle dört küçük pistonlu sabit kaliperi karşılaştır. Kuvvet neden değişmiyor?",
   "note": "Kaliper, bağlantı ve ana merkez bilgileri kaynaklı. Esneme ve aşınma değerleri örnektir. Monoblok gövdenin daha rijit olup olmadığı konusunda kaynaklar ayrışıyor.",
   "sources": [
@@ -36,5 +36,5 @@
       "https://www.oppracing.com/pages/articles_brembo_master_cylinders/"
     ]
   ],
-  "updatedAt": "2026-12-24T10:16:50Z"
+  "updatedAt": "2026-12-24T10:41:52Z"
 }
