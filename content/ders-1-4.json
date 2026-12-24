@@ -6,8 +6,8 @@
   "title": "İki silindir tek muyluyu paylaşıyor",
   "paragraphs": [
     "V2 motorda iki silindir aynı krankın üstünde V biçiminde durur. Biyeller çoğu zaman tek muyluya yan yana bağlanır, motor bu sayede dar kalır.",
-    "90° V2 doğru karşı ağırlıkla denge mili olmadan dengelenir ama uzundur. Açı daraldıkça motor kısalır, titreşim artar.",
-    "Dar V2’de denge mili kullanılır ya da muylular kaydırılır. Kural, 180° eksi V açısının iki katıdır.",
+    "90° V2 doğru karşı ağırlıkla balansör olmadan dengelenir ama uzundur. Açı daraldıkça motor kısalır, titreşim artar.",
+    "Dar V2’de balansör kullanılır ya da muylular kaydırılır. Kural, 180° eksi V açısının iki katıdır.",
     "Ortak muyluda ateşleme aralıkları 360° eksi ve artı V açısıdır."
   ],
   "image": "ders-1-4.webp",

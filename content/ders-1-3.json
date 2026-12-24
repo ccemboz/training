@@ -1,14 +1,14 @@
 {
   "code": "1.3",
   "name": "Paralel iki silindir ve krank açısı",
-  "desc": "360°, 180° ve 270° krankı yan yana dene. Ateşleme ritmini, titreşimi ve denge milinin işini gör.",
+  "desc": "360°, 180° ve 270° krankı yan yana dene. Ateşleme ritmini, titreşimi ve balansörün işini gör.",
   "lead": "Aynı iki silindir neden farklı ses çıkarır?",
   "title": "Pistonların sırasını krank belirler",
   "paragraphs": [
     "Paralel iki silindirli motorda sesi ve titreşimi, iki krank muylusu arasındaki açı belirler.",
     "360° krankta pistonlar birlikte hareket eder ve ateşlemeler eşit aralıklıdır. 180° krankta biri inerken öteki çıkar, aralıklar 180 ve 540 derecedir.",
     "270° krankta pistonlar arasında çeyrek tur vardır. Aralıklar 270 ve 450 derecedir, yani 90° V2 motorla aynıdır.",
-    "Üç düzende de turda bir kez gelen titreşimi, krankla ters yöne dönen bir denge mili siler."
+    "Üç düzende de turda bir kez gelen titreşimi, krankla ters yöne dönen bir balansör siler."
   ],
   "image": "ders-1-3.webp",
   "alt": "Kesit paralel iki silindirli motor. Çift eksantrikli kapak, supaplar, bujiler, iki piston ve karter içindeki 270 derece krank.",

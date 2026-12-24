@@ -1,12 +1,12 @@
 {
   "code": "1.5",
   "name": "Sıralı dört silindir",
-  "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, denge millerini ve yüksek devrin nedenini gör.",
+  "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, balansörleri ve yüksek devrin nedenini gör.",
   "lead": "Dört silindir neden pürüzsüz çalışır, neden ince ince titrer?",
   "title": "Aynı motor, iki farklı krank",
   "paragraphs": [
     "Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir.",
-    "Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen denge milleri siler.",
+    "Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen balansörler siler.",
     "Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir.",
     "Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
   ],
