@@ -11,7 +11,7 @@
     "Debriyajları yağ basıncı sıkıştırır. Motor susunca ikisi de açılır, bu yüzden park freni gerekir."
   ],
   "image": "ders-4-4.webp",
-  "alt": "Kesik çift debriyaj, iç içe iki mil, turuncu tek ve mavi çift vites dişlileri, çatallar ve vites tamburu.",
+  "alt": "Çift kavramalı şanzıman. Aynı milin ucunda yan yana iki debriyaj, arkasında iki paralel mil üzerinde vites dişlileri.",
   "exercise": "Devir teslim deneyinde yeni debriyajı 60 ms geç, tam zamanında ve 60 ms erken kavrat. Tekerlekteki torku karşılaştır.",
   "note": "Ön seçim süresi ve ağırlık farkı kaynaklı. Devir teslim süresi, basınç ve vites atma devirleri örnek değerdir.",
   "sources": [

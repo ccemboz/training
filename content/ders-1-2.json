@@ -4,7 +4,7 @@
   "desc": "Pistonu hareket ettir, karışımın izini sür ve üç devirde egzoz dalgasının dönüşünü karşılaştır.",
   "lead": "Krankı bir tur çevir. Pistonun üstünde ve altında neler olduğunu aynı anda izle.",
   "image": "ders-1-2.webp",
-  "alt": "İki zamanlı motor kesitinde piston, transfer kanalı ve egzoz genleşme odası.",
+  "alt": "Hava soğutmalı iki zamanlı motor. Kanatçıklı silindir ve kapak, buji, karbüratör ve ortası şişkin genleşme odalı egzoz.",
   "title": "İki strok, bir krank turu",
   "paragraphs": [
     "Piston yükselirken önce transfer, ardından egzoz penceresini kapatır. Silindirde kalan karışım sıkışır. Aynı anda karterin hacmi büyür. Basınç farkı yaprak valfi açınca karbüratörden kartere taze karışım girer.",

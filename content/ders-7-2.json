@@ -11,7 +11,7 @@
     "Doğrudan bağlantıda kol yoktur, sertleşmeyi amortisörün içi sağlar. Yük arttığında arka çöker, ön yük onu yeniden kaldırır ama yayın sertliğini değiştirmez."
   ],
   "image": "ders-7-2.webp",
-  "alt": "Pro-Link arka süspansiyon modeli: amortisör, sarı şasi bağlantıları, turkuaz salıncak desteği ve turuncu bağlantı kolları.",
+  "alt": "Turuncu yaylı, gaz hazneli arka amortisör. Alt ucu üçgen iticiye, itici de iki bağlantı koluna bağlı.",
   "exercise": "Yolcu ekle, ön yükü artırarak çökmeyi yeşil bölgeye getir. Sonra çantayı da ekle ve ayarın neden yetmediğini bul.",
   "note": "Kol boyları, yay sertliği ve yükler örnektir. Oranlar ve grafikler bu değerlerden hesaplanır.",
   "sources": [

@@ -11,7 +11,7 @@
     "Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
   ],
   "image": "ders-1-5.webp",
-  "alt": "Kesit sıralı dört silindirli motor. Çift eksantrikli kapak, supaplar, dört piston, düz krank ve eksantrik zinciri.",
+  "alt": "Sıralı dört silindirli motor. Silindir kapağının önünde yan yana dört egzoz çıkışı, yanda debriyaj kapağı.",
   "exercise": "Atalet torku deneyinde 10.000 devirde düz kranktan crossplane kranka geç. Sarı dalganın nasıl düzleştiğine bak.",
   "note": "Ateşleme aralıkları ve denge özellikleri kaynaklı. Kuvvet, tork, devir ve güç değerleri örnek bir motor için hesaplandı.",
   "sources": [

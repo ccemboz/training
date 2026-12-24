@@ -11,7 +11,7 @@
     "Bu örnekte üst enjektör 5.500 dev/dk’nin üzerinde ve gaz genişçe açıkken çalışır. Gaz kapanınca püskürtme durur, motosiklet devrilince pompa da susar."
   ],
   "image": "ders-2-2.webp",
-  "alt": "Kesitte motor, emme kanalı, iki enjektör, gaz kelebeği, ECU ve içinde yakıt pompası olan depo.",
+  "alt": "Yakıt enjektörü takılı gaz kelebeği gövdesi, önünde turuncu O-ring’leriyle ikinci bir enjektör.",
   "exercise": "Rölanti ile Tam gaz arasında geçiş yap. Pulse grafiğinde püskürtmelerin sayısını ve genişliğini karşılaştır.",
   "note": "Püskürtme süreleri ve devir eşiği temsili değerlerdir, motosikletten motosiklete değişir.",
   "sources": [
