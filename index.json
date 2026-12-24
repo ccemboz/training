@@ -1,5 +1,5 @@
 {
-  "latest": "1.6",
+  "latest": "8.1",
   "chapters": [
     [
       "Motor",
@@ -60,21 +60,52 @@
       [
         "Ön amortisör: geleneksel ve ters (USD)",
         "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
-        "Gidon amortisörü"
+        "Gidon amortisörü",
+        "Yarı aktif süspansiyon"
       ]
     ],
     [
-      "Fren ve elektronik",
+      "Lastik",
       [
-        "Disk fren",
-        "ABS",
-        "Kombine fren",
-        "IMU ve virajda ABS",
-        "Çekiş kontrolü"
+        "Lastiğin yapısı ve ölçüleri",
+        "Hamur, desen ve işaretler",
+        "Jantlar"
+      ]
+    ],
+    [
+      "Fren",
+      [
+        "Kampana ve disk",
+        "Kaliper ve ana merkez",
+        "Disk ve balata",
+        "ABS ve kombine fren"
+      ]
+    ],
+    [
+      "Sürüş elektroniği",
+      [
+        "IMU",
+        "Viraj ABS’si",
+        "Çekiş kontrolü",
+        "Wheelie, stoppie ve launch control",
+        "Radar"
       ]
     ]
   ],
   "lessons": [
+    {
+      "code": "8.1",
+      "name": "Lastiğin yapısı ve ölçüleri",
+      "desc": "Lastiği kat kat soy. Radyal ve çapraz katlı yapıyı, naylon karkası, çelik kuşağı ve yanaktaki yazıları öğren.",
+      "updatedAt": "2026-12-24T07:50:04Z",
+      "image": "ders-8-1.webp",
+      "alt": "Katları soyulmuş kesit arka lastik. Desenli siyah hamur, çelik kuşak, turuncu naylon karkas, mavi iç astar, bakır renkli topuk telleri ve jant.",
+      "chapter": "Lastik",
+      "file": "ders-8-1-lastik-yapisi.html",
+      "model": true,
+      "json": "content/ders-8-1.json",
+      "search": "Lastiğin yapısı ve ölçüleri Lastiği kat kat soy. Radyal ve çapraz katlı yapıyı, naylon karkası, çelik kuşağı ve yanaktaki yazıları öğren. Avuç içi kadar yer bütün motosikleti nasıl taşır? Lastiği kat kat soy Lastik beş ayrı işi yapan katlardan oluşur: hamur, kuşak, karkas, iç astar ve topuk telleri. Radyal lastikte karkas ipleri topuktan topuğa düz iner, sertliği üstteki kuşak verir. Çapraz katlıda iki kat birbirini keser. Çelik ile naylon birbirinin seçeneği değildir. Radyal lastikte karkas genellikle naylon gibi bir iplikten, çelik ise onun üstündeki kuşaktadır. 180/55 ZR 17 yazısı genişliği, yanak oranını, yapıyı ve jant çapını verir. DOT kodunun son dört hanesi üretim haftası ve yılıdır."
+    },
     {
       "code": "1.6",
       "name": "Boxer motor",

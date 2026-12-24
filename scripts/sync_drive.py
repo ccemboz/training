@@ -9,7 +9,7 @@ DATA = ROOT / "content"
 CAT = json.loads((ROOT/"scripts/catalog.json").read_text(encoding="utf8"))
 ALLOWED = {f"{i}.{j}":topic for i,(topic,titles) in enumerate(CAT["chapters"],1)
            for j,_ in enumerate(titles,1)}
-LESSON = r"ders-[1-9]-[1-9][0-9]?\.json"
+LESSON = r"ders-[1-9][0-9]?-[1-9][0-9]?\.json"
 IMAGE = r"[a-z0-9][a-z0-9_-]{0,79}\.webp"
 FIELDS = set("code updatedAt name desc lead image alt title paragraphs exercise note sources".split())
 

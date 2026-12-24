@@ -59,17 +59,35 @@
       [
         "Ön amortisör: geleneksel ve ters (USD)",
         "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
-        "Gidon amortisörü"
+        "Gidon amortisörü",
+        "Yarı aktif süspansiyon"
       ]
     ],
     [
-      "Fren ve elektronik",
+      "Lastik",
       [
-        "Disk fren",
-        "ABS",
-        "Kombine fren",
-        "IMU ve virajda ABS",
-        "Çekiş kontrolü"
+        "Lastiğin yapısı ve ölçüleri",
+        "Hamur, desen ve işaretler",
+        "Jantlar"
+      ]
+    ],
+    [
+      "Fren",
+      [
+        "Kampana ve disk",
+        "Kaliper ve ana merkez",
+        "Disk ve balata",
+        "ABS ve kombine fren"
+      ]
+    ],
+    [
+      "Sürüş elektroniği",
+      [
+        "IMU",
+        "Viraj ABS’si",
+        "Çekiş kontrolü",
+        "Wheelie, stoppie ve launch control",
+        "Radar"
       ]
     ]
   ],
@@ -100,6 +118,7 @@
     "6.3": "ders-6-3-salincak.html",
     "7.1": "ders-7-1-on-amortisor.html",
     "7.2": "ders-7-2-arka-amortisor.html",
-    "7.3": "ders-7-3-gidon-amortisoru.html"
+    "7.3": "ders-7-3-gidon-amortisoru.html",
+    "8.1": "ders-8-1-lastik-yapisi.html"
   }
 }

@@ -74,7 +74,7 @@
      a.querySelector('.card-base span').lastChild.textContent=d.model?'Etkileşimli model':'Okuma';
      home.append(a);groups.set(group,d.chapter);
     }
-    for(const [id,label] of [...groups].sort()){
+    for(const [id,label] of [...groups].sort((a,b)=>a[0]-b[0])){
      const btn=element('button',label);btn.dataset.filter=id;btn.setAttribute('aria-pressed','false');filters.append(btn);
     }
     text('.hero-stats div:last-child dt',idx.lessons.filter(d=>d.model).length);

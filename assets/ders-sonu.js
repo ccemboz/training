@@ -73,7 +73,7 @@ summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto 30px;al
    if(t)ch.open=n>0;else if(was.has(ch))ch.open=was.get(ch)});
   if(!t)was.clear();empty.hidden=sum!==0;count.textContent=t?sum+' ders bulundu.':all};
  const field=make('label',{className:'field'},svg('<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',18),box);
- const section=make('section',{className:'curriculum'},make('div',{},make('p',{className:'eyebrow',textContent:'Ders programı'}),make('h2',{textContent:'Müfredat'}),make('p',{className:'lead',textContent:'Motordan fren sistemlerine '+(words[data.chapters.length]||data.chapters.length)+' bölüm. Bir bölümü aç ya da aradığın dersi bul.'}),field,count),chapters);
+ const section=make('section',{className:'curriculum'},make('div',{},make('p',{className:'eyebrow',textContent:'Ders programı'}),make('h2',{textContent:'Müfredat'}),make('p',{className:'lead',textContent:'Motordan sürüş elektroniğine '+(words[data.chapters.length]||data.chapters.length)+' bölüm. Bir bölümü aç ya da aradığın dersi bul.'}),field,count),chapters);
  section.setAttribute('aria-label','Müfredat');root.append(section,make('footer',{className:'site-not',textContent:'Bu site bağımsız ve kişisel bir eğitim projesidir. Görseller şematiktir, ölçüler orantılı değildir.'}));
  if(location.hash==='#mufredat')host.scrollIntoView();
 })();
