@@ -1,5 +1,5 @@
 {
-  "latest": "9.2",
+  "latest": "9.3",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "9.3",
+      "name": "Disk ve balata",
+      "desc": "Sabit ve yüzer diski ısıt, deliklerin ne işe yaradığını gör. Organik, yarı metalik ve sinterli balatayı, karbon seramik diski ve yarış karbonunu karşılaştır.",
+      "updatedAt": "2026-12-24T11:01:18Z",
+      "image": "ders-9-3.webp",
+      "alt": "Altın renkli pimlerle siyah göbeğe bağlı, delikli yüzer fren diski. Önünde biri yüzü, biri sırtı görünen iki balata.",
+      "chapter": "Fren",
+      "file": "ders-9-3-disk-balata.html",
+      "model": true,
+      "json": "content/ders-9-3.json",
+      "search": "Disk ve balata Sabit ve yüzer diski ısıt, deliklerin ne işe yaradığını gör. Organik, yarı metalik ve sinterli balatayı, karbon seramik diski ve yarış karbonunu karşılaştır. Diskteki delikler ne işe yarar, karbon disk sokakta neden olmaz? Diski ısıt, balatanın içine bak Fren yapınca diskin dış halkası ısınıp büyür. Sabit diskte halka göbeğe bağlı olduğu için yana eğilir, yüzer diskte pimlerin payı kadar serbestçe büyür. Delik, kanal ve dalgalı kenar yağmurda suya kaçacak yer açar, tozu uzaklaştırır ve diski hafifletir. Organik balata reçineyle tutturulur ve çok ısınınca camlaşır. Sinterli balata pişirilmiş metal tozudur, ısıya ve suya daha dayanıklıdır ama diski daha çok aşındırır. Yarış karbonu ısınmadan neredeyse hiç tutmaz. Karbon seramik ayrı bir malzemedir, soğukta da çalışır."
+    },
     {
       "code": "9.2",
       "name": "Kaliper ve ana merkez",

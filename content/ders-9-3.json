@@ -1,0 +1,40 @@
+{
+  "code": "9.3",
+  "name": "Disk ve balata",
+  "desc": "Sabit ve yüzer diski ısıt, deliklerin ne işe yaradığını gör. Organik, yarı metalik ve sinterli balatayı, karbon seramik diski ve yarış karbonunu karşılaştır.",
+  "lead": "Diskteki delikler ne işe yarar, karbon disk sokakta neden olmaz?",
+  "title": "Diski ısıt, balatanın içine bak",
+  "paragraphs": [
+    "Fren yapınca diskin dış halkası ısınıp büyür. Sabit diskte halka göbeğe bağlı olduğu için yana eğilir, yüzer diskte pimlerin payı kadar serbestçe büyür.",
+    "Delik, kanal ve dalgalı kenar yağmurda suya kaçacak yer açar, tozu uzaklaştırır ve diski hafifletir.",
+    "Organik balata reçineyle tutturulur ve çok ısınınca camlaşır. Sinterli balata pişirilmiş metal tozudur, ısıya ve suya daha dayanıklıdır ama diski daha çok aşındırır.",
+    "Yarış karbonu ısınmadan neredeyse hiç tutmaz. Karbon seramik ayrı bir malzemedir, soğukta da çalışır."
+  ],
+  "image": "ders-9-3.webp",
+  "alt": "Altın renkli pimlerle siyah göbeğe bağlı, delikli yüzer fren diski. Önünde biri yüzü, biri sırtı görünen iki balata.",
+  "exercise": "Karbonu ısıt deneyinde diskleri 60 °C ve 600 °C’de karşılaştır. Sokakta neden çelik disk kullanılıyor?",
+  "note": "Disk, balata ve karbon bilgileri kaynaklı. Tutuş eğrileri ve eğilme değerleri örnektir. Halkanın büyümesi ve tek duruşta ısınma hesaplanmıştır.",
+  "sources": [
+    [
+      "Yüzer disk neyi çözdü?",
+      "https://www.revzilla.com/common-tread/how-floating-rotors-solved-the-biggest-issue-in-braking"
+    ],
+    [
+      "Delikler ve dalgalı disk",
+      "https://amcn.com.au/editorial/motorcycle-brakes/"
+    ],
+    [
+      "Balata karışımları",
+      "https://thebrakereport.com/galfer-guides-motorcycle-brake-pad-selection/"
+    ],
+    [
+      "MotoGP neden karbon fren kullanıyor?",
+      "https://www.motogp.com/en/blog-articles/why-do-motogp-bikes-use-carbon-brakes/1020533"
+    ],
+    [
+      "Karbon seramik fren nedir?",
+      "https://www.motor1.com/news/761855/carbon-ceramic-brakes-explained/"
+    ]
+  ],
+  "updatedAt": "2026-12-24T11:01:18Z"
+}
