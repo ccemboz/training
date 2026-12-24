@@ -1,5 +1,5 @@
 {
-  "latest": "10.3",
+  "latest": "10.4",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "10.4",
+      "name": "Wheelie, stoppie ve launch control",
+      "desc": "Hızlanınca ön tekerin, fren yapınca arka tekerin neden kalktığını gör. Üç sistemin bu anı nasıl yönettiğini izle, launch control ile sistemsiz kalkışı yarıştır.",
+      "updatedAt": "2026-12-24T18:32:58Z",
+      "image": "ders-10-4.webp",
+      "alt": "Karbon kanatçıklar, debriyaj maneti ve açılmış debriyaj seti.",
+      "chapter": "Sürüş elektroniği",
+      "file": "ders-10-4-wheelie-launch-control.html",
+      "model": true,
+      "json": "content/ders-10-4.json",
+      "search": "Wheelie, stoppie ve launch control Hızlanınca ön tekerin, fren yapınca arka tekerin neden kalktığını gör. Üç sistemin bu anı nasıl yönettiğini izle, launch control ile sistemsiz kalkışı yarıştır. Teker yerden kalkınca motosiklet ne yapar? Yük nereye gidiyor? Hızlanınca yük arkaya, fren yapınca öne geçer. Bir tekerdeki yük sıfıra inince o teker yerden kalkar. Wheelie kontrolü kalkma hızını IMU’dan öğrenir ve torku erken, az kısar. Ön teker yere yakın kalır. Stoppie kontrolü arka teker kalkınca ön fren basıncını biraz düşürür. Fren bırakılmaz. Launch control kalkışta devri sabit tutar. Sürücü gazı sonuna kadar açar ve yalnız debriyaj manetini bırakır."
+    },
     {
       "code": "10.3",
       "name": "Çekiş kontrolü",

@@ -1,0 +1,40 @@
+{
+  "code": "10.4",
+  "name": "Wheelie, stoppie ve launch control",
+  "desc": "Hızlanınca ön tekerin, fren yapınca arka tekerin neden kalktığını gör. Üç sistemin bu anı nasıl yönettiğini izle, launch control ile sistemsiz kalkışı yarıştır.",
+  "lead": "Teker yerden kalkınca motosiklet ne yapar?",
+  "title": "Yük nereye gidiyor?",
+  "paragraphs": [
+    "Hızlanınca yük arkaya, fren yapınca öne geçer. Bir tekerdeki yük sıfıra inince o teker yerden kalkar.",
+    "Wheelie kontrolü kalkma hızını IMU’dan öğrenir ve torku erken, az kısar. Ön teker yere yakın kalır.",
+    "Stoppie kontrolü arka teker kalkınca ön fren basıncını biraz düşürür. Fren bırakılmaz.",
+    "Launch control kalkışta devri sabit tutar. Sürücü gazı sonuna kadar açar ve yalnız debriyaj manetini bırakır."
+  ],
+  "image": "ders-10-4.webp",
+  "alt": "Karbon kanatçıklar, debriyaj maneti ve açılmış debriyaj seti.",
+  "exercise": "Ön tekeri kaldır deneyinde ağırlık merkezini 65 cm’den 50 cm’ye indir. Kalkma sınırı neden yükseliyor?",
+  "note": "Yük aktarımı ve kalkma sınırları basit bir denge hesabından gelir. Kalkış yarışı örnektir. Kanatçık kuvveti MotoGP’nin verdiği 350 km/h değerinden hesaplandı.",
+  "sources": [
+    [
+      "IMU ile wheelie kontrolü",
+      "https://global.kawasaki.com/en/corp/rd/magazine/180/pdf/n180en09.pdf"
+    ],
+    [
+      "Wheelie ve stoppie kontrolü",
+      "https://www.rideapart.com/features/364755/ask-rideapart-how-does-wheelie-stoppie-control-work/"
+    ],
+    [
+      "Launch control",
+      "https://www.ktm.com/tech-guide/launch-control"
+    ],
+    [
+      "Kanatçıklar",
+      "https://www.motogp.com/en/news/2026/02/13/522337"
+    ],
+    [
+      "Yokuş kalkış desteği",
+      "https://www.ktm.com/en-au/tech-guide/hill-hold-control.html"
+    ]
+  ],
+  "updatedAt": "2026-12-24T18:32:58Z"
+}
