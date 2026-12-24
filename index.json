@@ -1,5 +1,5 @@
 {
-  "latest": "8.3",
+  "latest": "9.1",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "9.1",
+      "name": "Kampana ve disk",
+      "desc": "Kampanalı ve diskli frenin içini aç. Elindeki kuvvetin nasıl büyüdüğünü, servo etkisini, uzun inişte ısınmayı ve suyun etkisini karşılaştır.",
+      "updatedAt": "2026-12-24T09:32:55Z",
+      "image": "ders-9-1.webp",
+      "alt": "Kesilmiş arka kampana. İçinde iki pabuç, balatalar, üstte kam, altta pim ve geri toplayan yaylar görünüyor.",
+      "chapter": "Fren",
+      "file": "ders-9-1-kampana-disk.html",
+      "model": true,
+      "json": "content/ders-9-1.json",
+      "search": "Kampana ve disk Kampanalı ve diskli frenin içini aç. Elindeki kuvvetin nasıl büyüdüğünü, servo etkisini, uzun inişte ısınmayı ve suyun etkisini karşılaştır. İki parmak 200 kiloyu nasıl durduruyor? Freni aç, içine bak Kampanada fren teli kamı döndürür, iki pabuç dışa açılıp dönen kampananın içine sürter. Diskte hidrolik basınç, balataları diske iki yandan bastırır. Hidrolikte kuvvet, kaliper pistonu ana merkezden geniş olduğu için büyür. Karşılığında manet uzun yol gider. Dönen kampana bir pabucu kendine çeker ve freni güçlendirir. Buna servo etkisi denir. Uzun inişte disk önce ısınır ama ısıyı atar ve dengeye gelir. Kampana ısıyı biriktirir ve zayıflar."
+    },
     {
       "code": "8.3",
       "name": "Jantlar",

@@ -1,0 +1,40 @@
+{
+  "code": "9.1",
+  "name": "Kampana ve disk",
+  "desc": "Kampanalı ve diskli frenin içini aç. Elindeki kuvvetin nasıl büyüdüğünü, servo etkisini, uzun inişte ısınmayı ve suyun etkisini karşılaştır.",
+  "lead": "İki parmak 200 kiloyu nasıl durduruyor?",
+  "title": "Freni aç, içine bak",
+  "paragraphs": [
+    "Kampanada fren teli kamı döndürür, iki pabuç dışa açılıp dönen kampananın içine sürter. Diskte hidrolik basınç, balataları diske iki yandan bastırır.",
+    "Hidrolikte kuvvet, kaliper pistonu ana merkezden geniş olduğu için büyür. Karşılığında manet uzun yol gider.",
+    "Dönen kampana bir pabucu kendine çeker ve freni güçlendirir. Buna servo etkisi denir.",
+    "Uzun inişte disk önce ısınır ama ısıyı atar ve dengeye gelir. Kampana ısıyı biriktirir ve zayıflar."
+  ],
+  "image": "ders-9-1.webp",
+  "alt": "Kesilmiş arka kampana. İçinde iki pabuç, balatalar, üstte kam, altta pim ve geri toplayan yaylar görünüyor.",
+  "exercise": "Dağdan in deneyinde süreyi 1 dakikadan 15 dakikaya çıkar. Kampana ile diskin sıcaklığının nerede yer değiştirdiğini bul.",
+  "note": "Yapı, tarih ve hidrolik bilgileri kaynaklı. Sıcaklıklar, su deneyi ve balata sürtünmesi örnek değerlerle hesaplandı.",
+  "sources": [
+    [
+      "Kampanalı fren · Yapı ve aşınma",
+      "https://en.wikipedia.org/wiki/Drum_brake"
+    ],
+    [
+      "Motosiklet frenlerinin tarihi",
+      "https://en.wikipedia.org/wiki/Motorcycle_brakes"
+    ],
+    [
+      "Seri üretimde ön disk · 1969",
+      "https://global.honda/en/heritage/episodes/1969cb750four.html"
+    ],
+    [
+      "Hidrolik fren nasıl çalışır?",
+      "https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/how-do-hydraulic-brakes-work"
+    ],
+    [
+      "Fren kuvvetinin hesabı",
+      "https://www.bikesportnews.com/features/features-detail/knowledge-for-dummies-disc-brakes"
+    ]
+  ],
+  "updatedAt": "2026-12-24T09:32:55Z"
+}
