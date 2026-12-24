@@ -1,5 +1,5 @@
 {
-  "latest": "10.4",
+  "latest": "10.5",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "10.5",
+      "name": "Radar",
+      "desc": "Radarın uzaklığı ve hızı nasıl ölçtüğünü gör. Adaptif hız sabitleyiciyi, kör nokta uyarısını ve acil fren desteğini yolda izle, neyi göremediklerini öğren.",
+      "updatedAt": "2026-12-24T19:07:35Z",
+      "image": "ders-10-5.webp",
+      "alt": "Açılmış radar kutusu, altın renkli antenli devre kartı ve uyarı ışığı yanan motosiklet aynası.",
+      "chapter": "Sürüş elektroniği",
+      "file": "ders-10-5-radar.html",
+      "model": true,
+      "json": "content/ders-10-5.json",
+      "search": "Radar Radarın uzaklığı ve hızı nasıl ölçtüğünü gör. Adaptif hız sabitleyiciyi, kör nokta uyarısını ve acil fren desteğini yolda izle, neyi göremediklerini öğren. Motosiklet önündeki ve arkasındaki aracı nasıl görür? Dalgayı gönder, yankıyı dinle Radar bir radyo dalgası gönderir ve yankısını dinler. Gecikme uzaklığı, frekans kayması hız farkını verir. Adaptif hız sabitleyici (ACC) öndeki araçla arandaki süreyi korur. Araç çekilince seçtiğin hıza döner. Arka radar kör noktadaki aracı görür ve aynadaki ışığı yakar. Sinyal verirsen ışık yanıp söner. Tehlikede önce uyarı gelir. Frene yeterince sert basmazsan acil fren desteği basıncı artırır."
+    },
     {
       "code": "10.4",
       "name": "Wheelie, stoppie ve launch control",

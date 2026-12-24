@@ -1,0 +1,40 @@
+{
+  "code": "10.5",
+  "name": "Radar",
+  "desc": "Radarın uzaklığı ve hızı nasıl ölçtüğünü gör. Adaptif hız sabitleyiciyi, kör nokta uyarısını ve acil fren desteğini yolda izle, neyi göremediklerini öğren.",
+  "lead": "Motosiklet önündeki ve arkasındaki aracı nasıl görür?",
+  "title": "Dalgayı gönder, yankıyı dinle",
+  "paragraphs": [
+    "Radar bir radyo dalgası gönderir ve yankısını dinler. Gecikme uzaklığı, frekans kayması hız farkını verir.",
+    "Adaptif hız sabitleyici (ACC) öndeki araçla arandaki süreyi korur. Araç çekilince seçtiğin hıza döner.",
+    "Arka radar kör noktadaki aracı görür ve aynadaki ışığı yakar. Sinyal verirsen ışık yanıp söner.",
+    "Tehlikede önce uyarı gelir. Frene yeterince sert basmazsan acil fren desteği basıncı artırır."
+  ],
+  "image": "ders-10-5.webp",
+  "alt": "Açılmış radar kutusu, altın renkli antenli devre kartı ve uyarı ışığı yanan motosiklet aynası.",
+  "exercise": "Virajda görüş deneyinde yarıçapı 80 metreye indir. Radar öndeki aracı neden kaçırıyor?",
+  "note": "Radarın çalışması ve sistemlerin görevleri kaynaklı. Takip süreleri, uyarı anı, fren ve görüş açısı değerleri örnektir.",
+  "sources": [
+    [
+      "Radarla çalışan altı yeni sistem",
+      "https://www.bosch-presse.de/pressportal/us/en/press-release-25798.html"
+    ],
+    [
+      "Ön radar ve ACC",
+      "https://www.ktm.com/en-se/tech-guide/adaptive-cruise-control.html"
+    ],
+    [
+      "FMCW radarın çalışması",
+      "https://www.everythingrf.com/community/understanding-fmcw-based-automotive-radars"
+    ],
+    [
+      "Radarın sınırları",
+      "https://volvocars.com/sg/support/car/v40/article/90edfa41f3a1e14dc0a801e80081a5fa"
+    ],
+    [
+      "Acil çağrı (eCall)",
+      "https://www.bmwmotorcycles.com/en/engineering/detail/safety/ecall.html"
+    ]
+  ],
+  "updatedAt": "2026-12-24T19:07:35Z"
+}
