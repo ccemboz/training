@@ -1,5 +1,5 @@
 {
-  "latest": "1.5",
+  "latest": "1.6",
   "chapters": [
     [
       "Motor",
@@ -75,6 +75,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.6",
+      "name": "Boxer motor",
+      "desc": "Karşılıklı iki silindirin birbirini nasıl dengelediğini gör. Yatış açısını, gaz verince yana yatmayı ve karter havalandırmasını dene.",
+      "updatedAt": "2026-12-24T06:34:44Z",
+      "image": "ders-1-6.webp",
+      "alt": "Kesit boxer motor. Karşılıklı iki silindir, iki piston, ortada krank ve karter, mavi emme ve bakır renkli egzoz boruları.",
+      "chapter": "Motor",
+      "file": "ders-1-6-boxer-motor.html",
+      "model": true,
+      "json": "content/ders-1-6.json",
+      "search": "Boxer motor Karşılıklı iki silindirin birbirini nasıl dengelediğini gör. Yatış açısını, gaz verince yana yatmayı ve karter havalandırmasını dene. İki silindiri neden karşılıklı yatıralım? Her pistonun karşısında bir eşi var Boxer motorda iki silindir karşılıklı yatar. Pistonlar aynı anda dışarı gider, aynı anda içeri gelir. Kuvvetler birbirini götürür. İki biyel krankta yan yana durduğu için silindirler tam aynı hizada değildir. Bu kayma hafif bir yalpalama bırakır. Krank motosikletin boyuna uzanır. Güç debriyaj, şanzıman ve şafttan düz geçer, yalnız arka tekerlekte 90° döner. Dururken gaz verince gövde krankın tersine yatar. Ters dönen bir kütle bu tepkiyi azaltır."
+    },
     {
       "code": "1.5",
       "name": "Sıralı dört silindir",

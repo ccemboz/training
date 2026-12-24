@@ -1,0 +1,36 @@
+{
+  "code": "1.6",
+  "name": "Boxer motor",
+  "desc": "Karşılıklı iki silindirin birbirini nasıl dengelediğini gör. Yatış açısını, gaz verince yana yatmayı ve karter havalandırmasını dene.",
+  "lead": "İki silindiri neden karşılıklı yatıralım?",
+  "title": "Her pistonun karşısında bir eşi var",
+  "paragraphs": [
+    "Boxer motorda iki silindir karşılıklı yatar. Pistonlar aynı anda dışarı gider, aynı anda içeri gelir. Kuvvetler birbirini götürür.",
+    "İki biyel krankta yan yana durduğu için silindirler tam aynı hizada değildir. Bu kayma hafif bir yalpalama bırakır.",
+    "Krank motosikletin boyuna uzanır. Güç debriyaj, şanzıman ve şafttan düz geçer, yalnız arka tekerlekte 90° döner.",
+    "Dururken gaz verince gövde krankın tersine yatar. Ters dönen bir kütle bu tepkiyi azaltır."
+  ],
+  "image": "ders-1-6.webp",
+  "alt": "Kesit boxer motor. Karşılıklı iki silindir, iki piston, ortada krank ve karter, mavi emme ve bakır renkli egzoz boruları.",
+  "exercise": "Yatış açısı deneyinde boxer motoru alçalt. Kapağın ayaklıktan önce yere değdiği yüksekliği bul.",
+  "note": "Denge, yerleşim ve tork tepkisi kaynaklı. Kuvvet, açı, tork ve basınç değerleri örnek bir motor için hesaplandı.",
+  "sources": [
+    [
+      "Boxer motor · Denge, yerleşim ve tarihçe",
+      "https://en.wikipedia.org/wiki/Flat-twin_engine"
+    ],
+    [
+      "Silindir kayması neden kalıyor?",
+      "https://issues.cycleworld.com/article/1997/12/1/grace-in-motion"
+    ],
+    [
+      "İki silindirli motorların mimarisi",
+      "https://cycleworld.com/story/blogs/ask-kevin/motorcycle-engine-twin-cylinder-explained"
+    ],
+    [
+      "Motosiklet motoru tipleri",
+      "https://www.revzilla.com/common-tread/motorcycle-engine-types-explained"
+    ]
+  ],
+  "updatedAt": "2026-12-24T06:34:44Z"
+}
