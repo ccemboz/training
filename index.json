@@ -1,5 +1,5 @@
 {
-  "latest": "10.1",
+  "latest": "10.2",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "10.2",
+      "name": "Viraj ABS’si",
+      "desc": "Tutuşun virajda nasıl bölündüğünü gör, fren yapınca motosikletin neden doğrulduğunu yakından izle. Sıradan ABS ile viraj ABS’sini ve gece viraja dönen farı karşılaştır.",
+      "updatedAt": "2026-12-24T12:18:28Z",
+      "image": "ders-10-2.webp",
+      "alt": "Viraja yatmış motosiklet ve ön lastiğinin altında tutuş dairesi.",
+      "chapter": "Sürüş elektroniği",
+      "file": "ders-10-2-viraj-abs.html",
+      "model": true,
+      "json": "content/ders-10-2.json",
+      "search": "Viraj ABS’si Tutuşun virajda nasıl bölündüğünü gör, fren yapınca motosikletin neden doğrulduğunu yakından izle. Sıradan ABS ile viraj ABS’sini ve gece viraja dönen farı karşılaştır. Virajda fren yapınca motosiklet neden doğrulur, viraj ABS’si bunu nasıl yumuşatır? Yatır, sonra frene bas Lastiğin tutuşu bir daire gibidir. Yatınca bir bölümü motosikleti virajda tutmaya gider, frene daha azı kalır. Yatıkken lastik yere omzundan değer. Fren kuvveti gidonu virajın içine çevirir ve motosiklet doğrulur. Buna stand-up etkisi (doğrulma) denir. Viraj ABS’si yatışı IMU’dan öğrenir. Basıncı daha yavaş kurar, daha alçakta tutar ve küçük adımlarla ayarlar. Aynı bilgi farı da yönetir. Dönen far ve viraj ışıkları, gece virajın içini aydınlatır."
+    },
     {
       "code": "10.1",
       "name": "IMU",

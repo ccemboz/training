@@ -1,0 +1,40 @@
+{
+  "code": "10.2",
+  "name": "Viraj ABS’si",
+  "desc": "Tutuşun virajda nasıl bölündüğünü gör, fren yapınca motosikletin neden doğrulduğunu yakından izle. Sıradan ABS ile viraj ABS’sini ve gece viraja dönen farı karşılaştır.",
+  "lead": "Virajda fren yapınca motosiklet neden doğrulur, viraj ABS’si bunu nasıl yumuşatır?",
+  "title": "Yatır, sonra frene bas",
+  "paragraphs": [
+    "Lastiğin tutuşu bir daire gibidir. Yatınca bir bölümü motosikleti virajda tutmaya gider, frene daha azı kalır.",
+    "Yatıkken lastik yere omzundan değer. Fren kuvveti gidonu virajın içine çevirir ve motosiklet doğrulur. Buna stand-up etkisi (doğrulma) denir.",
+    "Viraj ABS’si yatışı IMU’dan öğrenir. Basıncı daha yavaş kurar, daha alçakta tutar ve küçük adımlarla ayarlar.",
+    "Aynı bilgi farı da yönetir. Dönen far ve viraj ışıkları, gece virajın içini aydınlatır."
+  ],
+  "image": "ders-10-2.webp",
+  "alt": "Viraja yatmış motosiklet ve ön lastiğinin altında tutuş dairesi.",
+  "exercise": "Tutuşu paylaştır deneyinde yatışı 30°’den 45°’ye çıkar. Frene kalan pay neden birden düşüyor?",
+  "note": "Tutuş dairesi, doğrulma ve far bilgileri kaynaklı. Fren basıncı eğrileri ve çizgiden açılma değerleri örnektir. Viraj ABS’sinin çizgiyi daha iyi izlettiği konusunda ölçümler kesin sonuç vermiyor.",
+  "sources": [
+    [
+      "Motosiklet denge kontrolü",
+      "https://www.cycleworld.com/2015/02/26/bosch-motorcycle-stability-control-all-in-one-motorcycle-safety-system-explained/"
+    ],
+    [
+      "33°’de %85 örneği",
+      "https://www.revzilla.com/common-tread/testing-boschs-motorcycle-stability-control"
+    ],
+    [
+      "Viraj ABS’si ölçümleri",
+      "https://oa.tib.eu/renate/items/a216b42a-19df-44ca-8527-31d1b3f560ce"
+    ],
+    [
+      "Trail braking nedir?",
+      "https://www.revzilla.com/common-tread/what-is-trail-braking-the-term-and-the-technique-explained"
+    ],
+    [
+      "Dönen far",
+      "https://www.bmwmotorcycles.com/en/engineering/detail/safety/adaptive-xenon-headlight.html"
+    ]
+  ],
+  "updatedAt": "2026-12-24T12:18:28Z"
+}
