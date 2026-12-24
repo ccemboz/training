@@ -1,5 +1,5 @@
 {
-  "latest": "8.2",
+  "latest": "8.3",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "8.3",
+      "name": "Jantlar",
+      "desc": "Döküm, dövme, magnezyum, tel ve karbon jantı kesip karşılaştır. Tellerin yükü nasıl taşıdığını, şambriyelli ve tubeless tel jantı ve hafif jantın farkını gör.",
+      "updatedAt": "2026-12-24T08:49:45Z",
+      "image": "ders-8-3.webp",
+      "alt": "Üstünden bir dilim kesilmiş dövme jant. Çemberin kesiti, çift kollar ve ortada göbek görünüyor.",
+      "chapter": "Lastik",
+      "file": "ders-8-3-jantlar.html",
+      "model": true,
+      "json": "content/ders-8-3.json",
+      "search": "Jantlar Döküm, dövme, magnezyum, tel ve karbon jantı kesip karşılaştır. Tellerin yükü nasıl taşıdığını, şambriyelli ve tubeless tel jantı ve hafif jantın farkını gör. Tel jant neden hâlâ var, karbon jant neye yarar? Jantı kes, içine bak Jant yükü taşır, fren ve gazı lastiğe iletir, havayı içeride tutar. Döküm yaygın ve ucuzdur, dövme ve magnezyum daha hafiftir, karbon en hafifidir. Tel janttaki teller itmez, çeker. Baştan gerilirler, yük binince alttakilerin gerginliği azalır. Klasik tel jantın ortası delik olduğu için şambriyel (iç lastik) ister. Tubeless tel jantta teller dış kenara bağlanır, çemberin içi deliksizdir. Ağırlık çemberden eksilirse dönmeye direnç en çok azalır. En belirgin kazanç yön değiştirirken hissedilir."
+    },
     {
       "code": "8.2",
       "name": "Hamur, desen ve işaretler",

@@ -1,0 +1,40 @@
+{
+  "code": "8.3",
+  "name": "Jantlar",
+  "desc": "Döküm, dövme, magnezyum, tel ve karbon jantı kesip karşılaştır. Tellerin yükü nasıl taşıdığını, şambriyelli ve tubeless tel jantı ve hafif jantın farkını gör.",
+  "lead": "Tel jant neden hâlâ var, karbon jant neye yarar?",
+  "title": "Jantı kes, içine bak",
+  "paragraphs": [
+    "Jant yükü taşır, fren ve gazı lastiğe iletir, havayı içeride tutar. Döküm yaygın ve ucuzdur, dövme ve magnezyum daha hafiftir, karbon en hafifidir.",
+    "Tel janttaki teller itmez, çeker. Baştan gerilirler, yük binince alttakilerin gerginliği azalır.",
+    "Klasik tel jantın ortası delik olduğu için şambriyel (iç lastik) ister. Tubeless tel jantta teller dış kenara bağlanır, çemberin içi deliksizdir.",
+    "Ağırlık çemberden eksilirse dönmeye direnç en çok azalır. En belirgin kazanç yön değiştirirken hissedilir."
+  ],
+  "image": "ders-8-3.webp",
+  "alt": "Üstünden bir dilim kesilmiş dövme jant. Çemberin kesiti, çift kollar ve ortada göbek görünüyor.",
+  "exercise": "Hafiflet deneyinde 1 kiloyu önce göbekten, sonra çemberden al. Dönmeye direncin ne kadar değiştiğini karşılaştır.",
+  "note": "Yapım, tel ve tubeless bilgileri kaynaklı. Ağırlıklar, darbe sınırları ve salgı değerleri örnektir.",
+  "sources": [
+    [
+      "Motosiklet jantı · Yapım ve malzeme",
+      "https://en.wikipedia.org/wiki/Motorcycle_wheel"
+    ],
+    [
+      "Tel jant neden hâlâ var?",
+      "https://www.revzilla.com/common-tread/wtatwta-why-do-we-still-have-spoked-wheels-on-motorcycles"
+    ],
+    [
+      "Tubeless jant ve çıkıntı",
+      "https://adventure-motorcycling.com/2019/03/14/about-tubeless-tyres-wheels/"
+    ],
+    [
+      "Hafif jant · Atalet ve yaysız kütle",
+      "https://motorcyclenews.com/news/new-tech/yamaha-forged-wheels"
+    ],
+    [
+      "Karbon jant denemesi",
+      "https://magazine.cycleworld.com/article/2007/12/1/blackstone-tek-wheels"
+    ]
+  ],
+  "updatedAt": "2026-12-24T08:49:45Z"
+}
