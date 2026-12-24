@@ -11,7 +11,7 @@
     "Aynı bilgi farı da yönetir. Dönen far ve viraj ışıkları, gece virajın içini aydınlatır."
   ],
   "image": "ders-10-2.webp",
-  "alt": "Viraja yatmış motosiklet ve ön lastiğinin altında tutuş dairesi.",
+  "alt": "Yana yatmış ön teker, delikli disk, kaliper ve altın rengi ön amortisör.",
   "exercise": "Tutuşu paylaştır deneyinde yatışı 30°’den 45°’ye çıkar. Frene kalan pay neden birden düşüyor?",
   "note": "Tutuş dairesi, doğrulma ve far bilgileri kaynaklı. Fren basıncı eğrileri ve çizgiden açılma değerleri örnektir. Viraj ABS’sinin çizgiyi daha iyi izlettiği konusunda ölçümler kesin sonuç vermiyor.",
   "sources": [
@@ -36,5 +36,5 @@
       "https://www.bmwmotorcycles.com/en/engineering/detail/safety/adaptive-xenon-headlight.html"
     ]
   ],
-  "updatedAt": "2026-12-24T12:18:28Z"
+  "updatedAt": "2026-12-24T16:27:21Z"
 }

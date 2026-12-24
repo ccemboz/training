@@ -1,5 +1,5 @@
 {
-  "latest": "10.2",
+  "latest": "10.3",
   "chapters": [
     [
       "Motor",
@@ -94,12 +94,25 @@
   ],
   "lessons": [
     {
+      "code": "10.3",
+      "name": "Çekiş kontrolü",
+      "desc": "Gazı aç, arka tekerin ön tekeri nasıl geçtiğini gör. Sistemin torku kısmasının üç yolunu, yatınca neden yanıldığını ve viraj çıkışında kaymayı nasıl önlediğini izle.",
+      "updatedAt": "2026-12-24T16:27:21Z",
+      "image": "ders-10-3.webp",
+      "alt": "Geniş lastikli arka teker, göbeğindeki ABS halkası, teker hızı sensörü ve elektronik gaz kelebeği.",
+      "chapter": "Sürüş elektroniği",
+      "file": "ders-10-3-cekis-kontrolu.html",
+      "model": true,
+      "json": "content/ders-10-3.json",
+      "search": "Çekiş kontrolü Gazı aç, arka tekerin ön tekeri nasıl geçtiğini gör. Sistemin torku kısmasının üç yolunu, yatınca neden yanıldığını ve viraj çıkışında kaymayı nasıl önlediğini izle. Gazı fazla açınca arka teker neden boşa dönmüyor? Gazı aç, arka tekeri izle Ön teker yolun hızıyla döner. Arka tekeri motor çevirir. Arka teker öndekinden hızlı dönmeye başladıysa patinaj var demektir. Sistem torku üç yolla kısar: gaz kelebeğini kapatır, kıvılcımı geciktirir ya da bir silindiri atlar. Yatınca geniş arka lastik öndekinden çok daralır ve kayma yokken bile hız farkı görünür. IMU bu farkı hesaptan düşürür. Kayma kontrolü arkanın yana açılmasını, motor freni kontrolü ise gaz kapanınca arka tekerin yavaş dönmesini önler."
+    },
+    {
       "code": "10.2",
       "name": "Viraj ABS’si",
       "desc": "Tutuşun virajda nasıl bölündüğünü gör, fren yapınca motosikletin neden doğrulduğunu yakından izle. Sıradan ABS ile viraj ABS’sini ve gece viraja dönen farı karşılaştır.",
-      "updatedAt": "2026-12-24T12:18:28Z",
+      "updatedAt": "2026-12-24T16:27:21Z",
       "image": "ders-10-2.webp",
-      "alt": "Viraja yatmış motosiklet ve ön lastiğinin altında tutuş dairesi.",
+      "alt": "Yana yatmış ön teker, delikli disk, kaliper ve altın rengi ön amortisör.",
       "chapter": "Sürüş elektroniği",
       "file": "ders-10-2-viraj-abs.html",
       "model": true,
@@ -110,7 +123,7 @@
       "code": "10.1",
       "name": "IMU",
       "desc": "Motosikletin yatışını ölçen kutuyu aç, içindeki titreşen kütleyi izle. Altı ekseni tanı, ivmeölçerin virajda neden yanıldığını gör, yatış açısını kendin hesapla.",
-      "updatedAt": "2026-12-24T12:07:07Z",
+      "updatedAt": "2026-12-24T16:27:21Z",
       "image": "ders-10-1.webp",
       "alt": "Kapağı açılmış IMU kutusu, içindeki devre kartı ve sensör çipi.",
       "chapter": "Sürüş elektroniği",

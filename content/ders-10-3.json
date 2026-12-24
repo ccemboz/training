@@ -1,0 +1,40 @@
+{
+  "code": "10.3",
+  "name": "Çekiş kontrolü",
+  "desc": "Gazı aç, arka tekerin ön tekeri nasıl geçtiğini gör. Sistemin torku kısmasının üç yolunu, yatınca neden yanıldığını ve viraj çıkışında kaymayı nasıl önlediğini izle.",
+  "lead": "Gazı fazla açınca arka teker neden boşa dönmüyor?",
+  "title": "Gazı aç, arka tekeri izle",
+  "paragraphs": [
+    "Ön teker yolun hızıyla döner. Arka tekeri motor çevirir. Arka teker öndekinden hızlı dönmeye başladıysa patinaj var demektir.",
+    "Sistem torku üç yolla kısar: gaz kelebeğini kapatır, kıvılcımı geciktirir ya da bir silindiri atlar.",
+    "Yatınca geniş arka lastik öndekinden çok daralır ve kayma yokken bile hız farkı görünür. IMU bu farkı hesaptan düşürür.",
+    "Kayma kontrolü arkanın yana açılmasını, motor freni kontrolü ise gaz kapanınca arka tekerin yavaş dönmesini önler."
+  ],
+  "image": "ders-10-3.webp",
+  "alt": "Geniş lastikli arka teker, göbeğindeki ABS halkası, teker hızı sensörü ve elektronik gaz kelebeği.",
+  "exercise": "Gazı aç deneyinde ıslak zeminde tam gaz seç. Sistem gazı kıstığı hâlde motosiklet neden daha çok hızlanıyor?",
+  "note": "Hız farkı, torku kısma yolları ve yatınca değişen teker çevresi kaynaklı. Patinaj hesabı örnek bir motosiklet içindir. Tork eğrileri, seviye sınırları ve kayma açıları örnektir.",
+  "sources": [
+    [
+      "Çekiş kontrolü nasıl çalışır?",
+      "https://www.rideapart.com/news/254269/how-does-motorcycle-traction-control-work/"
+    ],
+    [
+      "Slip eğrisi ve çekiş kontrolü",
+      "https://www.motorcycle.com/how-to/traction-control-explained-91272.htm"
+    ],
+    [
+      "Yatınca değişen teker çevresi",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7894970"
+    ],
+    [
+      "Kayma kontrol sistemi",
+      "https://global.yamaha-motor.com/jp/profile/technical/publish/pdf/browse/52gs01.pdf"
+    ],
+    [
+      "Motor freni kontrolü",
+      "https://motorsportmagazine.com/articles/motorcycles/motogp/how-motogp-engine-braking-control-works"
+    ]
+  ],
+  "updatedAt": "2026-12-24T16:27:21Z"
+}
