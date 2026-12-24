@@ -1,0 +1,40 @@
+{
+  "code": "9.4",
+  "name": "ABS ve kombine fren",
+  "desc": "ABS modülünün içini aç, basıncın nasıl düşüp arttığını ağır çekimde izle. Islakta, kuruda ve çakılda ABS’li duruşu dene, kombine frenin payını kendin ayarla.",
+  "lead": "ABS tekerin kilitlenmesini nasıl önler, bunu saniyede kaç kez yapar?",
+  "title": "Modülü aç, döngüyü izle",
+  "paragraphs": [
+    "ABS iki tekerin hızını sürekli okur. Teker kilitlenmeye yaklaşınca giriş valfini kapatır, çıkış valfini açar ve kaliperdeki basıncı düşürür. Teker toparlanınca basınç geri gelir.",
+    "Fren yaparken teker yola göre biraz yavaş döner. Bu farka slip (kayma oranı) denir. En iyi tutuş küçük bir slip aralığındadır, kilitli tekerde yana tutunma neredeyse biter.",
+    "İlk ABS saniyede en çok 7 döngü yapıyordu, bugünkü sistemler için 15’e kadar deniyor. Pompa hidroliği geri ittiği için manet titrer.",
+    "Kombine fren kuvveti iki tekere paylaştırır ama kilitlenmeyi önlemez. Elektronik olanında payı modül ayarlar."
+  ],
+  "image": "ders-9-4.webp",
+  "alt": "Alüminyum gövdeli, elektrik motorlu ABS modülü. Önünde ABS halkası ve kablolu hız sensörü.",
+  "exercise": "ABS’li ve ABS’siz dur deneyinde ıslak asfaltla çakılı karşılaştır. Çakılda ABS neden daha geç durduruyor?",
+  "note": "Çalışma ilkesi, ağırlıklar ve döngü sayıları kaynaklı. Tutuş eğrileri ve duruş mesafeleri örnek değerlerle hesaplanmıştır.",
+  "sources": [
+    [
+      "Motosiklette ABS nasıl çalışır?",
+      "https://www.rideapart.com/articles/254709/how-does-motorcycle-abs-work/"
+    ],
+    [
+      "Motosiklet ABS sistemleri",
+      "https://en.wikipedia.org/wiki/Anti-lock_braking_system_for_motorcycles"
+    ],
+    [
+      "Döngü sayısı ve sınırlar",
+      "https://www.getmotobit.com/abs-compactly-condensed/"
+    ],
+    [
+      "1988’den bugüne ABS",
+      "https://amcn.com.au/editorial/new-tech-stopping-everyone/"
+    ],
+    [
+      "Elektronik kombine ABS",
+      "https://global.honda/en/tech/Electronically_Controlled_Combined_ABS/"
+    ]
+  ],
+  "updatedAt": "2026-12-24T11:37:07Z"
+}
