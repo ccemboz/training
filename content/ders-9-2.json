@@ -1,0 +1,40 @@
+{
+  "code": "9.2",
+  "name": "Kaliper ve ana merkez",
+  "desc": "Kayar ve sabit kaliperi kes, 2, 4 ve 6 pistonu karşılaştır. Keçenin pistonu nasıl geri çektiğini, radyal bağlantıyı ve 19×18 yazısının anlamını öğren.",
+  "lead": "Pahalı kaliper daha mı sert frenler, yoksa daha mı iyi hissettirir?",
+  "title": "Kaliperi kes, pistonları say",
+  "paragraphs": [
+    "Kayar kaliperde pistonlar tek yandadır, gövde pimlerin üstünde kayar. Sabit kaliperde pistonlar karşılıklı durur ve gövde kıpırdamaz.",
+    "Kuvveti piston sayısı değil, basınç ve toplam piston alanı belirler. Çok pistonun kazancı daha uzun balata ve daha dengeli basmaktır.",
+    "Freni bırakınca pistonu geri çeken bir yay yoktur. Kare kesitli keçe pistonla birlikte esner ve onu geri alır.",
+    "Radyal bağlantı ve radyal ana merkez kuvveti artırmaz, esnemeyi azaltır. Fark en çok sert frende hissedilir."
+  ],
+  "image": "ders-9-2.webp",
+  "alt": "Kesilmiş dört pistonlu sabit kaliper. Diskin iki yanında pistonlar, balatalar ve hidrolik kanalları görünüyor.",
+  "exercise": "Pistonları seç deneyinde tek pistonlu kayar kaliperle dört küçük pistonlu sabit kaliperi karşılaştır. Kuvvet neden değişmiyor?",
+  "note": "Kaliper, bağlantı ve ana merkez bilgileri kaynaklı. Esneme ve aşınma değerleri örnektir. Monoblok gövdenin daha rijit olup olmadığı konusunda kaynaklar ayrışıyor.",
+  "sources": [
+    [
+      "Kaliper çeşitleri ve bağlantı",
+      "https://en.wikipedia.org/wiki/Motorcycle_brakes"
+    ],
+    [
+      "Radyal ve aksiyal bağlantı",
+      "https://ridermagazine.com/2019/04/02/tech-qa-radial-vs-axial-brakes/"
+    ],
+    [
+      "Monoblok ve iki parçalı gövde",
+      "https://amcn.com.au/editorial/motorcycle-brakes/"
+    ],
+    [
+      "Radyal ana merkez",
+      "https://www.revzilla.com/common-tread/why-things-are-radial-brakes"
+    ],
+    [
+      "19×18 ve 19×20 ne demek?",
+      "https://www.oppracing.com/pages/articles_brembo_master_cylinders/"
+    ]
+  ],
+  "updatedAt": "2026-12-24T10:16:50Z"
+}
