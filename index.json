@@ -1,5 +1,5 @@
 {
-  "latest": "9.4",
+  "latest": "10.1",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "10.1",
+      "name": "IMU",
+      "desc": "Motosikletin yatışını ölçen kutuyu aç, içindeki titreşen kütleyi izle. Altı ekseni tanı, ivmeölçerin virajda neden yanıldığını gör, yatış açısını kendin hesapla.",
+      "updatedAt": "2026-12-24T12:07:07Z",
+      "image": "ders-10-1.webp",
+      "alt": "Kapağı açılmış IMU kutusu, içindeki devre kartı ve sensör çipi.",
+      "chapter": "Sürüş elektroniği",
+      "file": "ders-10-1-imu.html",
+      "model": true,
+      "json": "content/ders-10-1.json",
+      "search": "IMU Motosikletin yatışını ölçen kutuyu aç, içindeki titreşen kütleyi izle. Altı ekseni tanı, ivmeölçerin virajda neden yanıldığını gör, yatış açısını kendin hesapla. Motosiklet ne kadar yattığını nereden biliyor? Kutuyu aç, titreşen kütleyi bul IMU (atalet ölçüm birimi) üç yönde ivmeyi, üç eksende dönüşü ölçer. Dönüşler yatış (roll), dalma-kalkma (pitch) ve dönüştür (yaw). Ölçümü, beş milimetrelik bir çipin içindeki yaylı silisyum kütleler yapar. Jiroskoptaki kütle titretilir, motosiklet dönünce yana kayar. İvmeölçer virajda motosikleti dik sanır, jiroskop zamanla kayar. Modül ikisini teker hızıyla birleştirip yatış açısını hesaplar. Viraj ABS’si, çekiş kontrolü, wheelie kontrolü ve yarı aktif süspansiyon kararlarını IMU’dan gelen bilgiye göre verir."
+    },
     {
       "code": "9.4",
       "name": "ABS ve kombine fren",

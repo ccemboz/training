@@ -1,0 +1,40 @@
+{
+  "code": "10.1",
+  "name": "IMU",
+  "desc": "Motosikletin yatışını ölçen kutuyu aç, içindeki titreşen kütleyi izle. Altı ekseni tanı, ivmeölçerin virajda neden yanıldığını gör, yatış açısını kendin hesapla.",
+  "lead": "Motosiklet ne kadar yattığını nereden biliyor?",
+  "title": "Kutuyu aç, titreşen kütleyi bul",
+  "paragraphs": [
+    "IMU (atalet ölçüm birimi) üç yönde ivmeyi, üç eksende dönüşü ölçer. Dönüşler yatış (roll), dalma-kalkma (pitch) ve dönüştür (yaw).",
+    "Ölçümü, beş milimetrelik bir çipin içindeki yaylı silisyum kütleler yapar. Jiroskoptaki kütle titretilir, motosiklet dönünce yana kayar.",
+    "İvmeölçer virajda motosikleti dik sanır, jiroskop zamanla kayar. Modül ikisini teker hızıyla birleştirip yatış açısını hesaplar.",
+    "Viraj ABS’si, çekiş kontrolü, wheelie kontrolü ve yarı aktif süspansiyon kararlarını IMU’dan gelen bilgiye göre verir."
+  ],
+  "image": "ders-10-1.webp",
+  "alt": "Kapağı açılmış IMU kutusu, içindeki devre kartı ve sensör çipi.",
+  "exercise": "Sensörü yanılt deneyinde ivmeölçer ile jiroskopu karşılaştır. Her biri nerede yanılıyor?",
+  "note": "Çalışma ilkesi, tarih ve eksen sayıları kaynaklı. Yatış açısı hesaplanmıştır. Sensör hataları ve titreşen kütlenin kayması örnek değerlerdir.",
+  "sources": [
+    [
+      "IMU nasıl çalışır?",
+      "https://www.visordown.com/features/workshop/what-is-an-imu%3F"
+    ],
+    [
+      "Bosch’un küçük kara kutusu",
+      "https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/meet-the-little-black-box-thats-controlling-your-next-bike"
+    ],
+    [
+      "Altı eksenli IMU",
+      "https://global.yamaha-motor.com/about/technology/electronic/001/"
+    ],
+    [
+      "Titreşen jiroskoplar",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9571586"
+    ],
+    [
+      "Kalman filtresiyle yatış",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512544/"
+    ]
+  ],
+  "updatedAt": "2026-12-24T12:07:07Z"
+}
