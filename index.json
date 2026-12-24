@@ -1,5 +1,5 @@
 {
-  "latest": "8.1",
+  "latest": "8.2",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "8.2",
+      "name": "Hamur, desen ve işaretler",
+      "desc": "Silika ile karbon siyahının farkını, çift hamuru ve beş deseni karşılaştır. Aquaplaningi, basıncı ve M+S işaretinin anlamını öğren.",
+      "updatedAt": "2026-12-24T08:10:21Z",
+      "image": "ders-8-2.webp",
+      "alt": "Kesit arka lastik. Ortada mavi sert hamur, omuzlarda kiremit rengi yumuşak hamur, sarı temas alanı, çelik kuşak ve jant.",
+      "chapter": "Lastik",
+      "file": "ders-8-2-hamur-desen.html",
+      "model": true,
+      "json": "content/ders-8-2.json",
+      "search": "Hamur, desen ve işaretler Silika ile karbon siyahının farkını, çift hamuru ve beş deseni karşılaştır. Aquaplaningi, basıncı ve M+S işaretinin anlamını öğren. Aynı siyah lastik neden yağmurda tutar, sıcakta kayar? Kauçuğun içinden yola Kauçuk uzun zincirlerden oluşur. Kükürt zincirleri bağlar, karbon siyahı ve silika hamuru güçlendirir. Silika soğukta ve ıslakta iyi tutar. Karbon siyahı kuru yolda, yüksek sıcaklıkta ve aşınmada güçlüdür. Hamurun tarifi kullanım amacına göre değişir. Çift hamurlu lastikte ortada sert ve uzun ömürlü, omuzda yumuşak ve tutan karışım bulunur. M+S üreticinin beyanıdır. Üç tepeli dağ içindeki kar tanesi, lastiğin karda test edildiğini gösterir."
+    },
     {
       "code": "8.1",
       "name": "Lastiğin yapısı ve ölçüleri",

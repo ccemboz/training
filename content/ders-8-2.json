@@ -1,0 +1,40 @@
+{
+  "code": "8.2",
+  "name": "Hamur, desen ve işaretler",
+  "desc": "Silika ile karbon siyahının farkını, çift hamuru ve beş deseni karşılaştır. Aquaplaningi, basıncı ve M+S işaretinin anlamını öğren.",
+  "lead": "Aynı siyah lastik neden yağmurda tutar, sıcakta kayar?",
+  "title": "Kauçuğun içinden yola",
+  "paragraphs": [
+    "Kauçuk uzun zincirlerden oluşur. Kükürt zincirleri bağlar, karbon siyahı ve silika hamuru güçlendirir.",
+    "Silika soğukta ve ıslakta iyi tutar. Karbon siyahı kuru yolda, yüksek sıcaklıkta ve aşınmada güçlüdür. Hamurun tarifi kullanım amacına göre değişir.",
+    "Çift hamurlu lastikte ortada sert ve uzun ömürlü, omuzda yumuşak ve tutan karışım bulunur.",
+    "M+S üreticinin beyanıdır. Üç tepeli dağ içindeki kar tanesi, lastiğin karda test edildiğini gösterir."
+  ],
+  "image": "ders-8-2.webp",
+  "alt": "Kesit arka lastik. Ortada mavi sert hamur, omuzlarda kiremit rengi yumuşak hamur, sarı temas alanı, çelik kuşak ve jant.",
+  "exercise": "Basınç deneyinde soğuk basıncı 2,1 bara, sıcaklığı 55 dereceye getir. Göstergenin seni nasıl yanılttığını gör.",
+  "note": "Hamur, desen ve işaret bilgileri kaynaklı. Tutuş, aquaplaning ve aşınma değerleri örnektir, sıcak basınç hesaplanır.",
+  "sources": [
+    [
+      "Silika, karbon siyahı ve hamur",
+      "https://www.pressreader.com/uk/bike-uk/20211101/282948158373169"
+    ],
+    [
+      "Desen ne işe yarar?",
+      "https://www.michelin.co.uk/motorbike/advice-motorbike/tyre-basics/why-tyre-tread-pattern"
+    ],
+    [
+      "Yağmur ve hamur",
+      "https://www.pirelli.com/global/en-ww/road/motorcycles/tyres/motorcycle-tyres-wet-weather-202623/"
+    ],
+    [
+      "M+S ve kar tanesi farkı",
+      "https://tyremap.com/blog/3pmsf-vs-m-s/"
+    ],
+    [
+      "Soğuk ve sıcak basınç",
+      "https://www.michelin.ca/en/motorcycle/tips-and-advice/advice-motorcycle/tips-to-take-care-of-motorcycle-tires/check-your-tire-pressure"
+    ]
+  ],
+  "updatedAt": "2026-12-24T08:10:21Z"
+}
