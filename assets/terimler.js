@@ -108,7 +108,7 @@ Yağ filmi|Oil film|Dönen milin altına sürüklenen ve iki metali birbirinden 
 Yatak zarfı|Plain bearing|Krankın ve biyelin üzerinde döndüğü ince, yumuşak metal kaplı yarım halkalar.|1.8
 Viskozite|Viscosity|Yağın akmaya direnci. 10W-40’ta 10W soğuktaki, 40 sıcaktaki sınıfı anlatır.|1.8
 SAE J300|SAE J300|Motor yağlarının viskozite sınıflarını tanımlayan standart.|1.8
-JASO MA ve MB|JASO MA, MB|Motosiklet yağının sürtünme sınıfı. MA yağlı debriyaj için gereken sürtünmeyi korur, MB daha düşük sürtünmelidir.|1.8
+JASO MA ve MB|JASO MA, MB|Motosiklet yağının sürtünme sınıfı. MA yağlı debriyaj için gereken sürtünmeyi korur, MB daha düşük sürtünmelidir.|1.8,4.2
 Yağ basıncı ikazı|Oil pressure warning|Basınç düşünce yanan lamba. Sürerken yanarsa motor durdurulur.|1.8
 Karbüratör|Carburettor|Havanın hızlanırken düşen basıncıyla yakıtı çekip karıştıran parça.|2.1,1.1,1.2,2.2,6.1,6.2,7.1
 Jet (meme)|Jet|Ortasındaki ölçülü delikten yakıt geçiren küçük pirinç parça. Üstündeki sayı deliğin büyüklüğünü anlatır.|2.1,2.2
@@ -173,7 +173,7 @@ Vuruntu sensörü|Knock sensor|Vuruntunun titreşimini dinleyen sensör. ECU ava
 Strobe lambası|Timing light|Her kıvılcımda yanıp sönerek avansı göstermeye yarayan lamba. Atölyede avans tabancası denir.|3.2
 Debriyaj|Clutch|Motor ile şanzımanı birbirinden ayıran ve yumuşakça birleştiren parça.|4.1,1.6,1.8,2.3,4.2,4.3,4.4,4.5,4.6,5.1,5.2,10.3,10.4,10.5
 Debriyaj tası|Clutch basket|Motorla dönen dış gövde. Balatalı disklerin kulakları bu parçaya oturur.|4.1,4.2
-Debriyaj göbeği|Clutch hub|Şanzıman giriş miliyle dönen iç gövde. Çelik saclar bu parçaya geçer.|4.1
+Debriyaj göbeği|Clutch hub|Şanzıman giriş miliyle dönen iç gövde. Çelik saclar bu parçaya geçer.|4.1,4.2
 Debriyaj seti|Clutch pack|Sırayla dizilen balatalı diskler ile çelik sacların tamamı.|4.1,4.2,5.2,10.4
 Baskı plakası|Pressure plate|Yayların kuvvetiyle debriyaj setini sıkıştıran plaka.|4.1,4.2
 Debriyaj maneti|Clutch lever|Gidonun solunda, debriyajı ayıran manet.|4.1,4.2,4.4,4.5,4.6,10.3,10.4,10.5
@@ -185,8 +185,16 @@ Kuru debriyaj|Dry clutch|Diskleri yağın dışında, havayla soğuyan debriyaj.
 Santrifüj debriyaj|Centrifugal clutch|Devir artınca pabuçları dışa savrulup kendiliğinden kavrayan debriyaj.|4.5
 E-Clutch|Honda E-Clutch|Debriyajı elektrik motorlarıyla çalıştıran Honda sistemi. Manet yine yerindedir, istersen kendin kullanırsın.|4.1
 Birincil dişli|Primary gear|Krankın dönüşünü debriyaj tasına aktaran ilk dişli çifti.|4.3,4.1,4.2
+Destekli kaydırmalı debriyaj (assist)|Assist and slipper clutch|Rampaları iki yöne de çalışan debriyaj. Gaz açıkken seti sıkıştırır, vites küçültünce gevşetir. Maneti hafiftir.|4.2
+Kaydırma rampası|Slipper cam|Ters tork gelince baskı plakasını dışarı iten eğik yüzey. Diskler bu sayede kayar.|4.2
+Devir eşitleme (ara gaz)|Rev matching, blip|Vites küçültürken kısa bir gazla motoru yeni vitesin devrine yaklaştırma.|4.2,4.6
+Teker zıplaması|Wheel hop|Arka lastiğin ters torku taşıyamayıp bir tutunup bir bırakması.|4.2,10.3
+Balatalı disk|Friction plate|Debriyaj setinde kulakları tasa geçen, üstü sürtünme malzemesi kaplı disk.|4.1,4.2
+Çelik sac|Steel plate|Debriyaj setinde balatalı disklerin arasına giren, dişleri göbeğe geçen düz sac.|4.1,4.2
+Şim|Shim|İnce ayar pulu. Kalınlığıyla boşluğu ya da baskıyı ayarlar.|4.2,1.1,5.2
+Kırmızı çizgi|Redline|Motorun çıkabileceği en yüksek güvenli devir.|1.1,4.2
 Kaydırmalı debriyaj|Slipper clutch|Arka tekerlek motoru zorladığında kavramayı kendiliğinden gevşeten debriyaj.|4.2,4.1,4.3,10.3
-Assist rampası|Assist cam|Gaz verince motor torkunun bir bölümünü diskleri sıkıştıran kuvvete çeviren eğik yüzey. Debriyaj maneti hafifler.|4.2
+Destek rampası (assist)|Assist cam|Gaz verince motor torkunun bir bölümünü diskleri sıkıştıran kuvvete çeviren eğik yüzey. Debriyaj maneti hafifler.|4.2
 Ters tork|Back torque|Arka tekerleğin motoru döndürmeye çalışmasıyla oluşan kuvvet.|4.2
 Motor freni|Engine braking|Gaz kapanınca motorun arka tekerleği yavaşlatması.|4.2,4.3,4.4,4.5,9.1,10.3
 Sıralı şanzıman|Sequential gearbox|Vitesleri yalnız sırayla seçilebilen, sürekli geçik dişlili şanzıman.|4.3,4.1,4.4,4.5,5.1
@@ -369,7 +377,7 @@ Viraj aydınlatması|Cornering lights|Yatışa göre virajın içini aydınlatan
 Çekiş kontrolü|Traction control|Arka tekerlek patinaj yapınca motor torkunu kısan sistem.|10.3,2.3,10.1,10.2,10.4
 Patinaj|Wheelspin|Tekerleğin yoldan hızlı dönmesi.|10.3,4.1,4.3,10.1,10.4
 Kayma kontrolü (slide control)|Slide control|Arkanın virajda yana açılmasını sınırlayan sistem.|10.3
-Motor freni kontrolü|Engine brake control|Gaz kapanınca motorun arka tekerleği ne kadar yavaşlatacağını ayarlar.|10.3
+Motor freni kontrolü|Engine brake control|Gaz kapanınca motorun arka tekerleği ne kadar yavaşlatacağını ayarlar.|10.3,4.2
 High-side|High-side|Yana kayan arka lastiğin birden tutunup motosikleti dışa savurması.|10.3
 Low-side|Low-side|Lastiğin tutuşunu kaybedip altından kayması. Motosiklet yattığı tarafa düşer.|10.3
 Wheelie (ön kaldırma)|Wheelie|Ön tekerleğin yerden kalkması.|10.4,10.1,10.5
