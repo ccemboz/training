@@ -1,0 +1,60 @@
+{
+  "code": "1.11",
+  "name": "V4 motor",
+  "desc": "Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır.",
+  "lead": "Dört silindir, iki silindir kadar dar olabilir mi?",
+  "title": "Tek krank, iki muylu, dört piston",
+  "paragraphs": [
+    "V4, tek krank üstünde yan yana duran iki V2 gibidir. Her ön silindir arkasındaki silindirle aynı muyluyu paylaşır.",
+    "90 derecelik V’de karşı ağırlık turda bir kez gelen titreşimi tam karşılar. Daha dar açı motoru kısaltır ama balansör ister.",
+    "Krank 180, 360 ya da 70 derece kaydırılmış olabilir. Twin Pulse (ikiz darbe) düzeninde aralıklar 90, 200, 90 ve 340 derecedir.",
+    "V4 sıralı dörtten dar ama uzundur. Arka iki silindir sürücüye yakındır ve trafikte ısı verir."
+  ],
+  "image": "ders-1-11.webp",
+  "alt": "Kesilmiş V4 motor. Önde ve arkada ikişer silindir, ortak muylular, eksantrik milleri ve egzoz boruları.",
+  "exercise": "V açısı deneyinde 90 dereceden 65 dereceye in. Motor kaç santim kısaldı, geriye ne kadar kuvvet kaldı?",
+  "note": "Ateşleme aralıkları, açılar ve tarihler kaynaklıdır. Kuvvet, boy, genişlik ve yatış değerleri örnek bir motor için hesaplandı.",
+  "sources": [
+    [
+      "Desmosedici Stradale motoru · Ducati",
+      "https://www.ducati.com/th/th/company/engines/desmosedici-stradale-restyle"
+    ],
+    [
+      "Panigale V4 motorunun yapısı · MCNews",
+      "https://mcnews.com.au/ducati-panigale-v4/2"
+    ],
+    [
+      "V4 motor · Wikipedia",
+      "https://en.wikipedia.org/wiki/V4_engine"
+    ],
+    [
+      "Ateşleme aralıkları tablosu · Wikipedia",
+      "https://en.wikipedia.org/wiki/Big-bang_firing_order"
+    ],
+    [
+      "Honda V4 tarihi · Honda",
+      "https://global.honda/en/about/history-digest/75years-history/chapter3/section1_2/page2.html"
+    ],
+    [
+      "Honda VFR750R (RC30) · Wikipedia",
+      "https://en.wikipedia.org/wiki/Honda_VFR750R"
+    ],
+    [
+      "VFR1200F krankı · Honda",
+      "https://hondanews.eu/eu/en/motorcycles/media/pressreleases/35628/2015-vfr1200f"
+    ],
+    [
+      "Ducati arka silindirleri neden kapatır? · MCN",
+      "https://motorcyclenews.com/news/new-tech/ducati-v4-cylinder-deactivation"
+    ],
+    [
+      "RSV4 ile RC30 karşılaştırması · Motorrad",
+      "https://www.motorradonline.de/supersportler/vergleich-aprilia-rsv4-factory-gegen-honda-vfr-750-r-rc-30-v4-generationen-im-vergleich/"
+    ],
+    [
+      "Yamaha neden V4’e geçti? · Motor Sport",
+      "https://motorsportmagazine.com/articles/motorcycles/motogp/the-real-reasons-yamaha-built-a-v4-motogp-bike"
+    ]
+  ],
+  "updatedAt": "2026-12-25T22:50:31Z"
+}

@@ -1,5 +1,5 @@
 {
-  "latest": "1.10",
+  "latest": "1.11",
   "chapters": [
     [
       "Motor",
@@ -13,7 +13,8 @@
         "Soğutma",
         "Yağlama",
         "Değişken supap zamanlaması (VVT)",
-        "Üç silindirli motor"
+        "Üç silindirli motor",
+        "V4 motor"
       ]
     ],
     [
@@ -97,6 +98,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.11",
+      "name": "V4 motor",
+      "desc": "Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır.",
+      "updatedAt": "2026-12-25T22:50:31Z",
+      "image": "ders-1-11.webp",
+      "alt": "Kesilmiş V4 motor. Önde ve arkada ikişer silindir, ortak muylular, eksantrik milleri ve egzoz boruları.",
+      "chapter": "Motor",
+      "file": "ders-1-11-v4-motor.html",
+      "model": true,
+      "json": "content/ders-1-11.json",
+      "search": "V4 motor Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır. Dört silindir, iki silindir kadar dar olabilir mi? Tek krank, iki muylu, dört piston V4, tek krank üstünde yan yana duran iki V2 gibidir. Her ön silindir arkasındaki silindirle aynı muyluyu paylaşır. 90 derecelik V’de karşı ağırlık turda bir kez gelen titreşimi tam karşılar. Daha dar açı motoru kısaltır ama balansör ister. Krank 180, 360 ya da 70 derece kaydırılmış olabilir. Twin Pulse (ikiz darbe) düzeninde aralıklar 90, 200, 90 ve 340 derecedir. V4 sıralı dörtten dar ama uzundur. Arka iki silindir sürücüye yakındır ve trafikte ısı verir."
+    },
     {
       "code": "1.10",
       "name": "Üç silindirli motor",

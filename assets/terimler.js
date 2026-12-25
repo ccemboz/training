@@ -12,7 +12,7 @@ Piston|Piston|Silindirin içinde inip çıkar. Yanma basıncını biyel üzerind
 Segman|Piston ring|Pistonun çevresindeki kanala oturan halka. Gazın kartere kaçmasını ve yağın yanma odasına geçmesini sınırlar.|1.1,1.3,1.4,1.5,1.6,4.3
 Biyel|Connecting rod|Pistonu krank miline bağlayan kol. Küçük ucu piston pimine, büyük ucu krank muylusuna oturur.|1.1,1.2,1.3,1.4,1.5,1.6,1.8
 Krank mili|Crankshaft|Pistonların inip çıkma hareketini dönmeye çevirir.|1.1,4.5
-Krank muylusu|Crankpin|Biyelin kranka bağlandığı mil. Krankın dönme ekseninden uzakta durduğu için piston kuvveti dönmeye çevrilir.|1.3,1.1,1.5,1.6,1.10
+Krank muylusu|Crankpin|Biyelin kranka bağlandığı mil. Krankın dönme ekseninden uzakta durduğu için piston kuvveti dönmeye çevrilir.|1.3,1.1,1.5,1.6,1.10,1.11
 Karter|Crankcase|Krank milini ve çoğu motosiklette şanzımanı içine alan gövde. Islak karterli motorda yağ da burada bekler.|1.8,1.2,1.6,1.7,4.1,4.3,1.1
 Silindir|Cylinder|Pistonun içinde hareket ettiği yuva.|1.1
 Silindir kapağı|Cylinder head|Silindirin üstünü kapatır. Supaplar, buji ve gaz kanalları bu parçadadır.|1.1,1.3,1.4,1.6,1.7,1.8,3.2
@@ -67,28 +67,31 @@ Transfer kanalı|Transfer port|İki zamanlı motorda karışımı karterden sili
 Süpürme|Scavenging|Taze karışımın yanmış gazı egzoza doğru itmesi.|1.2
 Genişleme odalı egzoz|Expansion chamber|İki zamanlıda genişleyip daralan egzoz. Dönen basınç dalgası kaçan karışımın bir bölümünü silindire geri iter.|1.2
 Paralel iki silindir|Parallel twin|İki silindirin yan yana dizildiği motor.|1.3,1.4,1.6
-Krank açısı|Crank angle|İki krank muylusu arasındaki açı. Ateşleme ritmini, sesi ve titreşimi belirler: 180°, 270°, 360° gibi.|1.3,1.1,1.4,1.5,1.6,3.2,1.10
-Ateşleme aralığı|Firing interval|Art arda gelen iki ateşleme arasında krankın döndüğü açı.|1.3,1.4,1.5,1.6,1.10
-Balansör|Balancer shaft|Krankla birlikte dönen ağırlıklı mil. Pistonların yarattığı titreşime karşı kuvvet üretir.|1.3,1.4,1.5,1.6,1.1,1.10
-Karşı ağırlık|Counterweight|Krankın üzerindeki ağırlık. Pistonun ve biyelin kuvvetinin bir bölümünü dengeler.|1.3,1.4,1.5,1.6,1.1,1.10
+Krank açısı|Crank angle|İki krank muylusu arasındaki açı. Ateşleme ritmini, sesi ve titreşimi belirler: 180°, 270°, 360° gibi.|1.3,1.1,1.4,1.5,1.6,3.2,1.10,1.11
+Ateşleme aralığı|Firing interval|Art arda gelen iki ateşleme arasında krankın döndüğü açı.|1.3,1.4,1.5,1.6,1.10,1.11
+Balansör|Balancer shaft|Krankla birlikte dönen ağırlıklı mil. Pistonların yarattığı titreşime karşı kuvvet üretir.|1.3,1.4,1.5,1.6,1.1,1.10,1.11
+Karşı ağırlık|Counterweight|Krankın üzerindeki ağırlık. Pistonun ve biyelin kuvvetinin bir bölümünü dengeler.|1.3,1.4,1.5,1.6,1.1,1.10,1.11
 Birinci derece titreşim|Primary vibration|Krankın her turunda bir kez gelen titreşim.|1.3
 İkinci derece titreşim|Secondary vibration|Krankın her turunda iki kez gelen, daha ince titreşim.|1.3,1.5
 Atalet torku|Inertia torque|Pistonların hızlanıp yavaşlarken kranka verdiği ek döndürme kuvveti.|1.3,1.5,1.1
 Senkron ayarı|Throttle synchronisation|Silindirlerin aldığı hava miktarını eşitleme işlemi. Vakum saatleriyle yapılır.|2.1,1.3,1.5
 V2 motor|V-twin|İki silindirin V biçiminde durup çoğunlukla aynı muyluyu paylaştığı motor.|1.4,1.3,1.5
-V açısı|V angle|V motorda silindirler arasındaki açı. Dengeyi, sesi ve motorun boyunu etkiler.|1.4,4.5
+V açısı|V angle|V motorda silindirler arasındaki açı. Dengeyi, sesi ve motorun boyunu etkiler.|1.4,4.5,1.11
 L2 düzeni|L-twin|Bir silindiri yere yakın yatırılmış 90° V2.|1.4
-Kaydırılmış muylu|Offset crankpin|Dar açılı V motorda her biyele ayrı muylu verip titreşimi azaltan krank.|1.4
+Kaydırılmış muylu|Offset crankpin|Dar açılı V motorda her biyele ayrı muylu verip titreşimi azaltan krank.|1.4,1.11
 Sıralı dört silindir|Inline-four|Dört silindirin yan yana dizildiği motor.|1.5,1.3,1.6
 Düz krank|Flat-plane crank|Bütün muyluları tek düzlemde duran krank. Dört silindirde her yarım turda bir ateşleme verir.|1.5
 Crossplane krank|Crossplane crank|Muyluları çeyrek tur arayla dizilen krank. Ateşleme aralıkları eşit değildir, krank daha düzgün döner.|1.5
 120° krank|120-degree crank|Üç muylunun eşit açıyla dizildiği krank. Üç silindirde her 240 derecede bir ateşleme sağlar.|1.10
 T-plane krank|T-plane crank|Muyluları 90 derece aralıklı, yandan T harfine benzeyen üç silindirli krankı. Ateşleme aralıkları 180, 270 ve 270 derecedir.|1.10
+V4 motor|V4 engine|Ön ve arka olmak üzere ikişer silindirli iki sırası V biçiminde duran dört silindirli motor. Dar ama uzundur.|1.11
+Twin Pulse (ikiz darbe)|Twin Pulse|Muyluları 70 derece kaydırılmış 90° V4’te darbelerin ikişer ikişer gelmesi. Aralıklar 90, 200, 90 ve 340 derecedir.|1.11
+Silindir kapatma|Cylinder deactivation|Rölantide ya da az gazda bazı silindirlere yakıt ve kıvılcım verilmemesi. V4’te arka silindirlerin ısısını azaltır.|1.11
 Ateşleme kaçırma|Misfire|Bir silindirin sırası geldiğinde yanma olmaması. Nedeni çoğu zaman buji, bobin ya da enjektördür.|1.10
-Ateşleme sırası|Firing order|Silindirlerin hangi sırayla ateşlediği. Düz kranklı dört silindirde 1 - 2 - 4 - 3 gibi.|1.5,1.10
+Ateşleme sırası|Firing order|Silindirlerin hangi sırayla ateşlediği. Düz kranklı dört silindirde 1 - 2 - 4 - 3 gibi.|1.5,1.10,1.11
 Ortalama piston hızı|Mean piston speed|Pistonun bir turdaki ortalama hızı. Motorun ne kadar devir çevirebileceğini sınırlar.|1.1,1.5
 Boxer motor|Boxer engine|Karşılıklı yatan silindirlerde pistonları birlikte açılıp birlikte kapanan motor.|1.6,5.2
-Yalpalama|Rocking couple|Zıt kuvvetler aynı doğru üzerinde olmadığında motorun iki yana sallanması.|1.6,1.3,1.4,1.5,1.10
+Yalpalama|Rocking couple|Zıt kuvvetler aynı doğru üzerinde olmadığında motorun iki yana sallanması.|1.6,1.3,1.4,1.5,1.10,1.11
 Tork tepkisi|Torque reaction|Krank hızlanırken gövdenin ters yöne dönmek istemesi. Boyuna kranklı motosiklet dururken gaz verince bu yüzden yana yatar.|1.6
 Soğutma kanadı|Cooling fin|Silindirin dışındaki ince metal kanatlar. Isının havaya geçtiği yüzeyi büyütür.|1.7
 Yağ soğutma|Oil cooling|Isıyı motordan yağla alıp yağ soğutucuda havaya veren sistem.|1.7
@@ -439,7 +442,7 @@ Kam profili|Cam profile|Kamın dıştan görünen biçimi. Supabın ne kadar, ne
 Supap açılması|Valve lift|Supabın yuvasından kaç mm uzaklaştığı.|1.9
 Merkezkaç kuvveti|Centrifugal force|Dönen parçayı dışarı doğru iten kuvvet. Devrin karesiyle artar.|1.9
 Desmodromik supap|Desmodromic valve|Supabı yayla değil, ikinci bir kamla kapatan düzen. Ducati ile özdeşleşmiştir.|1.
-Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.
+Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.,1.11
 Turbo|Turbocharger|Egzoz gazının döndürdüğü, motora basınçlı hava gönderen kompresör.|2.4
 Süperşarj|Supercharger|Gücünü kranktan alan kompresör.|2.4
 Elektrikli kompresör|Electric compressor|Havayı krankın devrinden bağımsız, elektrik motoruyla sıkıştıran kompresör.|2.4
