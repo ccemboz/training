@@ -241,6 +241,18 @@ Tek beşik şasi|Single cradle frame|Furştan tek borunun inip motorun altından
 Omurga şasi|Backbone frame|Ana taşıyıcının motorun üstünden geriye uzandığı şasi.|6.1
 Elmas şasi|Diamond frame|Motorun altından boru geçmeyen, motoru taşıyıcı olarak kullanan şasi.|6.1
 Kafes şasi|Trellis frame|Kısa boruların üçgenler halinde birleştiği şasi.|6.1
+Monokok şasi|Monocoque frame|Boru yerine içi boş tek bir gövdenin yükü taşıdığı şasi.|6.1
+Taşıyıcı motor|Stressed member engine|Gövdesi şasinin bir parçası gibi yük taşıyan motor. Sökülmeden önce şasi desteklenir.|6.1
+Rijitlik (sertlik)|Stiffness|Bir parçanın yük altında ne kadar az esnediği.|6.1
+Dayanım|Strength|Bir parçanın kırılmadan ya da kalıcı eğilmeden taşıyabildiği yük.|6.1
+Yanal esneme|Lateral flex|Tam yatışta tümsek darbesini yutan, şasinin yana doğru küçük hareketi.|6.1
+Burulma|Torsion|Ön ve arka tekerin ayrı düzlemlere kaymasına yol açan dönme zorlanması.|6.1
+Yük yolu|Load path|Kuvvetin lastikten salıncak pivotuna giderken geçtiği parçalar.|6.1
+Motor bağlantısı|Engine mount|Motoru şasiye tutturan cıvatalı nokta.|6.1
+Krom molibden çelik|Chromoly steel, 25CrMo4|İnce borularda yüksek dayanım veren alaşımlı şasi çeliği.|6.1
+Yorulma çatlağı|Fatigue crack|Tekrarlayan yükle zamanla büyüyen çatlak. Önce kaynak kenarlarında aranır.|6.1
+İp testi|String line test|Arka lastiğin iki yanından öne ip gererek tekerlerin aynı hatta olup olmadığına bakmak.|6.1
+Şasi ölçümü|Frame measurement|Furşun açısının ve yerinin pivota göre lazerle ya da tezgâhta ölçülmesi.|6.1
 Alüminyum şasi|Twin-spar frame|Furş ile salıncak pivotunu iki geniş alüminyum kolla birleştiren şasi.|6.1
 Arka alt şasi|Rear subframe|Seleyi, yolcuyu ve bagajı taşıyan arka bölüm.|6.1
 Furş|Steering head|Şasinin önünde direksiyon rulmanlarını taşıyan boru.|6.2,1.1,2.1,6.1,6.3,7.1,7.3,7.4
