@@ -1,5 +1,5 @@
 {
-  "name": "Furş, kaster açısı ve trail",
+  "name": "Furş, kaster açısı ve iz mesafesi",
   "lead": "Ön takımı yandan incele. Kaster açısı ve ofseti değiştirerek iki nokta arasındaki mesafeyi ölç.",
   "desc": "Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç.",
   "alt": "Ön aksı, furş borusunu ve kaster açısını gösteren yandan ön takım görünümü.",
