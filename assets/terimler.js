@@ -256,15 +256,20 @@ Yorulma çatlağı|Fatigue crack|Tekrarlayan yükle zamanla büyüyen çatlak. �
 Alüminyum şasi|Twin-spar frame|Furş ile salıncak pivotunu iki geniş alüminyum kolla birleştiren şasi.|6.1
 Arka alt şasi|Rear subframe|Seleyi, yolcuyu ve bagajı taşıyan arka bölüm.|6.1
 Furş|Steering head|Şasinin önünde direksiyon rulmanlarını taşıyan boru.|6.2,1.1,2.1,6.1,6.3,7.1,7.3,7.4
-Furş rulmanı|Steering head bearing|Gidonun rahatça dönmesini sağlayan alttaki ve üstteki rulmanlar.|7.3,7.4
+Furş rulmanı|Steering head bearing|Gidonun rahatça dönmesini sağlayan alttaki ve üstteki rulmanlar.|6.2,7.3,7.4
+Bilyalı rulman|Ball bearing|Yükü küçük bilyaların değdiği noktalardan taşıyan rulman.|6.2
+Konik makaralı rulman|Tapered roller bearing|Yükü eğik makaraların boyunca taşıyan, daha dayanıklı rulman.|6.2
+Orta mil|Steering stem|Furşun içinden geçen ve alt ile üst mesneti birleştiren mil.|6.2
+Ayar somunu|Steering stem nut|Furş rulmanının boşluğunu alan somun.|6.2
+Öne eğilme (dalma)|Brake dive|Frende ön amortisörün çökmesi ve motosikletin burnunun alçalması.|6.2,7.1
 Alt ve üst mesnet|Triple clamps|Ön amortisör borularını tutan ve furştaki mile bağlayan iki parça.|6.2,7.1
 Direksiyon ekseni|Steering axis|Ön takımın çevresinde döndüğü hayalî çizgi.|6.2,10.2
 Kaster açısı|Rake|Direksiyon ekseni ile düşey arasındaki açı.|6.2,1.1,2.1,6.1,7.1
 Ofset|Offset|Ön aksın direksiyon eksenine dik uzaklığı.|6.2
-Trail|Trail|Direksiyon ekseninin yeri kestiği nokta ile lastiğin yere değdiği yerin ortası arasındaki yatay mesafe.|6.2,1.1,2.1,6.1,7.1,7.3,10.2
+İz mesafesi (trail)|Trail|Direksiyon ekseninin yeri kestiği nokta ile lastiğin yere değdiği yerin ortası arasındaki yatay mesafe.|6.2,1.1,2.1,6.1,7.1,7.3,10.2
 Temas izi|Contact patch|Lastiğin yola bastığı alan.|8.1
 Aks|Axle|Tekerleğin üzerinde döndüğü mil.|6.2,5.1,5.2,6.1,6.3,7.1,7.3,8.3,9.1,9.4
-Dingil mesafesi|Wheelbase|Ön ve arka aks arasındaki mesafe.|6.3,1.4,5.2,10.4
+Dingil mesafesi|Wheelbase|Ön ve arka aks arasındaki mesafe.|6.2,6.3,1.4,5.2,10.4
 Gidon|Handlebar|Ön takımı çeviren kol. Üst mesnete bağlıdır.|6.2,1.5,2.3,4.1,7.2,7.3,8.1,8.2,8.3,9.2,9.4,10.2,10.4,10.5,7.4
 Salıncak|Swingarm|Arka tekerleği taşıyan ve pivotundan dönen kol.|6.3,5.1,5.2,6.1,7.2,7.4
 Salıncak pivotu|Swingarm pivot|Salıncağın döndüğü nokta.|6.3,6.1
