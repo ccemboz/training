@@ -39,6 +39,18 @@ Uzun stroklu motor|Undersquare engine|Stroku silindir çapından büyük motor. 
 Kompresyon ölçümü|Compression test|Buji deliğine takılan saatle silindirin basıncını ölçme. Segman ve supap kaçağını gösterir.|1.1
 Supap lastiği|Valve stem seal|Supap sapından yanma odasına yağ sızmasını önleyen küçük conta.|1.1,1.6
 Supap yuvası|Valve seat|Supabın kapanınca oturduğu halka. Supap ısısını en çok buradan verir.|1.1
+Egzoz valfi (power valve)|Power valve, YPVS|İki zamanlıda egzoz penceresinin yüksekliğini devre göre değiştiren parça. Alt devirde iner, üst devirde kalkar.|1.2
+Egzoz penceresi|Exhaust port|İki zamanlıda silindir duvarındaki çıkış açıklığı. Pistonun kenarı açıp kapatır.|1.2
+Transfer penceresi|Transfer port window|Taze karışımın karterden silindire girdiği açıklık.|1.2
+Ön sıkıştırma|Primary compression|İki zamanlıda inen pistonun karterdeki karışımı sıkıştırması. Karışımı silindire bu basınç iter.|1.2
+Güç bandı|Power band|Motorun en canlı çektiği devir aralığı. İki zamanlıda dar ve belirgindir.|1.2
+TPI|Transfer Port Injection|Yakıtı iki zamanlının transfer kanalına püskürten sistem. Karterden yalnız hava ve yağ geçer.|1.2
+TBI|Throttle Body Injection|Yakıtı gaz kelebeği gövdesinden veren enjeksiyon. İki zamanlıda yakıt karterden geçer, miktarını bilgisayar ayarlar.|1.2
+Yağ oranı|Premix ratio, fuel-oil ratio|İki zamanlıda benzinin yağa oranı. 50 : 1, 50 litre benzine 1 litre yağ demektir.|1.2
+Yağ pompası (iki zamanlı)|Oil injection, Autolube|Yağı ayrı hazneden alıp motorun emişine ölçülü veren pompa. Depoda karışım hazırlama derdini kaldırır.|1.2
+Üst takım|Top end|İki zamanlıda düzenli yenilenen piston, segman ve pim takımı.|1.2
+Piston sıkışması|Piston seizure|Yağsız ya da çok ısınan pistonun şişip silindire yapışması. Arka tekeri kilitleyebilir.|1.2,1.7,1.8
+Karter keçesi|Crankshaft seal|Krank milinin karterden çıktığı yeri kapatan keçe. İki zamanlıda yıpranırsa motor hava ya da şanzıman yağı çeker.|1.2
 Dört zaman|Four-stroke cycle|Emme, sıkıştırma, iş ve egzoz. Bir çevrim krankın iki turunda tamamlanır.|1.1,1.2,1.3,1.4,1.5,1.6,2.1,2.2,3.1,6.1,6.2,7.1
 Strok|Stroke|Pistonun alt ve üst ölü nokta arasında aldığı yol. Süspansiyonda da parçanın toplam hareket mesafesi için kullanılır.|1.1,1.5,1.2,1.3,1.4,1.6,2.1,2.3,3.1,3.2,4.3,4.4,4.5,4.6,5.1,5.2,6.1,6.2,6.3,7.1,7.2,7.3,8.1,8.2,8.3,9.1,9.2,9.3,9.4,10.1,10.2,10.3,10.4,10.5,7.4
 Silindir çapı|Bore|Silindirin iç çapı. Çap ve strok birlikte motorun hacmini belirler.|1.1,1.5,1.3,1.6
@@ -50,7 +62,7 @@ Devir|Revolutions per minute, rpm|Krankın bir dakikada attığı tur sayısı.|
 Rölanti|Idle|Gaz kapalıyken motorun kendi kendine döndüğü en düşük kararlı devir.|2.1,1.3,1.5,1.7,1.8,2.2,2.3,3.1,3.2,4.1,4.5,5.1
 Volan|Flywheel|Krankla dönen ağır parça. Dönüşü düzgünleştirir. Küçük motorlarda mıknatısları taşıyıp elektrik de üretir.|3.1,1.3,1.5,1.6,3.2
 İki zamanlı motor|Two-stroke engine|Bütün çevrimi krankın tek turunda tamamlayan motor. Supap yerine silindirdeki pencereler çalışır.|1.2,1.3,1.8
-Yaprak valf|Reed valve|İnce yapraklı tek yönlü kapı. Karışımı kartere alır, geri kaçırmaz.|1.2
+Yaprak valf (petek)|Reed valve|İnce yapraklı tek yönlü kapı. Karışımı kartere alır, geri kaçırmaz.|1.2
 Transfer kanalı|Transfer port|İki zamanlı motorda karışımı karterden silindire taşıyan kanal.|1.2
 Süpürme|Scavenging|Taze karışımın yanmış gazı egzoza doğru itmesi.|1.2
 Genişleme odalı egzoz|Expansion chamber|İki zamanlıda genişleyip daralan egzoz. Dönen basınç dalgası kaçan karışımın bir bölümünü silindire geri iter.|1.2
