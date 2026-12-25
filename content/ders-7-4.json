@@ -1,0 +1,40 @@
+{
+  "code": "7.4",
+  "name": "Yarı aktif süspansiyon",
+  "desc": "Elektrikli valfin içini aç, yağın yolunu nasıl daralttığını gör. Klasik ve yarı aktif süspansiyonu aynı yolda yan yana izle, frende dalmayı ve durunca alçalan motosikleti incele.",
+  "lead": "Amortisör yolu görünce kendini nasıl ayarlar?",
+  "title": "Akımı artır, yağın yolunu daralt",
+  "paragraphs": [
+    "Yay motosikleti taşır, sönümleme (damping) hareketi yavaşlatır. Klasik amortisörde sönümleme ayarı sabittir.",
+    "Yarı aktif sistemde elektrikli valf yağın geçtiği aralığı yol boyunca değiştirir. Teker darbeye uyarken yumuşar, gövde sallanınca sertleşir.",
+    "Frende IMU ve fren bilgisi gelir, ön sertleşir. Burun daha yavaş dalar.",
+    "Adaptive ride height (otomatik yükseklik) durunca motosikleti alçaltır, kalkınca yeniden yükseltir."
+  ],
+  "image": "ders-7-4.webp",
+  "alt": "Elektronik kontrollü amortisör, sökülmüş solenoid valf ve strok sensörü.",
+  "exercise": "Sönümlemeyi ayarla deneyinde önce dalgalı yolun, sonra arnavut kaldırımının en konforlu ayarını bul. Neden aynı değil?",
+  "note": "Sistemin çalışması, 15 milisaniyelik tepki ve dalma bilgisi kaynaklı. Yol ve dalma eğrileri tek tekerlek için yapılmış basit bir hesaptır. Sele yükseklikleri örnektir.",
+  "sources": [
+    [
+      "Yarı aktif süspansiyonun geliştirilmesi",
+      "https://global.honda/en/technical-review/PDF/032-2/32-2_27e.pdf"
+    ],
+    [
+      "Yarı aktif sönümleme kontrolü",
+      "https://www.bosch-mobility.com/en/solutions/driving-safety/semi-active-damping-control-system-2w/"
+    ],
+    [
+      "Yarı aktif sistem nasıl çalışır?",
+      "https://www.rideapart.com/news/253824/bmw-dynamic-damping-control/"
+    ],
+    [
+      "Skyhook ve yarı aktif kontrol",
+      "https://webthesis.biblio.polito.it/30489/1/tesi.pdf"
+    ],
+    [
+      "Durunca alçalan motosiklet",
+      "https://motorcyclenews.com/news/new-bikes/harley-pan-america-unveiled"
+    ]
+  ],
+  "updatedAt": "2026-12-25T06:35:27Z"
+}

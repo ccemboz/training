@@ -1,5 +1,5 @@
 {
-  "latest": "10.5",
+  "latest": "7.4",
   "chapters": [
     [
       "Motor",
@@ -93,6 +93,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "7.4",
+      "name": "Yarı aktif süspansiyon",
+      "desc": "Elektrikli valfin içini aç, yağın yolunu nasıl daralttığını gör. Klasik ve yarı aktif süspansiyonu aynı yolda yan yana izle, frende dalmayı ve durunca alçalan motosikleti incele.",
+      "updatedAt": "2026-12-25T06:35:27Z",
+      "image": "ders-7-4.webp",
+      "alt": "Elektronik kontrollü amortisör, sökülmüş solenoid valf ve strok sensörü.",
+      "chapter": "Süspansiyon",
+      "file": "ders-7-4-yari-aktif-suspansiyon.html",
+      "model": true,
+      "json": "content/ders-7-4.json",
+      "search": "Yarı aktif süspansiyon Elektrikli valfin içini aç, yağın yolunu nasıl daralttığını gör. Klasik ve yarı aktif süspansiyonu aynı yolda yan yana izle, frende dalmayı ve durunca alçalan motosikleti incele. Amortisör yolu görünce kendini nasıl ayarlar? Akımı artır, yağın yolunu daralt Yay motosikleti taşır, sönümleme (damping) hareketi yavaşlatır. Klasik amortisörde sönümleme ayarı sabittir. Yarı aktif sistemde elektrikli valf yağın geçtiği aralığı yol boyunca değiştirir. Teker darbeye uyarken yumuşar, gövde sallanınca sertleşir. Frende IMU ve fren bilgisi gelir, ön sertleşir. Burun daha yavaş dalar. Adaptive ride height (otomatik yükseklik) durunca motosikleti alçaltır, kalkınca yeniden yükseltir."
+    },
     {
       "code": "10.5",
       "name": "Radar",
