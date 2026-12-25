@@ -306,7 +306,7 @@ Yarı aktif süspansiyon|Semi-active suspension|Sönümlemeyi elektrikli valfle 
 İğne valf|Needle valve|Yağın geçtiği aralığı ince ucuyla daraltan valf.|7.4
 Bobin (selenoid)|Solenoid|Akım verilince manyetik alanla içindeki parçayı çeken sargı.|7.4,1.3,1.5,2.2,3.1,9.4
 Strok sensörü|Stroke sensor|Süspansiyonun ne kadar sıkıştığını ölçer.|7.4
-Skyhook|Skyhook|Gövdeyi gökyüzüne asılıymış gibi sakin tutmayı hedefleyen kontrol yöntemi.|7.4
+Skyhook|Skyhook|Gövdeyi gökyüzüne asılıymış gibi stabil tutmayı hedefleyen kontrol yöntemi.|7.4
 Adaptive ride height (otomatik yükseklik)|Adaptive ride height|Motosiklet durunca alçalan, kalkınca yeniden yükselen süspansiyon.|7.4
 Dalma|Dive|Fren yapınca ön tarafın alçalması.|7.4
 Karkas|Carcass|Lastiğin yükünü taşıyan iplikli iskelet.|8.1,8.2
@@ -316,7 +316,7 @@ Radyal lastik|Radial tyre|Karkas ipleri topuktan topuğa düz inen lastik.|8.1
 Çapraz katlı lastik|Bias-ply tyre|Karkas katları birbirini çapraz kesen lastik.|8.1
 Yanak|Sidewall|Lastiğin jant ile sırt arasındaki yan yüzü. Ölçüler burada yazar.|8.1,4.6,8.2
 Omuz|Shoulder|Lastiğin yatınca yola değen kenar bölümü.|8.1,8.2,10.1,10.2,10.3,10.5
-Lastik profili|Tyre profile|Sırtın kavisi. Sivri olan çabuk yatar, yuvarlak olan düz yolda sakindir.|8.1
+Lastik profili|Tyre profile|Sırtın kavisi. Sivri olan çabuk yatar, yuvarlak olan düz yolda stabildir.|8.1
 Yanak oranı|Aspect ratio|Yanak yüksekliğinin genişliğe yüzde oranı. 180/55’teki 55.|8.1
 Yük ve hız kodu|Load index and speed rating|Lastiğin taşıyabildiği yükü ve çıkabildiği hızı gösteren sayı ve harf. 73W gibi.|8.1
 DOT tarihi|DOT date code|Lastiğin üretim haftasını ve yılını gösteren son dört rakam.|8.1,8.2
