@@ -92,7 +92,7 @@ Yağ soğutma|Oil cooling|Isıyı motordan yağla alıp yağ soğutucuda havaya 
 Yağ soğutucu|Oil cooler|Sıcak yağın içinden geçerken soğuduğu küçük radyatör.|1.7
 Sıvı soğutma|Liquid cooling|Isıyı su ve glikol karışımıyla radyatöre taşıyan sistem.|1.7,1.4
 Radyatör|Radiator|Sıcak sıvının ısısını havaya verdiği petek.|1.7,1.4
-Su ceketi|Water jacket|Silindirin ve kapağın içinde sıvının dolaştığı boşluk.|1.7
+Su gömleği|Water jacket|Silindirin ve kapağın içinde sıvının dolaştığı boşluk.|1.7
 Termostat|Thermostat|Sıcaklığa göre açılan valf. Motor soğukken sıvıyı radyatöre göndermez.|1.7
 Baypas|Bypass|Sıvının ya da yağın ana yolu atlayıp geçtiği kısa hat.|1.7,1.8
 Su pompası|Water pump|Soğutma sıvısını motor ile radyatör arasında dolaştırır.|1.7
