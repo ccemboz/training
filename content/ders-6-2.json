@@ -1,14 +1,14 @@
 {
   "name": "Furş, kaster açısı ve iz mesafesi",
   "lead": "Ön takımı yandan incele. Kaster açısı ve ofseti değiştirerek iki nokta arasındaki mesafeyi ölç.",
-  "desc": "Kaster açısı ve ofseti değiştir, trail mesafesini anında ölç.",
+  "desc": "Kaster açısı ve ofseti değiştir, iz mesafesini anında ölç.",
   "alt": "Ön aksı, furş borusunu ve kaster açısını gösteren yandan ön takım görünümü.",
   "title": "Eksen zemini nerede keser?",
   "paragraphs": [
     "Direksiyon ekseni furştaki iki rulmanın merkezinden geçer. Kaster açısı (rake), bu eksenle düşey arasındaki açıdır. Modelde mavi kesikli çizgiyi zemine kadar takip et.",
-    "Eksenin zemini kestiği nokta ile lastiğin temas merkezi arasındaki yatay mesafeye trail denir. Eksen zemini temas merkezinin önünde kesiyorsa trail pozitiftir. Turuncu çizgi bu mesafeyi gösterir."
+    "Eksenin zemini kestiği nokta ile lastiğin temas merkezi arasındaki yatay mesafeye iz mesafesi (trail) denir. Eksen zemini temas merkezinin önünde kesiyorsa iz mesafesi pozitiftir. Turuncu çizgi bu mesafeyi gösterir."
   ],
-  "exercise": "Kasteri 24°’de tutup ofseti 30 mm’den 60 mm’ye çıkar. Trail yaklaşık 101 mm’den 68 mm’ye iner. Sonra aşırı ofset örneğini seçip iki noktanın yer değiştirmesini izle.",
+  "exercise": "Kasteri 24°’de tutup ofseti 30 mm’den 60 mm’ye çıkar. İz mesafesi yaklaşık 101 mm’den 68 mm’ye iner. Sonra aşırı ofset örneğini seçip iki noktanın yer değiştirmesini izle.",
   "note": "Sahnede motosiklet dik, zemin düz ve lastik yarıçapı sabittir. Hazır ayarlar örnek değerdir. Lastik, hız ve yük dağılımı gerçek motosikletin direksiyon tepkisini de etkiler.",
   "sources": [
     [
