@@ -14,5 +14,9 @@
  const sync=()=>show(read()??(dark.matches?'dark':'light'));
  btn.onclick=()=>{const next=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('atolye-tema',next)}catch{}show(next)};
  dark.addEventListener('change',sync);addEventListener('storage',e=>{if(e.key==='atolye-tema')sync()});sync();
+ // Ortak sözlük: assets/terimler.js ilk açılışta yüklenir
+ const bag=document.querySelector('.ust .ust-bag');
+ if(bag){const t=document.createElement('button');t.type='button';t.className='ust-terim';t.textContent='Terimler';bag.append(t);
+  t.onclick=()=>{if(window.terimlerAc)return window.terimlerAc();const s=document.createElement('script');s.src='assets/terimler.js';s.onload=()=>window.terimlerAc();document.body.append(s)}}
  document.getElementById('ust-cikis').onclick=()=>{for(const s of['localStorage','sessionStorage'])try{window[s].removeItem('devir-giris-2')}catch{}location.replace('index.html')};
 })();

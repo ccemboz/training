@@ -11,6 +11,8 @@ header.ust{display:block;width:auto;max-width:none;margin:0;padding:0;height:72p
 .ust .ust-bag{display:flex;align-items:center;gap:clamp(.7rem,1.9vw,1.6rem);flex-wrap:nowrap;margin:0;padding:0}
 .ust .ust-bag a{display:inline-flex;align-items:center;min-height:44px;color:#c0c6bd;font:540 .91rem/1.4 Inter,Arial,sans-serif;letter-spacing:0;text-decoration:none;white-space:nowrap}
 .ust .ust-bag a:hover{color:#f0f2eb}
+.ust .ust-bag .ust-terim{display:inline-flex;align-items:center;min-width:0;min-height:44px;margin:0;padding:0;border:0;background:none;color:#c0c6bd;font:540 .91rem/1.4 Inter,Arial,sans-serif;letter-spacing:0;white-space:nowrap;cursor:pointer}
+.ust .ust-bag .ust-terim:hover{color:#f0f2eb}
 .kirinti{display:flex;align-items:center;gap:.65rem;margin:1.3rem 0 1.15rem;color:#c0c6bd;font:400 .86rem/1.55 Inter,Arial,sans-serif}
 .kirinti a{display:inline-flex;align-items:center;gap:.4rem;min-height:32px;color:inherit;font:inherit;text-decoration:none}
 .kirinti a:hover{text-decoration:underline}
@@ -29,7 +31,7 @@ body>.wrap{width:min(1160px,94%)}
  .ust .marka img{width:42px;height:42px}
  .ust .ust-bag{gap:1.05rem;overflow-x:auto;scrollbar-width:none}
  .ust .ust-bag::-webkit-scrollbar{display:none}
- .ust .ust-bag a{font-size:.86rem}
+ .ust .ust-bag a,.ust .ust-bag .ust-terim{font-size:.86rem}
  .kirinti{margin:.9rem 0 .8rem}.kirinti a{min-height:44px}
  html{scroll-padding-top:16px}
 }
@@ -37,7 +39,7 @@ body>.wrap{width:min(1160px,94%)}
 @media(max-width:390px){.ust .marka img{width:32px;height:32px}}
 main:has(>.kirinti){width:min(1160px,94%)}
 .wrap>.intro{padding-top:0;margin-top:0}
-@media(max-width:710px){.ust .ust-bag{gap:.8rem}.ust .ust-bag a{font-size:.82rem;letter-spacing:-.015em}}
+@media(max-width:710px){.ust .ust-bag{gap:clamp(.5rem,2.6vw,.8rem)}.ust .ust-bag a,.ust .ust-bag .ust-terim{font-size:.82rem;letter-spacing:-.015em}}
 /* Tema ve Çıkış düğmeleri */
 .ust .ust-arac{display:flex;align-items:center;gap:7px;flex:none}
 .ust .ust-bag{margin-left:auto}
@@ -61,7 +63,7 @@ main:has(>.kirinti){width:min(1160px,94%)}
 [data-theme=light] header.ust{background:#f8f8f4;border-bottom-color:#d6d8d1}
 [data-theme=light] .ust .marka,[data-theme=light] .ust .ust-arac button,[data-theme=light] .ust .ust-bag a:hover{color:#202320}
 [data-theme=light] .ust .marka b{color:#f05a27}
-[data-theme=light] .ust .ust-bag a,[data-theme=light] .ust #ust-tema,[data-theme=light] .kirinti,[data-theme=light] .kirinti a,[data-theme=light] p.giris{color:#555c56}
+[data-theme=light] .ust .ust-bag a,[data-theme=light] .ust .ust-bag .ust-terim,[data-theme=light] .ust #ust-tema,[data-theme=light] .kirinti,[data-theme=light] .kirinti a,[data-theme=light] p.giris{color:#555c56}
 [data-theme=light] .ust #ust-cikis{border-color:#d6d8d1}
 [data-theme=light] .ust .ust-arac button:hover{background:#eeefe9}
 [data-theme=light] p.bolum{color:#ad3813}[data-theme=light] p.bolum:before{background:#f05a27}

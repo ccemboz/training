@@ -29,13 +29,11 @@
   }
   themeBtn.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';write('atolye-tema',next);document.documentElement.dataset.theme=next;themeBtn.innerHTML=icon(next==='dark'?'sun':'moon',19);themeBtn.setAttribute('aria-label',next==='dark'?'Açık temaya geç':'Koyu temaya geç');themeBtn.title=themeBtn.getAttribute('aria-label');document.dispatchEvent(new Event('workshop-theme'));});
   themeQuery.addEventListener('change',syncTheme);syncTheme();
-  const dict=select('#dictionary'),search=select('#dict-search');
-  function filterTerms(){const needle=normalized(search.value);let n=0;
-    for(const item of all('.term-list li')){item.hidden=!normalized(item.textContent).includes(needle);if(!item.hidden)n++;}
-    select('#dict-empty').hidden=n>0;
-  }
-  all('[data-dictionary]').forEach(b=>b.addEventListener('click',()=>{closeMenu();search.value='';filterTerms();dict.showModal();search.focus();}));
-  search.addEventListener('input',filterTerms);
+  // Ortak sözlük: assets/terimler.js ilk açılışta yüklenir
+  all('[data-dictionary]').forEach(b=>b.addEventListener('click',()=>{
+    closeMenu();if(window.terimlerAc){window.terimlerAc();return;}
+    const s=document.createElement('script');s.src='assets/terimler.js';s.onload=()=>window.terimlerAc();document.body.append(s);
+  }));
   all('dialog').forEach(dialog=>{
     dialog.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>dialog.close()));
     dialog.addEventListener('click',e=>{
