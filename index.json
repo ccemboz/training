@@ -1,5 +1,5 @@
 {
-  "latest": "2.5",
+  "latest": "1.10",
   "chapters": [
     [
       "Motor",
@@ -12,7 +12,8 @@
         "Boxer motor",
         "Soğutma",
         "Yağlama",
-        "Değişken supap zamanlaması (VVT)"
+        "Değişken supap zamanlaması (VVT)",
+        "Üç silindirli motor"
       ]
     ],
     [
@@ -96,6 +97,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.10",
+      "name": "Üç silindirli motor",
+      "desc": "120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör.",
+      "updatedAt": "2026-12-25T20:36:45Z",
+      "image": "ders-1-10.webp",
+      "alt": "Kesilmiş üç silindirli motor. Çift eksantrikli kapak, supaplar, üç piston, krank ve eksantrik zinciri.",
+      "chapter": "Motor",
+      "file": "ders-1-10-uc-silindir.html",
+      "model": true,
+      "json": "content/ders-1-10.json",
+      "search": "Üç silindirli motor 120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör. Üç silindir, iki ile dördün arasında ne bulur? Aynı motor, iki farklı krank 120 derecelik krankta iki turda üç ateşleme olur ve aralık hep 240 derecedir. Pistonların toplam kuvveti sıfıra yakındır. Kuvvetler uçlarda zıt yönlere çektiği için motor uçtan uca sallanır. Krankla aynı hızda ters dönen balansör bunu karşılar. T-plane krankta muylular 90 derece aralıklıdır, ateşleme 180, 270 ve 270 derecede gelir. Ritim iki silindirliye yaklaşır. Aynı hacimde üç silindir, sıralı dörtten dar, iki silindirden geniştir."
+    },
     {
       "code": "2.5",
       "name": "Egzoz ve emisyon",

@@ -1,0 +1,48 @@
+{
+  "code": "1.10",
+  "name": "Üç silindirli motor",
+  "desc": "120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör.",
+  "lead": "Üç silindir, iki ile dördün arasında ne bulur?",
+  "title": "Aynı motor, iki farklı krank",
+  "paragraphs": [
+    "120 derecelik krankta iki turda üç ateşleme olur ve aralık hep 240 derecedir. Pistonların toplam kuvveti sıfıra yakındır.",
+    "Kuvvetler uçlarda zıt yönlere çektiği için motor uçtan uca sallanır. Krankla aynı hızda ters dönen balansör bunu karşılar.",
+    "T-plane krankta muylular 90 derece aralıklıdır, ateşleme 180, 270 ve 270 derecede gelir. Ritim iki silindirliye yaklaşır.",
+    "Aynı hacimde üç silindir, sıralı dörtten dar, iki silindirden geniştir."
+  ],
+  "image": "ders-1-10.webp",
+  "alt": "Kesilmiş üç silindirli motor. Çift eksantrikli kapak, supaplar, üç piston, krank ve eksantrik zinciri.",
+  "exercise": "Titreşim deneyinde 7.000 devirde önce 120° krankı, sonra balansörlü hâlini seç. Turuncu ve mavi çizgi ne kadar küçülüyor?",
+  "note": "Ateşleme aralıkları ve denge özellikleri kaynaklıdır. Kuvvet, genişlik ve yatış değerleri örnek bir motor için hesaplandı.",
+  "sources": [
+    [
+      "Sıralı üç silindirli motor · Wikipedia",
+      "https://en.wikipedia.org/wiki/Inline-3"
+    ],
+    [
+      "Üç silindirin sallantısı ve balansör · Kevin Cameron",
+      "https://issues.cycleworld.com/article/2013/1/1/threes-company"
+    ],
+    [
+      "Street Triple motorunun balansörü · Cycle World",
+      "https://cycleworld.com/how-does-triumph-daytona-moto2-765-compare-to-street-triple-rs"
+    ],
+    [
+      "T-plane krankın ateşleme aralıkları · Webike",
+      "https://japan.webike.net/moto_news/?p=86761"
+    ],
+    [
+      "T-plane gerçekten fark yaratır mı? · Bike",
+      "https://www.pressreader.com/uk/bike-uk/20220601/281947431391433"
+    ],
+    [
+      "MT-09 teknik verileri · Yamaha",
+      "https://cdn2.yamaha-motor.eu/prod/product-assets/2022/MT09/Factsheets/2022-MT09_en.pdf"
+    ],
+    [
+      "Moto2 motoru · Triumph",
+      "https://triumphmotorcycles.com/for-the-ride/racing/moto2/engine"
+    ]
+  ],
+  "updatedAt": "2026-12-25T20:36:45Z"
+}

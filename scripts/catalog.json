@@ -11,7 +11,8 @@
         "Boxer motor",
         "Soğutma",
         "Yağlama",
-        "Değişken supap zamanlaması (VVT)"
+        "Değişken supap zamanlaması (VVT)",
+        "Üç silindirli motor"
       ]
     ],
     [
@@ -103,9 +104,13 @@
     "1.6": "ders-1-6-boxer-motor.html",
     "1.7": "ders-1-7-sogutma.html",
     "1.8": "ders-1-8-yaglama.html",
+    "1.9": "ders-1-9-degisken-supap.html",
+    "1.10": "ders-1-10-uc-silindir.html",
     "2.1": "ders-2-1-karburator.html",
     "2.2": "ders-2-2-yakit-enjeksiyonu.html",
     "2.3": "ders-2-3-elektronik-gaz.html",
+    "2.4": "ders-2-4-turbo-supersarj.html",
+    "2.5": "ders-2-5-egzoz-emisyon.html",
     "3.1": "ders-3-1-cdi-atesleme.html",
     "3.2": "ders-3-2-atesleme-avansi.html",
     "4.1": "ders-4-1-debriyaj.html",
@@ -122,6 +127,7 @@
     "7.1": "ders-7-1-on-amortisor.html",
     "7.2": "ders-7-2-arka-amortisor.html",
     "7.3": "ders-7-3-gidon-amortisoru.html",
+    "7.4": "ders-7-4-yari-aktif-suspansiyon.html",
     "8.1": "ders-8-1-lastik-yapisi.html",
     "8.2": "ders-8-2-hamur-desen.html",
     "8.3": "ders-8-3-jantlar.html",
@@ -133,10 +139,6 @@
     "10.2": "ders-10-2-viraj-abs.html",
     "10.3": "ders-10-3-cekis-kontrolu.html",
     "10.4": "ders-10-4-wheelie-launch-control.html",
-    "10.5": "ders-10-5-radar.html",
-    "7.4": "ders-7-4-yari-aktif-suspansiyon.html",
-    "1.9": "ders-1-9-degisken-supap.html",
-    "2.4": "ders-2-4-turbo-supersarj.html",
-    "2.5": "ders-2-5-egzoz-emisyon.html"
+    "10.5": "ders-10-5-radar.html"
   }
 }
