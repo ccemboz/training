@@ -261,7 +261,6 @@ Bilyalı rulman|Ball bearing|Yükü küçük bilyaların değdiği noktalardan t
 Konik makaralı rulman|Tapered roller bearing|Yükü eğik makaraların boyunca taşıyan, daha dayanıklı rulman.|6.2
 Orta mil|Steering stem|Furşun içinden geçen ve alt ile üst mesneti birleştiren mil.|6.2
 Ayar somunu|Steering stem nut|Furş rulmanının boşluğunu alan somun.|6.2
-Öne eğilme (dalma)|Brake dive|Frende ön amortisörün çökmesi ve motosikletin burnunun alçalması.|6.2,7.1
 Alt ve üst mesnet|Triple clamps|Ön amortisör borularını tutan ve furştaki mile bağlayan iki parça.|6.2,7.1
 Direksiyon ekseni|Steering axis|Ön takımın çevresinde döndüğü hayalî çizgi.|6.2,10.2
 Kaster açısı|Rake|Direksiyon ekseni ile düşey arasındaki açı.|6.2,1.1,2.1,6.1,7.1
@@ -287,9 +286,20 @@ Pul paketi|Shim stack|Basınçla esneyip yağa yol açan ince çelik diskler.|7.
 Sıkışma sönümlemesi|Compression damping|Amortisör kısalırken yağın gösterdiği direnç.|7.1
 Geri açılma sönümlemesi|Rebound damping|Amortisör uzarken yağın gösterdiği direnç.|7.1
 Çekvalf|Check valve|Yağı yalnız tek yönde geçiren kapı.|7.1
+Delikli ön amortisör|Damper rod fork|Yağın sabit deliklerden geçtiği sade tip. Sert darbede katılaşır.|7.1
+Kartuşlu ön amortisör|Cartridge fork|Sönümlemeyi içindeki ayrı bir kartuşun yaptığı tip.|7.1
+Büyük pistonlu ön amortisör (BPF)|Big Piston Fork|İç borunun silindir olduğu, içinde tek büyük pistonun gezdiği tip.|7.1
+Ayrı görevli ön amortisör (SFF)|Separate Function Fork|Bir bacağında yay, ötekinde sönümleme bulunan tip.|7.1
+Taban valfi|Base valve|Kartuşun dibindeki valf. Sıkışmada içeri giren milin yer değiştirdiği yağı denetler.|7.1
+Hava payı|Air gap|Yay çıkarılıp amortisör kapatıldığında yağın üstünde kalan boşluk. Yağ seviyesini gösterir.|7.1
+Yay sertliği|Spring rate|Yayı bir milimetre sıkıştırmak için gereken kuvvet, N/mm.|7.1,7.2
+Tık (ayar)|Click|Sönümleme ayar vidasının her kademesi. Tam kapalıdan geriye doğru sayılır.|7.1,7.2
+Ayar iğnesi|Adjuster needle|Yağın geçtiği deliğin ağzına girip çıkan konik uçlu mil. Girdikçe geçit daralır, direnç artar.|7.1
+Hareket mesafesi|Travel, stroke|Süspansiyonun tam açık ve tam kapalı hâli arasındaki mesafe, mm. Tekerin ne kadar yukarı gelebileceğini belirler.|7.1,7.2
+Dibe vurma|Bottoming out|Süspansiyonun hareket mesafesinin bitmesi ve sert parçaların birbirine değmesi.|7.1
 Yağ keçesi|Oil seal|Kayan borunun çevresinden yağın dışarı çıkmasını önler.|7.1
 Preload (ön yay yükü)|Preload|Yayın motosiklet yüksüzken ne kadar sıkıştırıldığı. Yayın sertliğini değil, duruş yüksekliğini değiştirir.|7.1,1.1,2.1,6.1,6.2,7.4
-Çökme|Sag|Motosikletin kendi ağırlığı ve sürücüyle süspansiyonun ne kadar kısaldığı.|7.2,1.4,1.6,6.3,7.1,8.1,9.4,10.1
+Çökme (sag)|Sag|Motosikletin kendi ağırlığı ve sürücüyle süspansiyonun ne kadar kısaldığı.|7.1,7.2,1.4,1.6,6.3,8.1,9.4,10.1
 Arka amortisör|Rear shock|Salıncak ile şasi arasında çalışan yaylı ve yağlı parça.|7.2,6.1,7.3,10.2,10.4
 Bağlantı kolları|Linkage|Tekerlek kalktıkça amortisörün daha hızlı sıkışmasını sağlayan kollar.|7.2
 Pro-Link|Pro-Link|Honda’nın alttan bağlantılı arka süspansiyonu.|7.2
@@ -308,7 +318,7 @@ Bobin (selenoid)|Solenoid|Akım verilince manyetik alanla içindeki parçayı ç
 Strok sensörü|Stroke sensor|Süspansiyonun ne kadar sıkıştığını ölçer.|7.4
 Skyhook|Skyhook|Gövdeyi gökyüzüne asılıymış gibi stabil tutmayı hedefleyen kontrol yöntemi.|7.4
 Adaptive ride height (otomatik yükseklik)|Adaptive ride height|Motosiklet durunca alçalan, kalkınca yeniden yükselen süspansiyon.|7.4
-Dalma|Dive|Fren yapınca ön tarafın alçalması.|7.4
+Dalma|Dive|Fren yapınca ön amortisörün kısalması ve ön tarafın alçalması.|7.1,7.4,6.2
 Karkas|Carcass|Lastiğin yükünü taşıyan iplikli iskelet.|8.1,8.2
 Kuşak|Belt|Sırtın altında lastiğin biçimini koruyan kat. Radyal lastikte çoğunlukla çeliktendir.|8.1,8.2,9.4
 Topuk teli|Bead wire|Lastiği janta kilitleyen çelik tel demeti.|8.1
