@@ -114,7 +114,7 @@
       });
       if(!term)oldState.clear();
       select('#course-empty').hidden=total!==0;
-      select('#search-count').textContent=term?total+' ders bulundu.':'10 bölüm · 40 ders';
+      select('#search-count').textContent=term?total+' ders bulundu.':'10 bölüm · 41 ders';
     });
   }
   filterChapters();updateUser();

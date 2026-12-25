@@ -23,15 +23,15 @@ Emme kanalı|Intake port|Havayı ya da karışımı emme supabına götüren ge�
 Egzoz kanalı|Exhaust port|Sıcak gazı silindirden egzoz borusuna götüren geçit.|1.1
 Supap yayı|Valve spring|Kam geçtikten sonra supabı yuvasına geri bastırır.|1.1,1.3,1.5
 Supap boşluğu|Valve clearance|Supap ile onu açan parça arasındaki küçük aralık. Belirli kilometrede ölçülür. Boşluk kapanırsa supap yuvasına tam oturmaz ve yanabilir.|1.1,1.5,1.6
-Supap bindirmesi|Valve overlap|Egzoz biterken emme başlarken iki supabın kısa süre birlikte açık kalması.|1.1
-Eksantrik mili|Camshaft|Üzerindeki kamlarla supapları açar. Dört zamanlı motorda krankın yarı hızında döner.|1.1,1.5,1.8
-Kam|Cam|Dönerken karşısındaki parçayı iten çıkıntılı biçim. Supapları eksantrik milindeki kamlar, kampana pabuçlarını fren kamı açar.|1.1,4.5,9.1
+Supap bindirmesi|Valve overlap|Egzoz biterken emme başlarken iki supabın kısa süre birlikte açık kalması.|1.1,1.9
+Eksantrik mili|Camshaft|Üzerindeki kamlarla supapları açar. Dört zamanlı motorda krankın yarı hızında döner.|1.1,1.5,1.8,1.9
+Kam|Cam|Dönerken karşısındaki parçayı iten çıkıntılı biçim. Supapları eksantrik milindeki kamlar, kampana pabuçlarını fren kamı açar.|1.1,4.5,9.1,1.9
 Eksantrik zinciri|Cam chain|Krankın dönüşünü üstteki eksantrik millerine taşır.|1.1,1.3,1.4,1.5
 Zincir gergisi|Cam chain tensioner|Eksantrik zincirinin boşluğunu alır. Aşınınca soğuk çalıştırmada şıkırtı duyulur.|1.5,1.3,6.3,1.1
 DOHC|Double overhead camshaft|Kapağın üstünde iki eksantrik mili bulunan düzen. Biri emme, öteki egzoz supaplarını açar.|1.1
 SOHC|Single overhead camshaft|Kapağın üstünde tek eksantrik mili bulunan düzen. Aynı mil emme ve egzoz supaplarını açar.|1.1
-Rocker arm (supap kolu)|Rocker arm|Kamın kuvvetini supaba ileten, ortasından dönen kısa kol. SOHC motorlarda sık görülür.|1.1
-Supap fincanı|Valve bucket, tappet|Kam ile supap sapının arasında duran, ters çevrilmiş küçük kap. Kam bu parçaya basar.|1.1
+Rocker arm (supap kolu)|Rocker arm|Kamın kuvvetini supaba ileten, ortasından dönen kısa kol. SOHC motorlarda sık görülür.|1.1,1.9
+Supap fincanı|Valve bucket, tappet|Kam ile supap sapının arasında duran, ters çevrilmiş küçük kap. Kam bu parçaya basar.|1.1,1.9
 OHV|Overhead valve, pushrod|Eksantrik mili karterde duran, supapları uzun çubuklarla açan düzen.|1.1
 Unicam|Honda Unicam|Honda’nın tek eksantrikli, dört supaplı küçük kapağı. Emmeyi kam doğrudan, egzozu rocker arm açar.|1.1
 Kısa stroklu motor|Oversquare engine|Silindir çapı strokundan büyük motor. Devir çevirmeyi sever.|1.1
@@ -425,8 +425,16 @@ eCall (acil çağrı)|eCall|Kazayı algılayıp konumu çağrı merkezine bildir
 Hava yastıklı mont|Airbag jacket|Düşüşte şişip gövdeyi koruyan mont ya da yelek.|10.5
 Karenaj|Fairing|Gövdeyi saran ve rüzgârı yönlendiren plastik parçalar.|10.
 Mono kapak|Seat cowl|Yolcu selesinin yerine takılan kapak.|6.
-Değişken supap zamanlaması|Variable valve timing, VVT|Supapların açılma zamanını ya da miktarını devre göre değiştiren sistem.|1.
-VTEC|VTEC|Honda’nın değişken supap sistemi. Motosikletteki bilinen uygulamasında düşük devirde silindir başına iki, yüksek devirde dört supap çalışır.|1.
+Değişken supap zamanlaması|Variable valve timing, VVT|Supapların açılma zamanını ya da miktarını devre göre değiştiren sistem.|1.9,1.1
+VTEC|VTEC|Honda’nın değişken supap sistemi. Motosikletteki bilinen uygulamasında düşük devirde silindir başına iki, yüksek devirde dört supap çalışır.|1.9
+Faz değiştirici|Cam phaser|Zincir dişlisi ile eksantrik mili arasındaki parça. Mili dişliye göre birkaç derece çevirip supap zamanını erkene ya da geçe kaydırır.|1.9
+VVA|Variable Valve Actuation|Yamaha’nın iki emme kamı arasında geçen sistemi. Solenoid bir pimi iter, pim iki rocker arm’ı kilitler.|1.9
+ShiftCam|BMW ShiftCam|BMW’nin emme eksantrik milini yana kaydırarak supabın üstüne başka bir kam getiren sistemi.|1.9
+DVT|Desmodromic Variable Timing|Ducati’nin emme ve egzoz millerini yağ basıncıyla ayrı ayrı döndüren sistemi.|1.9
+SR-VVT|Suzuki Racing VVT|Suzuki’nin emme milini merkezkaç kuvvetiyle hareket eden çelik bilyelerle döndüren sistemi. Elektronik kullanmaz.|1.9
+Kam profili|Cam profile|Kamın dıştan görünen biçimi. Supabın ne kadar, ne hızla ve ne kadar süre açılacağını belirler.|1.9
+Supap açılması|Valve lift|Supabın yuvasından kaç mm uzaklaştığı.|1.9
+Merkezkaç kuvveti|Centrifugal force|Dönen parçayı dışarı doğru iten kuvvet. Devrin karesiyle artar.|1.9
 Desmodromik supap|Desmodromic valve|Supabı yayla değil, ikinci bir kamla kapatan düzen. Ducati ile özdeşleşmiştir.|1.
 Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.
 Turbo|Turbocharger|Egzoz gazının döndürdüğü, motora basınçlı hava gönderen kompresör.|2.

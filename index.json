@@ -1,5 +1,5 @@
 {
-  "latest": "7.4",
+  "latest": "1.9",
   "chapters": [
     [
       "Motor",
@@ -11,7 +11,8 @@
         "Sıralı dört silindir",
         "Boxer motor",
         "Soğutma",
-        "Yağlama"
+        "Yağlama",
+        "Değişken supap zamanlaması (VVT)"
       ]
     ],
     [
@@ -93,6 +94,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "1.9",
+      "name": "Değişken supap zamanlaması (VVT)",
+      "desc": "Devri artır, supapların nasıl değiştiğini izle. VTEC, VVA, ShiftCam ve faz değiştiriciyi düşük ve yüksek devirde yan yana karşılaştır.",
+      "updatedAt": "2026-12-25T14:18:56Z",
+      "image": "ders-1-9.webp",
+      "alt": "Farklı yükseklikte kamları olan eksantrik mili, içi açılmış faz değiştirici, iki supap, yaylar ve fincanlar.",
+      "chapter": "Motor",
+      "file": "ders-1-9-degisken-supap.html",
+      "model": true,
+      "json": "content/ders-1-9.json",
+      "search": "Değişken supap zamanlaması (VVT) Devri artır, supapların nasıl değiştiğini izle. VTEC, VVA, ShiftCam ve faz değiştiriciyi düşük ve yüksek devirde yan yana karşılaştır. Aynı motor hem altta hem üstte nasıl güçlü olur? Devri artır, supapta ne değişiyor? Düşük devirde supabın az ve kısa, yüksek devirde çok ve uzun açılması iyidir. Sabit bir kam ikisinden birini seçmek zorundadır. Honda Hyper VTEC düşük devirde silindirdeki dört supabın ikisini kapalı tutar. Yamaha VVA alçak ve yüksek iki kam arasında geçer. BMW ShiftCam eksantrik milini yana kaydırıp supabın üstüne başka bir kam getirir. Faz değiştirici ise mili döndürür, supabın zamanını kaydırır. Çoğu sistem yağ basıncıyla çalışır. Bu yüzden yağın seviyesi ve kalınlığı burada daha da önemlidir."
+    },
     {
       "code": "7.4",
       "name": "Yarı aktif süspansiyon",

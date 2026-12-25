@@ -1,0 +1,52 @@
+{
+  "code": "1.9",
+  "name": "Değişken supap zamanlaması (VVT)",
+  "desc": "Devri artır, supapların nasıl değiştiğini izle. VTEC, VVA, ShiftCam ve faz değiştiriciyi düşük ve yüksek devirde yan yana karşılaştır.",
+  "lead": "Aynı motor hem altta hem üstte nasıl güçlü olur?",
+  "title": "Devri artır, supapta ne değişiyor?",
+  "paragraphs": [
+    "Düşük devirde supabın az ve kısa, yüksek devirde çok ve uzun açılması iyidir. Sabit bir kam ikisinden birini seçmek zorundadır.",
+    "Honda Hyper VTEC düşük devirde silindirdeki dört supabın ikisini kapalı tutar. Yamaha VVA alçak ve yüksek iki kam arasında geçer.",
+    "BMW ShiftCam eksantrik milini yana kaydırıp supabın üstüne başka bir kam getirir. Faz değiştirici ise mili döndürür, supabın zamanını kaydırır.",
+    "Çoğu sistem yağ basıncıyla çalışır. Bu yüzden yağın seviyesi ve kalınlığı burada daha da önemlidir."
+  ],
+  "image": "ders-1-9.webp",
+  "alt": "Farklı yükseklikte kamları olan eksantrik mili, içi açılmış faz değiştirici, iki supap, yaylar ve fincanlar.",
+  "exercise": "Kam seç deneyinde geçiş basamağının kaybolduğu devri bul. Sonra geçişi 1.000 devir erkene al, ne değişti?",
+  "note": "Geçiş devirleri kaynaklı ve yaklaşıktır. Tork ve dolma eğrileri örnektir. Açılma miktarları ve milin dönme açısı görünsün diye seçildi.",
+  "sources": [
+    [
+      "Değişken supap nedir? · Visordown",
+      "https://visordown.com/features/workshop/what-variable-valve-timing"
+    ],
+    [
+      "Sistemlerin karşılaştırması · AMCN",
+      "https://amcn.com.au/?p=39814"
+    ],
+    [
+      "Supap zamanlaması · Motorcyclist",
+      "https://motorcyclistonline.com/variable-valve-timing-technology-for-motorcycles"
+    ],
+    [
+      "VTEC · Cycle World",
+      "https://www.cycleworld.com/vtec-explained/"
+    ],
+    [
+      "VVA ve R15 · BikeDekho",
+      "https://bikedekho.com/news/variable-valve-actuation-vva-on-the-yamaha-r15-v3-explained"
+    ],
+    [
+      "ShiftCam · BMW Motorrad",
+      "https://www.bmwmotorcycles.com/en/engineering/detail/motor-drivetrain/twin-cylinder-boxer-1250.html"
+    ],
+    [
+      "DVT, GTR 1400 ve VFR 800 · Motorrad",
+      "https://www.motorradonline.de/ratgeber/variable-ventilsteuerungen-ducati-multistrada-1200-dvt-kawasaki-gtr-1400-honda-vfr-800-zauberei-oder-firlefanz/"
+    ],
+    [
+      "SR-VVT · Cycle News",
+      "https://magazine.cyclenews.com/i/824646/104"
+    ]
+  ],
+  "updatedAt": "2026-12-25T14:18:56Z"
+}
