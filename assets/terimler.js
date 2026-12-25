@@ -74,7 +74,7 @@ Karşı ağırlık|Counterweight|Krankın üzerindeki ağırlık. Pistonun ve bi
 Birinci derece titreşim|Primary vibration|Krankın her turunda bir kez gelen titreşim.|1.3
 İkinci derece titreşim|Secondary vibration|Krankın her turunda iki kez gelen, daha ince titreşim.|1.3,1.5
 Atalet torku|Inertia torque|Pistonların hızlanıp yavaşlarken kranka verdiği ek döndürme kuvveti.|1.3,1.5,1.1
-Senkron ayarı|Throttle synchronisation|Silindirlerin aldığı hava miktarını eşitleme işlemi.|1.3,1.5
+Senkron ayarı|Throttle synchronisation|Silindirlerin aldığı hava miktarını eşitleme işlemi. Vakum saatleriyle yapılır.|2.1,1.3,1.5
 V2 motor|V-twin|İki silindirin V biçiminde durup çoğunlukla aynı muyluyu paylaştığı motor.|1.4,1.3,1.5
 V açısı|V angle|V motorda silindirler arasındaki açı. Dengeyi, sesi ve motorun boyunu etkiler.|1.4,4.5
 L2 düzeni|L-twin|Bir silindiri yere yakın yatırılmış 90° V2.|1.4
@@ -111,14 +111,26 @@ SAE J300|SAE J300|Motor yağlarının viskozite sınıflarını tanımlayan stan
 JASO MA ve MB|JASO MA, MB|Motosiklet yağının sürtünme sınıfı. MA yağlı debriyaj için gereken sürtünmeyi korur, MB daha düşük sürtünmelidir.|1.8
 Yağ basıncı ikazı|Oil pressure warning|Basınç düşünce yanan lamba. Sürerken yanarsa motor durdurulur.|1.8
 Karbüratör|Carburettor|Havanın hızlanırken düşen basıncıyla yakıtı çekip karıştıran parça.|2.1,1.1,1.2,2.2,6.1,6.2,7.1
+Jet (meme)|Jet|Ortasındaki ölçülü delikten yakıt geçiren küçük pirinç parça. Üstündeki sayı deliğin büyüklüğünü anlatır.|2.1,2.2
+Sürgülü karbüratör|Slide carburettor|Sürgüsünü gaz telinin kaldırdığı karbüratör. Tepkisi doğrudandır.|2.1
+Vakumlu karbüratör (CV)|Constant velocity carburettor|Gaz teli kelebeği açar, sürgüyü motorun vakumu kaldırır. Boğazdaki hava hızı pek değişmez.|2.1
+Diyafram|Diaphragm|Vakumla yükselip sürgüyü kaldıran ince lastik zar. Yırtılırsa sürgü kalkmaz.|2.1
+Sürgü kesiği|Slide cutaway|Sürgünün hava tarafındaki alt kenarında bulunan eğik kesik. Gazın ilk açıldığı andaki karışımı belirler.|2.1
+İğne klipsi|Needle clip|Gaz iğnesinin yüksekliğini belirleyen küçük halka. Aşağıdaki çentiğe takılırsa iğne yükselir.|2.1
+Karışım vidası|Mixture screw|Rölantideki yakıt ya da hava miktarını ince ayarlayan vida.|2.1
+Vakum saati|Vacuum gauge|Emme manşonundaki vakumu ölçen gösterge. Karbüratörleri ve kelebekleri eşitlemede kullanılır.|2.1
+Emme manşonu|Intake boot|Karbüratörü ya da gaz kelebeğini motora bağlayan lastik boru. Çatlarsa motor fazladan hava çeker.|2.1,1.2
+Gaz pompası|Accelerator pump|Gaz birden açılınca boğaza bir miktar yakıt püskürten küçük pompa.|2.1
+Yakıt musluğu|Fuel tap, petcock|Depodan karbüratöre giden yakıtı açıp kapatan musluk.|2.1
+Rakım ayarı|Altitude jetting|Yüksekte seyrelen havaya göre daha küçük jet takma.|2.1
 Venturi|Venturi|Karbüratörün havayı hızlandıran dar boğazı. Basınç burada düşer, yakıt akışa katılır.|2.1
 Gaz sürgüsü|Throttle slide|Gaz teliyle yükselip hava geçidini açan parça.|2.1,2.2
 Gaz iğnesi|Jet needle|Sürgüye bağlı konik iğne. Yükseldikçe yakıta daha geniş yol bırakır.|2.1
-İğne memesi|Needle jet|Gaz iğnesinin içinden geçtiği sabit meme. Orta gazda yakıtı ölçer.|2.1
-Ana meme|Main jet|Geniş gazda yakıt miktarını belirleyen ölçülü delik.|2.1
-Rölanti memesi|Pilot jet|Rölantide ve az gazda yakıtı ölçen küçük delik.|2.1
+İğne jeti (iğne memesi)|Needle jet|Gaz iğnesinin içinden geçtiği sabit pirinç boru. Orta gazda yakıtı ölçer.|2.1
+Ana jet (ana meme)|Main jet|Geniş gazda yakıt miktarını belirleyen ölçülü delik.|2.1
+Rölanti jeti (rölanti memesi)|Pilot jet|Rölantide ve az gazda yakıtı ölçen küçük delik.|2.1
 Şamandıra|Float|Haznedeki yakıtla yükselip alçalan parça. Giriş iğnesini açıp kapatır.|2.1,2.2
-Şamandıra haznesi|Float chamber|Memelerin altında yakıtı hep aynı seviyede bekleten küçük kap.|2.1,2.2
+Şamandıra haznesi|Float chamber|Jetlerin altında yakıtı hep aynı seviyede bekleten küçük kap.|2.1,2.2
 Şamandıra iğnesi|Float needle valve|Hazne dolunca yakıt girişini kapatan iğne.|2.1
 Jikle|Choke, starter circuit|Soğuk motora daha zengin karışım veren düzen.|2.1,2.2
 Yakıt enjeksiyonu|Fuel injection|Yakıtı basınçla, bilgisayarın hesapladığı süre kadar püskürten sistem.|2.2,2.3
@@ -131,8 +143,8 @@ ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşl
 Yakıt haritası|Fuel map|Her devir ve yük için temel püskürtme süresini tutan tablo.|2.2
 Lambda (λ)|Lambda|Giren havanın, yakıtı tam yakmak için gereken havaya oranı. 1 tam dengedir.|2.2
 Lambda sensörü|Oxygen sensor|Egzozdaki oksijeni ölçer. ECU karışımı buna göre düzeltir.|2.2
-Zengin karışım|Rich mixture|Yakıtı gereğinden fazla olan karışım.|2.2,2.1
-Fakir karışım|Lean mixture|Yakıtı gereğinden az olan karışım. Motoru daha sıcak çalıştırabilir.|2.2,1.4,3.1
+Zengin karışım|Rich mixture|Yakıtı gereğinden fazla olan karışım. Bujiyi isler, motoru boğar.|2.1,2.2
+Fakir karışım|Lean mixture|Yakıtı gereğinden az olan karışım. Motoru daha sıcak çalıştırabilir.|2.1,2.2,1.4,3.1
 Yatma açısı sensörü|Bank angle sensor|Motosiklet devrilince ECU’ya haber verir, yakıt pompası ve enjektörler durur.|2.2
 Emme basınç sensörü|Intake pressure sensor, MAP|Emme kanalındaki basıncı ölçer. Motorun yükü buradan anlaşılır.|2.2
 Krank sensörü|Crankshaft position sensor|Krankın konumunu ve devrini bildirir.|2.2
