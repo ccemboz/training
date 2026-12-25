@@ -13,28 +13,37 @@ Segman|Piston ring|Pistonun çevresindeki kanala oturan halka. Gazın kartere ka
 Biyel|Connecting rod|Pistonu krank miline bağlayan kol. Küçük ucu piston pimine, büyük ucu krank muylusuna oturur.|1.1,1.2,1.3,1.4,1.5,1.6,1.8
 Krank mili|Crankshaft|Pistonların inip çıkma hareketini dönmeye çevirir.|1.1,4.5
 Krank muylusu|Crankpin|Biyelin kranka bağlandığı mil. Krankın dönme ekseninden uzakta durduğu için piston kuvveti dönmeye çevrilir.|1.3,1.1,1.5,1.6
-Karter|Crankcase|Krank milini ve çoğu motosiklette şanzımanı içine alan gövde. Islak karterli motorda yağ da burada bekler.|1.8,1.2,1.6,1.7,4.1,4.3
+Karter|Crankcase|Krank milini ve çoğu motosiklette şanzımanı içine alan gövde. Islak karterli motorda yağ da burada bekler.|1.8,1.2,1.6,1.7,4.1,4.3,1.1
 Silindir|Cylinder|Pistonun içinde hareket ettiği yuva.|1.1
 Silindir kapağı|Cylinder head|Silindirin üstünü kapatır. Supaplar, buji ve gaz kanalları bu parçadadır.|1.1,1.3,1.4,1.6,1.7,1.8,3.2
-Yanma odası|Combustion chamber|Piston tepedeyken üstünde kalan boşluk. Karışım burada sıkışır ve yanar.|3.2,1.1,1.7,1.8,2.2
+Yanma odası|Combustion chamber|Piston tepedeyken üstünde kalan boşluk. Karışım burada sıkışır ve yanar.|1.1,3.2,1.7,1.8,2.2
 Emme supabı|Intake valve|Açılınca taze karışımı silindire alır, kapanınca geri kaçmasını önler.|1.1,1.4,1.6,2.2
 Egzoz supabı|Exhaust valve|Açılınca yanmış gazı egzoz kanalına bırakır.|1.1,1.3,1.4,1.5,1.6,3.2
 Emme kanalı|Intake port|Havayı ya da karışımı emme supabına götüren geçit.|1.1,2.2
 Egzoz kanalı|Exhaust port|Sıcak gazı silindirden egzoz borusuna götüren geçit.|1.1
 Supap yayı|Valve spring|Kam geçtikten sonra supabı yuvasına geri bastırır.|1.1,1.3,1.5
-Supap boşluğu|Valve clearance|Supap ile onu açan parça arasındaki küçük aralık. Belirli kilometrede ölçülür. Boşluk kapanırsa supap yuvasına tam oturmaz ve yanabilir.|1.5,1.6
+Supap boşluğu|Valve clearance|Supap ile onu açan parça arasındaki küçük aralık. Belirli kilometrede ölçülür. Boşluk kapanırsa supap yuvasına tam oturmaz ve yanabilir.|1.1,1.5,1.6
 Supap bindirmesi|Valve overlap|Egzoz biterken emme başlarken iki supabın kısa süre birlikte açık kalması.|1.1
 Eksantrik mili|Camshaft|Üzerindeki kamlarla supapları açar. Dört zamanlı motorda krankın yarı hızında döner.|1.1,1.5,1.8
 Kam|Cam|Dönerken karşısındaki parçayı iten çıkıntılı biçim. Supapları eksantrik milindeki kamlar, kampana pabuçlarını fren kamı açar.|1.1,4.5,9.1
 Eksantrik zinciri|Cam chain|Krankın dönüşünü üstteki eksantrik millerine taşır.|1.1,1.3,1.4,1.5
-Zincir gergisi|Cam chain tensioner|Eksantrik zincirinin boşluğunu alır. Aşınınca soğuk çalıştırmada şıkırtı duyulur.|1.5,1.3,6.3
+Zincir gergisi|Cam chain tensioner|Eksantrik zincirinin boşluğunu alır. Aşınınca soğuk çalıştırmada şıkırtı duyulur.|1.5,1.3,6.3,1.1
 DOHC|Double overhead camshaft|Kapağın üstünde iki eksantrik mili bulunan düzen. Biri emme, öteki egzoz supaplarını açar.|1.1
-SOHC|Single overhead camshaft|Kapağın üstünde tek eksantrik mili bulunan düzen. Aynı mil emme ve egzoz supaplarını açar.|1.
+SOHC|Single overhead camshaft|Kapağın üstünde tek eksantrik mili bulunan düzen. Aynı mil emme ve egzoz supaplarını açar.|1.1
+Rocker arm (supap kolu)|Rocker arm|Kamın kuvvetini supaba ileten, ortasından dönen kısa kol. SOHC motorlarda sık görülür.|1.1
+Supap fincanı|Valve bucket, tappet|Kam ile supap sapının arasında duran, ters çevrilmiş küçük kap. Kam bu parçaya basar.|1.1
+OHV|Overhead valve, pushrod|Eksantrik mili karterde duran, supapları uzun çubuklarla açan düzen.|1.1
+Unicam|Honda Unicam|Honda’nın tek eksantrikli, dört supaplı küçük kapağı. Emmeyi kam doğrudan, egzozu rocker arm açar.|1.1
+Kısa stroklu motor|Oversquare engine|Silindir çapı strokundan büyük motor. Devir çevirmeyi sever.|1.1
+Uzun stroklu motor|Undersquare engine|Stroku silindir çapından büyük motor. Gücünü alt devirde verir.|1.1
+Kompresyon ölçümü|Compression test|Buji deliğine takılan saatle silindirin basıncını ölçme. Segman ve supap kaçağını gösterir.|1.1
+Supap lastiği|Valve stem seal|Supap sapından yanma odasına yağ sızmasını önleyen küçük conta.|1.1,1.6
+Supap yuvası|Valve seat|Supabın kapanınca oturduğu halka. Supap ısısını en çok buradan verir.|1.1
 Dört zaman|Four-stroke cycle|Emme, sıkıştırma, iş ve egzoz. Bir çevrim krankın iki turunda tamamlanır.|1.1,1.2,1.3,1.4,1.5,1.6,2.1,2.2,3.1,6.1,6.2,7.1
-Strok|Stroke|Pistonun alt ve üst ölü nokta arasında aldığı yol. Süspansiyonda da parçanın toplam hareket mesafesi için kullanılır.|1.5,1.1,1.2,1.3,1.4,1.6,2.1,2.3,3.1,3.2,4.3,4.4,4.5,4.6,5.1,5.2,6.1,6.2,6.3,7.1,7.2,7.3,8.1,8.2,8.3,9.1,9.2,9.3,9.4,10.1,10.2,10.3,10.4,10.5,7.4
-Silindir çapı|Bore|Silindirin iç çapı. Çap ve strok birlikte motorun hacmini belirler.|1.5,1.3,1.6
-Motor hacmi|Displacement|Pistonların bir strokta süpürdüğü toplam hacim. Santimetreküp (cc) ile yazılır.|1.5
-Sıkıştırma oranı|Compression ratio|Piston alttayken silindirde kalan hacmin, piston tepedeyken kalan hacme oranı.|3.2
+Strok|Stroke|Pistonun alt ve üst ölü nokta arasında aldığı yol. Süspansiyonda da parçanın toplam hareket mesafesi için kullanılır.|1.1,1.5,1.2,1.3,1.4,1.6,2.1,2.3,3.1,3.2,4.3,4.4,4.5,4.6,5.1,5.2,6.1,6.2,6.3,7.1,7.2,7.3,8.1,8.2,8.3,9.1,9.2,9.3,9.4,10.1,10.2,10.3,10.4,10.5,7.4
+Silindir çapı|Bore|Silindirin iç çapı. Çap ve strok birlikte motorun hacmini belirler.|1.1,1.5,1.3,1.6
+Motor hacmi|Displacement|Pistonların bir strokta süpürdüğü toplam hacim. Santimetreküp (cc) ile yazılır.|1.1,1.5
+Sıkıştırma oranı|Compression ratio|Piston alttayken silindirde kalan hacmin, piston tepedeyken kalan hacme oranı.|1.1,3.2
 Tork|Torque|Döndürme kuvveti. Newton metre (Nm) ile ölçülür.|1.5,1.2,1.3,1.6,3.2,4.1,4.2,4.3,4.4,4.5,4.6,8.3,10.3,10.4
 Beygir gücü|Horsepower, hp|Motorun birim zamanda yaptığı iş. Tork ile devrin çarpımından gelir.|1.5
 Devir|Revolutions per minute, rpm|Krankın bir dakikada attığı tur sayısı.|1.1
@@ -48,11 +57,11 @@ Genişleme odalı egzoz|Expansion chamber|İki zamanlıda genişleyip daralan eg
 Paralel iki silindir|Parallel twin|İki silindirin yan yana dizildiği motor.|1.3,1.4,1.6
 Krank açısı|Crank angle|İki krank muylusu arasındaki açı. Ateşleme ritmini, sesi ve titreşimi belirler: 180°, 270°, 360° gibi.|1.3,1.1,1.4,1.5,1.6,3.2
 Ateşleme aralığı|Firing interval|Art arda gelen iki ateşleme arasında krankın döndüğü açı.|1.3,1.4,1.5,1.6
-Balansör|Balancer shaft|Krankla birlikte dönen ağırlıklı mil. Pistonların yarattığı titreşime karşı kuvvet üretir.|1.3,1.4,1.5,1.6
-Karşı ağırlık|Counterweight|Krankın üzerindeki ağırlık. Pistonun ve biyelin kuvvetinin bir bölümünü dengeler.|1.3,1.4,1.5,1.6
+Balansör|Balancer shaft|Krankla birlikte dönen ağırlıklı mil. Pistonların yarattığı titreşime karşı kuvvet üretir.|1.3,1.4,1.5,1.6,1.1
+Karşı ağırlık|Counterweight|Krankın üzerindeki ağırlık. Pistonun ve biyelin kuvvetinin bir bölümünü dengeler.|1.3,1.4,1.5,1.6,1.1
 Birinci derece titreşim|Primary vibration|Krankın her turunda bir kez gelen titreşim.|1.3
 İkinci derece titreşim|Secondary vibration|Krankın her turunda iki kez gelen, daha ince titreşim.|1.3,1.5
-Atalet torku|Inertia torque|Pistonların hızlanıp yavaşlarken kranka verdiği ek döndürme kuvveti.|1.3,1.5
+Atalet torku|Inertia torque|Pistonların hızlanıp yavaşlarken kranka verdiği ek döndürme kuvveti.|1.3,1.5,1.1
 Senkron ayarı|Throttle synchronisation|Silindirlerin aldığı hava miktarını eşitleme işlemi.|1.3,1.5
 V2 motor|V-twin|İki silindirin V biçiminde durup çoğunlukla aynı muyluyu paylaştığı motor.|1.4,1.3,1.5
 V açısı|V angle|V motorda silindirler arasındaki açı. Dengeyi, sesi ve motorun boyunu etkiler.|1.4,4.5
@@ -62,7 +71,7 @@ Sıralı dört silindir|Inline-four|Dört silindirin yan yana dizildiği motor.|
 Düz krank|Flat-plane crank|Bütün muyluları tek düzlemde duran krank. Dört silindirde her yarım turda bir ateşleme verir.|1.5
 Crossplane krank|Crossplane crank|Muyluları çeyrek tur arayla dizilen krank. Ateşleme aralıkları eşit değildir, krank daha düzgün döner.|1.5
 Ateşleme sırası|Firing order|Silindirlerin hangi sırayla ateşlediği. Düz kranklı dört silindirde 1 - 2 - 4 - 3 gibi.|1.5
-Ortalama piston hızı|Mean piston speed|Pistonun bir turdaki ortalama hızı. Motorun ne kadar devir çevirebileceğini sınırlar.|1.5
+Ortalama piston hızı|Mean piston speed|Pistonun bir turdaki ortalama hızı. Motorun ne kadar devir çevirebileceğini sınırlar.|1.1,1.5
 Boxer motor|Boxer engine|Karşılıklı yatan silindirlerde pistonları birlikte açılıp birlikte kapanan motor.|1.6,5.2
 Yalpalama|Rocking couple|Zıt kuvvetler aynı doğru üzerinde olmadığında motorun iki yana sallanması.|1.6,1.3,1.4,1.5
 Tork tepkisi|Torque reaction|Krank hızlanırken gövdenin ters yöne dönmek istemesi. Boyuna kranklı motosiklet dururken gaz verince bu yüzden yana yatar.|1.6
@@ -133,9 +142,9 @@ Tristör|Thyristor, SCR|CDI kutusunda kondansatörü boşaltan elektronik anahta
 Diyot|Diode|Akımı tek yönde geçiren parça.|3.1
 Ateşleme avansı|Ignition advance|Kıvılcımın piston tepeye varmadan kaç krank derecesi önce çaktığı.|3.2,1.2,2.2,3.1
 Rötar|Retarded timing|Kıvılcımın olması gerekenden geç çakması. Güç düşer, egzoz ısınır.|3.2
-Vuruntu|Knock, detonation|Köşede kalan karışımın alevi beklemeden bir anda yanması. Metalik tıkırtı duyulur, pistona zarar verir.|3.2,1.6,2.2,4.6
+Vuruntu|Knock, detonation|Köşede kalan karışımın alevi beklemeden bir anda yanması. Metalik tıkırtı duyulur, pistona zarar verir.|3.2,1.6,2.2,4.6,1.1
 Erken tutuşma|Pre-ignition|Karışımın kıvılcımdan önce kızgın bir noktadan tutuşması.|3.2
-Oktan sayısı|Octane rating|Yakıtın vuruntuya dayanıklılığı. Yüksek olması tek başına güç vermez.|3.2
+Oktan sayısı|Octane rating|Yakıtın vuruntuya dayanıklılığı. Yüksek olması tek başına güç vermez.|3.2,1.1
 Vuruntu sensörü|Knock sensor|Vuruntunun titreşimini dinleyen sensör. ECU avansı buna göre geri çeker.|3.2
 Strobe lambası|Timing light|Her kıvılcımda yanıp sönerek avansı göstermeye yarayan lamba. Atölyede avans tabancası denir.|3.2
 Debriyaj|Clutch|Motor ile şanzımanı birbirinden ayıran ve yumuşakça birleştiren parça.|4.1,1.6,1.8,2.3,4.2,4.3,4.4,4.5,4.6,5.1,5.2,10.3,10.4,10.5
