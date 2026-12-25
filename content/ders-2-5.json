@@ -1,0 +1,52 @@
+{
+  "code": "2.5",
+  "name": "Egzoz ve emisyon",
+  "desc": "Egzoz borusundaki dalgayı izle, katalizörün ve susturucunun içini gör. Boru boyunu, karışımı ve sesi değiştir.",
+  "lead": "Egzoz borusu motoru nasıl güçlendirir?",
+  "title": "Devri değiştir, borunun içini izle",
+  "paragraphs": [
+    "Egzoz supabı açılınca boruda bir basınç dalgası koşar. Borunun genişlediği yerde ters döner, emiş olarak geri gelir ve yanık gazı silindirden çeker.",
+    "Boru uzadıkça dalga geç döner, yardım ettiği devir düşer. 4-2-1 düzen genelde orta devirde, 4-1 yüksek devirde güçlüdür.",
+    "Katalizör CO, HC ve NOx’i zararsız gazlara çevirir. Bunun için yaklaşık 350 dereceye ısınması ve karışımın lambda 1 çevresinde kalması gerekir.",
+    "Susturucu sesi odacıklarda yankılatarak ya da yünün içinde ısıya çevirerek keser. Egzoz valfi (EXUP) düşük devirde yolu kısar."
+  ],
+  "image": "ders-2-5.webp",
+  "alt": "Kesiti alınmış katalizör, peteğin içinden geçen gazlar ve iki lambda sensörü.",
+  "exercise": "Boru boyu deneyinde 7.000 devirde en çok yardım eden boyu bul. Aynı boy 11.000 devirde ne yapıyor?",
+  "note": "Emisyon sınırları kaynaklıdır. Dalga, tork, katalizör ve ses eğrileri davranışı anlatan basit hesaplardır.",
+  "sources": [
+    [
+      "Egzoz hakkında her şey · Kevin Cameron",
+      "https://www.popsci.com/?p=5843"
+    ],
+    [
+      "Egzoz sistemi nasıl çalışır? · Motorcyclist",
+      "https://motorcyclistonline.com/high-performance-motorcycle-exhaust-systems-explained-motorcyclist-magazine-tech"
+    ],
+    [
+      "4-1 ve 4-2-1 · Wikipedia",
+      "https://en.wikipedia.org/wiki/Tuned_exhaust"
+    ],
+    [
+      "EXUP nasıl çalışır? · SnoWest",
+      "https://snowest.com/2014/07/yamahas-exup-how-it-works"
+    ],
+    [
+      "Üç yollu katalizör · MS Motorservice",
+      "https://www.ms-motorservice.com/cn/en/technipedia/3-way-catalytic-converter-and-lambda-sensor-1244"
+    ],
+    [
+      "Euro sınırları · ACEM",
+      "https://acem.eu/wp-content/uploads/2019/12/Press_release_New_Euro_5_environmental_standard.pdf"
+    ],
+    [
+      "Euro 4 ve Euro 5 · Motorcycle.com",
+      "https://www.motorcycle.com/features/what-you-need-to-know-about-euro-5-emission-standards-for-motorcycles.html"
+    ],
+    [
+      "Euro 5+ · Moto-Tech",
+      "https://www.moto-tech.com.au/blogs/moto-tech-diagnostics-blog/euro-5-the-new-rules"
+    ]
+  ],
+  "updatedAt": "2026-12-25T19:24:46Z"
+}

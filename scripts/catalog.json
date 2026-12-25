@@ -20,7 +20,8 @@
         "Karbüratör",
         "Yakıt enjeksiyonu",
         "Elektronik gaz kelebeği",
-        "Turbo, süperşarj ve elektrikli kompresör"
+        "Turbo, süperşarj ve elektrikli kompresör",
+        "Egzoz ve emisyon"
       ]
     ],
     [
@@ -135,6 +136,7 @@
     "10.5": "ders-10-5-radar.html",
     "7.4": "ders-7-4-yari-aktif-suspansiyon.html",
     "1.9": "ders-1-9-degisken-supap.html",
-    "2.4": "ders-2-4-turbo-supersarj.html"
+    "2.4": "ders-2-4-turbo-supersarj.html",
+    "2.5": "ders-2-5-egzoz-emisyon.html"
   }
 }

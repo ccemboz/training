@@ -18,12 +18,12 @@ Silindir|Cylinder|Pistonun içinde hareket ettiği yuva.|1.1
 Silindir kapağı|Cylinder head|Silindirin üstünü kapatır. Supaplar, buji ve gaz kanalları bu parçadadır.|1.1,1.3,1.4,1.6,1.7,1.8,3.2
 Yanma odası|Combustion chamber|Piston tepedeyken üstünde kalan boşluk. Karışım burada sıkışır ve yanar.|1.1,3.2,1.7,1.8,2.2
 Emme supabı|Intake valve|Açılınca taze karışımı silindire alır, kapanınca geri kaçmasını önler.|1.1,1.4,1.6,2.2
-Egzoz supabı|Exhaust valve|Açılınca yanmış gazı egzoz kanalına bırakır.|1.1,1.3,1.4,1.5,1.6,3.2
+Egzoz supabı|Exhaust valve|Açılınca yanmış gazı egzoz kanalına bırakır.|1.1,1.3,1.4,1.5,1.6,3.2,2.5
 Emme kanalı|Intake port|Havayı ya da karışımı emme supabına götüren geçit.|1.1,2.2
-Egzoz kanalı|Exhaust port|Sıcak gazı silindirden egzoz borusuna götüren geçit.|1.1
+Egzoz kanalı|Exhaust port|Sıcak gazı silindirden egzoz borusuna götüren geçit.|1.1,2.5
 Supap yayı|Valve spring|Kam geçtikten sonra supabı yuvasına geri bastırır.|1.1,1.3,1.5
 Supap boşluğu|Valve clearance|Supap ile onu açan parça arasındaki küçük aralık. Belirli kilometrede ölçülür. Boşluk kapanırsa supap yuvasına tam oturmaz ve yanabilir.|1.1,1.5,1.6
-Supap bindirmesi|Valve overlap|Egzoz biterken emme başlarken iki supabın kısa süre birlikte açık kalması.|1.1,1.9
+Supap bindirmesi|Valve overlap|Egzoz biterken emme başlarken iki supabın kısa süre birlikte açık kalması.|1.1,1.9,2.5
 Eksantrik mili|Camshaft|Üzerindeki kamlarla supapları açar. Dört zamanlı motorda krankın yarı hızında döner.|1.1,1.5,1.8,1.9
 Kam|Cam|Dönerken karşısındaki parçayı iten çıkıntılı biçim. Supapları eksantrik milindeki kamlar, kampana pabuçlarını fren kamı açar.|1.1,4.5,9.1,1.9
 Eksantrik zinciri|Cam chain|Krankın dönüşünü üstteki eksantrik millerine taşır.|1.1,1.3,1.4,1.5
@@ -141,8 +141,8 @@ Yakıt pompası|Fuel pump|Depodaki yakıtı hatta basınçla gönderir.|2.2
 Basınç regülatörü|Pressure regulator|Yakıt hattındaki basıncı sabit tutar, fazlasını depoya döndürür.|2.2
 ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşlemeyi ve elektronik gazı yöneten kutu.|2.2,2.3,3.1,3.2,4.4,4.6
 Yakıt haritası|Fuel map|Her devir ve yük için temel püskürtme süresini tutan tablo.|2.2
-Lambda (λ)|Lambda|Giren havanın, yakıtı tam yakmak için gereken havaya oranı. 1 tam dengedir.|2.2
-Lambda sensörü|Oxygen sensor|Egzozdaki oksijeni ölçer. ECU karışımı buna göre düzeltir.|2.2
+Lambda (λ)|Lambda|Giren havanın, yakıtı tam yakmak için gereken havaya oranı. 1 tam dengedir.|2.2,2.5
+Lambda sensörü|Oxygen sensor|Egzozdaki oksijeni ölçer. ECU karışımı buna göre düzeltir.|2.2,2.5
 Zengin karışım|Rich mixture|Yakıtı gereğinden fazla olan karışım. Bujiyi isler, motoru boğar.|2.1,2.2
 Fakir karışım|Lean mixture|Yakıtı gereğinden az olan karışım. Motoru daha sıcak çalıştırabilir.|2.1,2.2,1.4,3.1
 Yatma açısı sensörü|Bank angle sensor|Motosiklet devrilince ECU’ya haber verir, yakıt pompası ve enjektörler durur.|2.2
@@ -450,8 +450,22 @@ Planet dişli|Planetary gear|Ortadaki küçük dişlinin çevresinde dönen diş
 Basınç tahliye valfi|Blow-off valve|Gaz kapanınca kompresörden gelen fazla basıncı dışarı atan valf.|2.4
 Bar|Bar|Basınç birimi. Deniz seviyesinde havanın basıncı yaklaşık 1 bardır.|2.4
 Ram air|Ram air|Öndeki basınçlı havayı hızla giderken hava kutusuna yönlendiren giriş.|2.
-Katalizör|Catalytic converter|Egzozdaki zararlı gazları kimyasal tepkimeyle azaltan parça.|2.
-Euro 5+|Euro 5+|Avrupa’daki güncel motosiklet emisyon kuralı. Sistemin arızasını ve kullanım içindeki dayanıklılığını da denetler.|2.
+Katalizör|Catalytic converter|Egzozdaki zararlı gazları kimyasal tepkimeyle azaltan parça.|2.5
+Egzoz manifoldu (header)|Exhaust manifold, header|Silindirlerden çıkan egzoz borularının bütünü. Boyu ve birleşme biçimi torkun nerede yükseleceğini etkiler.|2.5
+Kollektör (egzoz)|Collector|Egzoz borularının tek boruda birleştiği parça.|2.5
+4-1 egzoz|4-into-1|Dört borunun tek yerde birleştiği düzen. Yüksek devirde güçlüdür.|2.5
+4-2-1 egzoz|4-into-2-into-1|Boruların önce ikişer, sonra tek boruda birleştiği düzen. Orta devirde güçlüdür.|2.5
+Egzoz valfi (EXUP)|Exhaust power valve, EXUP|Dört zamanlıda egzoz borusunu düşük devirde kısan, devir artınca açan servo kumandalı kapak. İki zamanlıdaki egzoz valfinden (power valve) farklı bir parçadır.|2.5
+Basınç dalgası|Pressure wave|Egzoz supabı açılınca boruda koşan basınç. Borunun genişlediği yerden emiş, daraldığı yerden basınç olarak döner.|2.5,1.2
+Susturucu|Silencer, muffler|Egzoz sesini odacıklarda ya da yünün içinde zayıflatan parça.|2.5
+dB-killer|dB killer, baffle|Susturucunun ağzına takılan, sesi kısan daraltıcı parça.|2.5
+Homologasyon|Homologation, type approval|Bir parçanın ya da motosikletin yolda kullanım için onaylanması. Onay belli modeller için geçerlidir.|2.5
+Karbonmonoksit (CO)|Carbon monoxide|Eksik yanmadan çıkan renksiz, kokusuz ve zehirli gaz.|2.5
+Hidrokarbon (HC)|Hydrocarbon|Egzozdan çıkan yanmamış yakıt.|2.5
+Azot oksit (NOx)|Nitrogen oxides|Yüksek sıcaklıkta azotla oksijenin birleşmesinden doğan zararlı gazlar.|2.5
+OBD|On-board diagnostics|Motosikletin kendi arızalarını izleyip kaydeden sistemi. Arıza kodu buradan okunur.|2.5
+Servo|Servo motor|Bir parçayı istenen açıya çevirip orada tutan küçük elektrik motoru.|2.5
+Euro 5+|Euro 5+|Avrupa’daki güncel motosiklet emisyon kuralı. Sistemin arızasını ve kullanım içindeki dayanıklılığını da denetler.|2.5
 Alternatör|Alternator|Motor dönerken elektrik üreten parça. Dönen mıknatıs ile sabit sargıdan oluşur.|3.
 Regülatör-doğrultucu|Regulator-rectifier|Alternatörün akımını doğru akıma çevirip gerilimi sınırlar.|3.
 Lityum akü|Lithium-ion starter battery|Kurşun aküden çok daha hafif akü. Uygun şarj cihazı ister.|3.
