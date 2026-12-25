@@ -1,5 +1,5 @@
 {
-  "latest": "1.9",
+  "latest": "2.4",
   "chapters": [
     [
       "Motor",
@@ -20,7 +20,8 @@
       [
         "Karbüratör",
         "Yakıt enjeksiyonu",
-        "Elektronik gaz kelebeği"
+        "Elektronik gaz kelebeği",
+        "Turbo, süperşarj ve elektrikli kompresör"
       ]
     ],
     [
@@ -94,6 +95,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "2.4",
+      "name": "Turbo, süperşarj ve elektrikli kompresör",
+      "desc": "Gazı aç, basıncın nasıl kurulduğunu izle. Turbo, süperşarj ve elektrikli kompresörün içini gör, üçünü yan yana yarıştır.",
+      "updatedAt": "2026-12-25T18:56:08Z",
+      "image": "ders-2-4.webp",
+      "alt": "Kesiti alınmış turbo, silindir ve basınçlı hava boruları.",
+      "chapter": "Hava ve yakıt",
+      "file": "ders-2-4-turbo-supersarj.html",
+      "model": true,
+      "json": "content/ders-2-4.json",
+      "search": "Turbo, süperşarj ve elektrikli kompresör Gazı aç, basıncın nasıl kurulduğunu izle. Turbo, süperşarj ve elektrikli kompresörün içini gör, üçünü yan yana yarıştır. Motoru büyütmeden nasıl güçlendirirsin? Gazı aç, basıncın yolunu izle Güç, silindire giren hava kadardır. Kompresör havayı sıkıştırıp aynı silindire daha fazlasını sokar. Buna aşırı besleme denir. Turboyu egzoz gazı döndürür. Düşük devirde gaz az olduğu için basınç geç gelir. Bu beklemeye turbo gecikmesi denir. Süperşarjı krank döndürür, gecikme yoktur ama kranktan güç alır. Kawasaki Ninja H2’de çark krankın 9,2 katı hızla döner. Elektrikli kompresörü elektrik motoru döndürür. Basınç motor devrinden bağımsızdır. Honda bu düzeni V3R 900 E-Compressor’da gösterdi."
+    },
     {
       "code": "1.9",
       "name": "Değişken supap zamanlaması (VVT)",

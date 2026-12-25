@@ -437,9 +437,18 @@ Supap açılması|Valve lift|Supabın yuvasından kaç mm uzaklaştığı.|1.9
 Merkezkaç kuvveti|Centrifugal force|Dönen parçayı dışarı doğru iten kuvvet. Devrin karesiyle artar.|1.9
 Desmodromik supap|Desmodromic valve|Supabı yayla değil, ikinci bir kamla kapatan düzen. Ducati ile özdeşleşmiştir.|1.
 Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.
-Turbo|Turbocharger|Egzoz gazının döndürdüğü, motora basınçlı hava gönderen kompresör.|2.
-Süperşarj|Supercharger|Gücünü kranktan alan kompresör.|2.
-Elektrikli kompresör|Electric compressor|Havayı krankın devrinden bağımsız, elektrik motoruyla sıkıştıran kompresör.|2.
+Turbo|Turbocharger|Egzoz gazının döndürdüğü, motora basınçlı hava gönderen kompresör.|2.4
+Süperşarj|Supercharger|Gücünü kranktan alan kompresör.|2.4
+Elektrikli kompresör|Electric compressor|Havayı krankın devrinden bağımsız, elektrik motoruyla sıkıştıran kompresör.|2.4
+Aşırı besleme|Forced induction|Silindire, pistonun kendi emdiğinden fazla hava sokma. Turbo, süperşarj ya da elektrikli kompresörle yapılır.|2.4
+Turbo gecikmesi|Turbo lag|Gaz açıldıktan sonra turbo milinin hızlanıp basıncın gelmesine kadar geçen süre.|2.4
+Türbin|Turbine|Turboda egzoz gazının döndürdüğü çark. Aynı mildeki kompresör çarkını döndürür.|2.4
+Kompresör çarkı|Impeller|Hızla dönüp havayı kenara savurarak sıkıştıran kanatlı çark.|2.4
+Tahliye kapağı (wastegate)|Wastegate|Basınç sınıra gelince egzozun bir kısmını türbine uğratmadan geçiren kapak.|2.4
+Intercooler (ara soğutucu)|Intercooler|Kompresörden çıkan sıcak havayı silindire girmeden soğutan radyatör.|2.4
+Planet dişli|Planetary gear|Ortadaki küçük dişlinin çevresinde dönen dişlilerden kurulu düzen. Küçük yerde hızı çok artırır ya da azaltır.|2.4
+Basınç tahliye valfi|Blow-off valve|Gaz kapanınca kompresörden gelen fazla basıncı dışarı atan valf.|2.4
+Bar|Bar|Basınç birimi. Deniz seviyesinde havanın basıncı yaklaşık 1 bardır.|2.4
 Ram air|Ram air|Öndeki basınçlı havayı hızla giderken hava kutusuna yönlendiren giriş.|2.
 Katalizör|Catalytic converter|Egzozdaki zararlı gazları kimyasal tepkimeyle azaltan parça.|2.
 Euro 5+|Euro 5+|Avrupa’daki güncel motosiklet emisyon kuralı. Sistemin arızasını ve kullanım içindeki dayanıklılığını da denetler.|2.

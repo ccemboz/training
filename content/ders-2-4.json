@@ -1,0 +1,52 @@
+{
+  "code": "2.4",
+  "name": "Turbo, süperşarj ve elektrikli kompresör",
+  "desc": "Gazı aç, basıncın nasıl kurulduğunu izle. Turbo, süperşarj ve elektrikli kompresörün içini gör, üçünü yan yana yarıştır.",
+  "lead": "Motoru büyütmeden nasıl güçlendirirsin?",
+  "title": "Gazı aç, basıncın yolunu izle",
+  "paragraphs": [
+    "Güç, silindire giren hava kadardır. Kompresör havayı sıkıştırıp aynı silindire daha fazlasını sokar. Buna aşırı besleme denir.",
+    "Turboyu egzoz gazı döndürür. Düşük devirde gaz az olduğu için basınç geç gelir. Bu beklemeye turbo gecikmesi denir.",
+    "Süperşarjı krank döndürür, gecikme yoktur ama kranktan güç alır. Kawasaki Ninja H2’de çark krankın 9,2 katı hızla döner.",
+    "Elektrikli kompresörü elektrik motoru döndürür. Basınç motor devrinden bağımsızdır. Honda bu düzeni V3R 900 E-Compressor’da gösterdi."
+  ],
+  "image": "ders-2-4.webp",
+  "alt": "Kesiti alınmış turbo, silindir ve basınçlı hava boruları.",
+  "exercise": "Gazı aç deneyinde üç tipin de yarım bara bir saniyeden kısa sürede ulaştığı en düşük devri bul.",
+  "note": "Ninja H2’nin dişli oranı ve basıncı kaynaklıdır. Öteki basınçlar ve süreler davranışı anlatan örneklerdir. V3R 900’ün satış tarihi açıklanmadı.",
+  "sources": [
+    [
+      "Ninja H2 süperşarjı · Rider Magazine",
+      "https://ridermagazine.com/2014/11/05/2015-kawasaki-ninja-h2-first-look-review/"
+    ],
+    [
+      "H2’nin dişlileri · Cycle World",
+      "https://cycleworld.com/sport-rider/sportbike-news/new-kawasaki-h2-video-reveals-planetary-gearset-drive-supercharger"
+    ],
+    [
+      "Süperşarjın içi · Motorcyclist",
+      "https://motorcyclistonline.com/inside-kawasaki-centifiugal-motorcycle-supercharger"
+    ],
+    [
+      "Ninja H2 geliştirme notları · Kawasaki",
+      "https://global.kawasaki.com/en/corp/rd/magazine/180/pdf/n180en04.pdf"
+    ],
+    [
+      "V3R 900 E-Compressor · RideApart",
+      "https://www.rideapart.com/news/814156/honda-v3r900-e-compressor-preview-eicma-2026/"
+    ],
+    [
+      "V3R 900, üretime doğru · Ultimate Motorcycling",
+      "https://ultimatemotorcycling.com/2026/11/30/honda-v3r-900-e-compressor-preview/"
+    ],
+    [
+      "1980’lerin turboları · Motorcyclist",
+      "https://motorcyclistonline.com/turbocharged-motorcycles-1980s"
+    ],
+    [
+      "Fabrika çıkışı turbolar · MCNews",
+      "https://mcnews.com.au/?p=93974"
+    ]
+  ],
+  "updatedAt": "2026-12-25T18:56:08Z"
+}
