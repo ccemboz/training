@@ -145,7 +145,7 @@ Direkt enjeksiyon|Direct injection|Yakıtın emme kanalına değil silindirin i�
 Çift enjektör|Dual injectors|Silindir başına iki enjektör kullanılan düzen. İkincisi yüksek devirde ve geniş gazda çalışır.|2.2
 Yakıt pompası|Fuel pump|Depodaki yakıtı hatta basınçla gönderir.|2.2
 Basınç regülatörü|Pressure regulator|Yakıt hattındaki basıncı sabit tutar, fazlasını depoya döndürür.|2.2
-ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşlemeyi ve elektronik gazı yöneten kutu.|2.2,2.3,3.1,3.2,4.4,4.6
+ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşlemeyi ve elektronik gazı yöneten kutu.|2.2,2.3,3.1,3.2,4.4,4.6,3.3
 Yakıt haritası|Fuel map|Her devir ve yük için temel püskürtme süresini tutan tablo.|2.2
 Lambda (λ)|Lambda|Giren havanın, yakıtı tam yakmak için gereken havaya oranı. 1 tam dengedir.|2.2,2.5
 Lambda sensörü|Oxygen sensor|Egzozdaki oksijeni ölçer. ECU karışımı buna göre düzeltir.|2.2,2.5
@@ -472,11 +472,23 @@ Azot oksit (NOx)|Nitrogen oxides|Yüksek sıcaklıkta azotla oksijenin birleşme
 OBD|On-board diagnostics|Motosikletin kendi arızalarını izleyip kaydeden sistemi. Arıza kodu buradan okunur.|2.5
 Servo|Servo motor|Bir parçayı istenen açıya çevirip orada tutan küçük elektrik motoru.|2.5
 Euro 5+|Euro 5+|Avrupa’daki güncel motosiklet emisyon kuralı. Sistemin arızasını ve kullanım içindeki dayanıklılığını da denetler.|2.5
-Alternatör|Alternator|Motor dönerken elektrik üreten parça. Dönen mıknatıs ile sabit sargıdan oluşur.|3.
-Regülatör-doğrultucu|Regulator-rectifier|Alternatörün akımını doğru akıma çevirip gerilimi sınırlar.|3.
-Lityum akü|Lithium-ion starter battery|Kurşun aküden çok daha hafif akü. Uygun şarj cihazı ister.|3.
-Marş motoru|Starter motor|Motoru çalıştırmak için krankı çeviren elektrik motoru.|3.
-Rölantide stop|Idling stop, start-stop|Motosiklet durunca motoru durduran, gaz verince yeniden çalıştıran sistem.|3.
+Alternatör|Alternator|Motor dönerken elektrik üreten parça. Dönen mıknatıs ile sabit sargıdan oluşur.|3.3
+Akü|Battery|Motoru çalıştıran ve üretim yetmeyince elektrik veren depo. Motosiklette çoğunlukla 12 voltluktur.|3.3
+AGM akü|Absorbed glass mat battery|Asidi levhalar arasındaki cam elyafa emdirilmiş kurşun akü. Akmaz, su eklenmez.|3.3
+Soğuk marş akımı (CCA)|Cold cranking amps|Akünün soğukta kısa süre verebildiği akım. Yeni akü alırken üreticinin istediğinden düşük olmamalı.|3.3
+Marş rölesi|Starter relay, solenoid|Düğmeden gelen küçük akımla, marş motoruna giden büyük akımı açıp kapayan anahtar.|3.3
+Tek yönlü kavrama|One-way clutch, starter clutch|Gücü yalnız bir yönde geçiren parça. Motor çalışınca marş dişlilerini kranktan ayırır.|3.3
+Stator|Stator|Alternatörün dönmeyen, bobinlerin sarılı olduğu parçası.|3.3
+Alternatörlü marş (ACG)|ACG starter, integrated starter generator|Hem elektrik üreten hem krankı çeviren alternatör. Ayrı marş motoru gerekmez.|3.3
+Kaçak akım|Parasitic drain|Kontak kapalıyken çekilen akım. Alarm ve takip cihazı aküyü bu yolla boşaltır.|3.3
+Multimetre|Multimeter|Gerilimi, akımı ve direnci ölçen el aleti.|3.3
+Kutup başı|Battery terminal|Kablonun aküye bağlandığı uç. Gevşerse marş dönmez.|3.3
+Takviye kablosu|Jumper cable|Boş aküyü başka bir akünün yardımıyla çalıştırmaya yarayan kalın kablo çifti.|3.3
+Sigorta|Fuse|Akım fazla olunca eriyip devreyi kesen koruyucu.|3.3
+Regülatör (konjektör)|Regulator-rectifier|Alternatörün dalgalı akımını doğru akıma çevirir ve gerilimi yaklaşık 14,4 voltta sınırlar.|3.3
+Lityum akü|Lithium-ion starter battery|Kurşun aküden çok daha hafif akü. Uygun şarj cihazı ister.|3.3
+Marş motoru|Starter motor|Motoru çalıştırmak için krankı çeviren elektrik motoru.|3.3
+Start-stop|Idling stop, start-stop|Motosiklet durunca motoru durduran, gaz verince yeniden çalıştıran sistem.|3.3
 CAN hattı|CAN bus|Motosikletteki bilgisayarların aynı iki tel üzerinden konuştuğu ağ.|10.
 Arıza kodu|Diagnostic trouble code, OBD|Bilgisayarın hafızaya yazdığı ve teşhis cihazıyla okunan hata.|10.
 TFT gösterge|TFT display|Renkli ekranlı gösterge.|10.

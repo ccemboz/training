@@ -1,5 +1,5 @@
 {
-  "latest": "1.11",
+  "latest": "3.3",
   "chapters": [
     [
       "Motor",
@@ -28,10 +28,11 @@
       ]
     ],
     [
-      "Ateşleme",
+      "Ateşleme ve elektrik",
       [
         "CDI ateşleme",
-        "Ateşleme avansı"
+        "Ateşleme avansı",
+        "Şarj, akü ve marş"
       ]
     ],
     [
@@ -98,6 +99,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "3.3",
+      "name": "Şarj, akü ve marş",
+      "desc": "Marşa bas, akımın aküden kranka yolunu izle. Alternatörün, regülatörün ve akünün içini gör, arızayı multimetreyle bul.",
+      "updatedAt": "2026-12-25T23:16:05Z",
+      "image": "ders-3-3.webp",
+      "alt": "Kesilmiş marş motoru, ara dişli, tek yönlü kavrama, krank, marş rölesi ve akü.",
+      "chapter": "Ateşleme ve elektrik",
+      "file": "ders-3-3-sarj-aku-mars.html",
+      "model": true,
+      "json": "content/ders-3-3.json",
+      "search": "Şarj, akü ve marş Marşa bas, akımın aküden kranka yolunu izle. Alternatörün, regülatörün ve akünün içini gör, arızayı multimetreyle bul. Marşa basınca elektrik nereden gelir, sonra nereye gider? Akımın yolunu izle Marş düğmesi yalnız röleyi çeker. Röle akünün büyük akımını marş motoruna ulaştırır, dişliler ve tek yönlü kavrama krankı çevirir. Motor çalışınca elektriği alternatör üretir. Dönen mıknatıslar bobinlerde akım doğurur, devir arttıkça üretim büyür. Regülatör (konjektör) akımı doğrultur ve gerilimi yaklaşık 14,4 voltta tutar. Üretim yetmezse farkı akü öder. Start-stop sisteminde alternatör aynı zamanda marş motorudur. Işıkta motor stop eder, gaz verince sessizce çalışır."
+    },
     {
       "code": "1.11",
       "name": "V4 motor",
@@ -404,7 +418,7 @@
       "updatedAt": "2026-12-23T11:10:11Z",
       "image": "ders-3-2.webp",
       "alt": "Yakın plan buji. Orta elektrot ile şasi elektrodu arasında mavi beyaz bir kıvılcım çakıyor.",
-      "chapter": "Ateşleme",
+      "chapter": "Ateşleme ve elektrik",
       "file": "ders-3-2-atesleme-avansi.html",
       "model": true,
       "json": "content/ders-3-2.json",
@@ -417,7 +431,7 @@
       "updatedAt": "2026-12-23T10:58:41Z",
       "image": "ders-3-1.webp",
       "alt": "CDI kutusu ve soketi, buji kablosu takılı ateşleme bobini ve bir buji.",
-      "chapter": "Ateşleme",
+      "chapter": "Ateşleme ve elektrik",
       "file": "ders-3-1-cdi-atesleme.html",
       "model": true,
       "json": "content/ders-3-1.json",

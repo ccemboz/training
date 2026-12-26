@@ -1,0 +1,56 @@
+{
+  "code": "3.3",
+  "name": "Şarj, akü ve marş",
+  "desc": "Marşa bas, akımın aküden kranka yolunu izle. Alternatörün, regülatörün ve akünün içini gör, arızayı multimetreyle bul.",
+  "lead": "Marşa basınca elektrik nereden gelir, sonra nereye gider?",
+  "title": "Akımın yolunu izle",
+  "paragraphs": [
+    "Marş düğmesi yalnız röleyi çeker. Röle akünün büyük akımını marş motoruna ulaştırır, dişliler ve tek yönlü kavrama krankı çevirir.",
+    "Motor çalışınca elektriği alternatör üretir. Dönen mıknatıslar bobinlerde akım doğurur, devir arttıkça üretim büyür.",
+    "Regülatör (konjektör) akımı doğrultur ve gerilimi yaklaşık 14,4 voltta tutar. Üretim yetmezse farkı akü öder.",
+    "Start-stop sisteminde alternatör aynı zamanda marş motorudur. Işıkta motor stop eder, gaz verince sessizce çalışır."
+  ],
+  "image": "ders-3-3.webp",
+  "alt": "Kesilmiş marş motoru, ara dişli, tek yönlü kavrama, krank, marş rölesi ve akü.",
+  "exercise": "Multimetre deneyinde “Alternatör üretmiyor” arızasını seç ve üç anda da ölç. Hangi ölçüm arızayı ele veriyor?",
+  "note": "Gerilim aralıkları kaynaklıdır. Güç, akım ve park süresi örnek bir motosiklet için hesaplandı.",
+  "sources": [
+    [
+      "Şarj sisteminin temelleri · Motorcycle Cruiser",
+      "https://motorcyclecruiser.com/how-it-works-charging-system-fundamentals"
+    ],
+    [
+      "Stator ve regülatör nasıl ölçülür? · RevZilla",
+      "https://www.revzilla.com/common-tread/how-to-test-your-motorcycles-stator-and-regulator-rectifier"
+    ],
+    [
+      "Alternatör gücü ve regülatör gerilimi · AGVSPORT",
+      "https://agvsport.com/?p=7889"
+    ],
+    [
+      "Regülatör tipleri · MTP Racing",
+      "https://mtp-racing.de/voltage-regulator-blog"
+    ],
+    [
+      "Start-stop sistemi · Honda",
+      "https://global.honda/en/tech/Idling_Stop_System/"
+    ],
+    [
+      "PCX’in alternatörlü marşı · Honda teknik yazısı",
+      "https://global.honda/en/technical-review/PDF/022-2/22-2_78e.pdf"
+    ],
+    [
+      "Lityum ve kurşun akü · Battery Tender",
+      "https://www.batterytender.com/blogs/battery-tender-blog/lithium-vs-lead-acid-motorcycle-batteries-complete-comparison"
+    ],
+    [
+      "Akü ve soğuk hava · Partzilla",
+      "https://www.partzilla.com/blog/guide/to/cold/weather/powersports/batteries"
+    ],
+    [
+      "Takviye kablosu sırası · Harley-Davidson",
+      "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190682049070495438/BLAISE/376985/en_US?nid=6099"
+    ]
+  ],
+  "updatedAt": "2026-12-25T23:16:05Z"
+}
