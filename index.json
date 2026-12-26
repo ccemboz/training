@@ -1,5 +1,5 @@
 {
-  "latest": "3.3",
+  "latest": "3.4",
   "chapters": [
     [
       "Motor",
@@ -32,7 +32,8 @@
       [
         "CDI ateşleme",
         "Ateşleme avansı",
-        "Şarj, akü ve marş"
+        "Şarj, akü ve marş",
+        "Elektronik ağ, gösterge ve aydınlatma"
       ]
     ],
     [
@@ -99,6 +100,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "3.4",
+      "name": "Elektronik ağ, gösterge ve aydınlatma",
+      "desc": "CAN hattındaki mesajı izle, göstergeyi katmanlarına ayır. Farı virajda, sinyalleri sert frende dene.",
+      "updatedAt": "2026-12-26T06:25:52Z",
+      "image": "ders-3-4.webp",
+      "alt": "Saydam bir motosiklette bükümlü CAN hattı, ECU, IMU, ABS ünitesi, gösterge ve far.",
+      "chapter": "Ateşleme ve elektrik",
+      "file": "ders-3-4-elektronik-ag.html",
+      "model": true,
+      "json": "content/ders-3-4.json",
+      "search": "Elektronik ağ, gösterge ve aydınlatma CAN hattındaki mesajı izle, göstergeyi katmanlarına ayır. Farı virajda, sinyalleri sert frende dene. Motosikletin parçaları birbiriyle nasıl konuşur? Mesajı hatta izle CAN hattında bütün elektronik parçalar aynı iki tele bağlıdır. Biri konuşur, hepsi duyar, işine yarayan kullanır. TFT göstergede ışık arkadaki LED’lerden gelir. Sıvı kristal ışığı geçirir ya da keser, renk şeritleri ona rengini verir. Viraj aydınlatmasında IMU yatışı bildirir ve içeri bakan LED’ler sırayla yanar. Sabit far yatınca virajın dışına bakar. Smart Key (Akıllı Anahtar) cepten çıkmadan tanınır. Acil fren sinyali (ESS) sert frende dört sinyali hızla çaktırır."
+    },
     {
       "code": "3.3",
       "name": "Şarj, akü ve marş",

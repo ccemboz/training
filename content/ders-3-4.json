@@ -1,0 +1,56 @@
+{
+  "code": "3.4",
+  "name": "Elektronik ağ, gösterge ve aydınlatma",
+  "desc": "CAN hattındaki mesajı izle, göstergeyi katmanlarına ayır. Farı virajda, sinyalleri sert frende dene.",
+  "lead": "Motosikletin parçaları birbiriyle nasıl konuşur?",
+  "title": "Mesajı hatta izle",
+  "paragraphs": [
+    "CAN hattında bütün elektronik parçalar aynı iki tele bağlıdır. Biri konuşur, hepsi duyar, işine yarayan kullanır.",
+    "TFT göstergede ışık arkadaki LED’lerden gelir. Sıvı kristal ışığı geçirir ya da keser, renk şeritleri ona rengini verir.",
+    "Viraj aydınlatmasında IMU yatışı bildirir ve içeri bakan LED’ler sırayla yanar. Sabit far yatınca virajın dışına bakar.",
+    "Smart Key (Akıllı Anahtar) cepten çıkmadan tanınır. Acil fren sinyali (ESS) sert frende dört sinyali hızla çaktırır."
+  ],
+  "image": "ders-3-4.webp",
+  "alt": "Saydam bir motosiklette bükümlü CAN hattı, ECU, IMU, ABS ünitesi, gösterge ve far.",
+  "exercise": "Virajda ışık deneyinde 30 derece yatışta hızı değiştir. Sabit farla durabileceğin kadar gördüğün en yüksek hız kaç?",
+  "note": "Acil fren sinyalinin hız sınırı ve gösterge ışıkları kaynaklıdır. Tel sayısı ve ışık mesafesi örnek hesaptır.",
+  "sources": [
+    [
+      "Motosiklette CAN hattı · Bennetts",
+      "https://www.bennetts.co.uk/bikesocial/news-and-views/advice/bike-maintenance/motorcycle-can-bus-explained"
+    ],
+    [
+      "CAN hattının yapısı · Wikipedia",
+      "https://en.wikipedia.org/wiki/CAN_bus"
+    ],
+    [
+      "CAN’lı motosiklete aksesuar · Motorcycle.com",
+      "https://blog.motorcycle.com/features/canbus-and-motorcycles.html"
+    ],
+    [
+      "Matrix LED far · Gear Patrol",
+      "https://www.gearpatrol.com/motorcycles/2025-yamaha-tracer-9-gt-plus-gp100/"
+    ],
+    [
+      "Viraj aydınlatması nasıl çalışır? · Eagle Lights",
+      "https://eaglelights.com/blogs/ride-life/adaptive-motorcycle-headlights-how-lean-sensitive-lighting-is-changing-night-riding"
+    ],
+    [
+      "Acil fren sinyali · Honda",
+      "https://global.honda/en/motorcycle-aftersales/plusone/202407.html"
+    ],
+    [
+      "Gösterge ışıkları · Honda",
+      "https://global.honda/en/motorcycle-aftersales/plusone/202412.html"
+    ],
+    [
+      "Gösterge ışıkları · RAC",
+      "https://www.rac.co.uk/drive/advice/motorbikes/motorbike-warning-lights-what-they-mean-and-you-need-to-do"
+    ],
+    [
+      "Smart Key pili · Honda kullanım kitabı",
+      "https://webom.hondamotopub.com/webom/HMEE/MKR241/html/GMT028001.html"
+    ]
+  ],
+  "updatedAt": "2026-12-26T06:25:52Z"
+}

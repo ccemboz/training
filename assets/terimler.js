@@ -145,7 +145,7 @@ Direkt enjeksiyon|Direct injection|Yakıtın emme kanalına değil silindirin i�
 Çift enjektör|Dual injectors|Silindir başına iki enjektör kullanılan düzen. İkincisi yüksek devirde ve geniş gazda çalışır.|2.2
 Yakıt pompası|Fuel pump|Depodaki yakıtı hatta basınçla gönderir.|2.2
 Basınç regülatörü|Pressure regulator|Yakıt hattındaki basıncı sabit tutar, fazlasını depoya döndürür.|2.2
-ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşlemeyi ve elektronik gazı yöneten kutu.|2.2,2.3,3.1,3.2,4.4,4.6,3.3
+ECU (motor bilgisayarı)|Engine control unit|Sensörleri okuyup yakıtı, ateşlemeyi ve elektronik gazı yöneten kutu.|2.2,2.3,3.1,3.2,4.4,4.6,3.3,3.4
 Yakıt haritası|Fuel map|Her devir ve yük için temel püskürtme süresini tutan tablo.|2.2
 Lambda (λ)|Lambda|Giren havanın, yakıtı tam yakmak için gereken havaya oranı. 1 tam dengedir.|2.2,2.5
 Lambda sensörü|Oxygen sensor|Egzozdaki oksijeni ölçer. ECU karışımı buna göre düzeltir.|2.2,2.5
@@ -394,7 +394,7 @@ Hidrolik modül|ABS modulator|ABS’nin valflerini, pompasını ve elektronik ka
 Slip (kayma oranı)|Slip ratio|Tekerleğin dönüş hızı ile motosikletin hızı arasındaki yüzde fark.|9.4,4.1,4.2,4.5,5.2,10.3
 Kombine fren (CBS)|Combined braking system|Tek manetle ya da pedalla iki tekerleği birlikte frenleyen sistem.|9.4,10.1
 Brake-by-wire (elektronik kumandalı fren)|Brake-by-wire|Manetin basıncını ölçüp kaliperi elektrikle çalıştıran fren.|9.4
-IMU (atalet ölçüm birimi)|Inertial measurement unit|Motosikletin ivmesini ve dönüşünü ölçen sensör kutusu.|10.1,10.2,10.3,10.4,10.5,7.4
+IMU (atalet ölçüm birimi)|Inertial measurement unit|Motosikletin ivmesini ve dönüşünü ölçen sensör kutusu.|10.1,10.2,10.3,10.4,10.5,7.4,3.4
 İvmeölçer|Accelerometer|Hızlanmayı, yavaşlamayı ve yer çekimini hisseden sensör.|10.1
 Jiroskop|Gyroscope|Dönüş hızını ölçen sensör.|10.1
 Yatış|Roll|Motosikletin sağa sola yatması.|10.1
@@ -406,7 +406,7 @@ Viraj ABS’si|Cornering ABS|Yatış açısını bilip fren basıncını virajda
 Tutuş dairesi|Friction circle|Lastiğin yana tutunma ile fren ya da gaz arasında paylaştığı toplam tutuş.|10.2
 Stand-up etkisi (doğrulma)|Stand-up effect|Yatıkken frene basınca motosikletin dikleşmek istemesi.|10.2
 Trail braking (viraja frenle girme)|Trail braking|Freni yatarken yavaş yavaş bırakarak viraja girme tekniği.|10.2
-Viraj aydınlatması|Cornering lights|Yatışa göre virajın içini aydınlatan far ya da ek LED’ler.|10.2,10.1
+Viraj aydınlatması|Cornering lights|Yatışa göre virajın içini aydınlatan far ya da ek LED’ler.|10.2,10.1,3.4
 Çekiş kontrolü|Traction control|Arka tekerlek patinaj yapınca motor torkunu kısan sistem.|10.3,2.3,10.1,10.2,10.4
 Patinaj|Wheelspin|Tekerleğin yoldan hızlı dönmesi.|10.3,4.1,4.3,10.1,10.4
 Kayma kontrolü (slide control)|Slide control|Arkanın virajda yana açılmasını sınırlayan sistem.|10.3
@@ -469,7 +469,7 @@ Homologasyon|Homologation, type approval|Bir parçanın ya da motosikletin yolda
 Karbonmonoksit (CO)|Carbon monoxide|Eksik yanmadan çıkan renksiz, kokusuz ve zehirli gaz.|2.5
 Hidrokarbon (HC)|Hydrocarbon|Egzozdan çıkan yanmamış yakıt.|2.5
 Azot oksit (NOx)|Nitrogen oxides|Yüksek sıcaklıkta azotla oksijenin birleşmesinden doğan zararlı gazlar.|2.5
-OBD|On-board diagnostics|Motosikletin kendi arızalarını izleyip kaydeden sistemi. Arıza kodu buradan okunur.|2.5
+OBD|On-board diagnostics|Motosikletin kendi arızalarını izleyip kaydeden sistemi. Arıza kodu buradan okunur.|2.5,3.4
 Servo|Servo motor|Bir parçayı istenen açıya çevirip orada tutan küçük elektrik motoru.|2.5
 Euro 5+|Euro 5+|Avrupa’daki güncel motosiklet emisyon kuralı. Sistemin arızasını ve kullanım içindeki dayanıklılığını da denetler.|2.5
 Alternatör|Alternator|Motor dönerken elektrik üreten parça. Dönen mıknatıs ile sabit sargıdan oluşur.|3.3
@@ -489,11 +489,21 @@ Regülatör (konjektör)|Regulator-rectifier|Alternatörün dalgalı akımını 
 Lityum akü|Lithium-ion starter battery|Kurşun aküden çok daha hafif akü. Uygun şarj cihazı ister.|3.3
 Marş motoru|Starter motor|Motoru çalıştırmak için krankı çeviren elektrik motoru.|3.3
 Start-stop|Idling stop, start-stop|Motosiklet durunca motoru durduran, gaz verince yeniden çalıştıran sistem.|3.3
-CAN hattı|CAN bus|Motosikletteki bilgisayarların aynı iki tel üzerinden konuştuğu ağ.|10.
-Arıza kodu|Diagnostic trouble code, OBD|Bilgisayarın hafızaya yazdığı ve teşhis cihazıyla okunan hata.|10.
-TFT gösterge|TFT display|Renkli ekranlı gösterge.|10.
-Smart Key (Akıllı Anahtar)|Smart Key|Cebinden çıkarmadan kontağı açmanı sağlayan elektronik anahtar.|10.
-Emergency Stop Signal (ESS)|Emergency Stop Signal|Ani frende flaşörleri hızla yakan acil durum fren sinyali.|10.
+CAN hattı|CAN bus|Motosikletteki bilgisayarların aynı iki tel üzerinden konuştuğu ağ.|3.4
+Acil fren sinyali (ESS)|Emergency Stop Signal|Yüksek hızda çok sert fren yapılınca dört sinyali kendiliğinden hızla yakıp söndüren uyarı.|3.4
+Bükümlü tel çifti|Twisted pair|Paraziti azaltmak için birbirine sarılmış iki tel. CAN hattı böyle yapılır.|3.4
+Kablo demeti|Wiring harness|Motosikletin bütün tellerini bir arada taşıyan bağ.|3.4
+Sıvı kristal (LCD)|Liquid crystal display|Ekranda ışığı nokta nokta geçiren ya da kesen katman. Kendisi ışık vermez.|3.4
+Matrix LED far|Matrix LED headlight|Onlarca LED’den oluşan ve karşıdan gelene bakan bölümünü kendisi söndüren far.|3.4
+Halojen ampul|Halogen bulb|Isınan telin ışık verdiği klasik far ampulü.|3.4
+Uzun far|High beam|Uzağı aydınlatan far. Göstergede mavi ışıkla belli olur.|3.4
+Kısa far|Low beam|Karşıdakinin gözünü almadan yakını aydınlatan far.|3.4
+Dörtlü sinyal|Hazard lights|Dört sinyalin birden yanıp sönmesi. Tehlike uyarısıdır.|3.4
+Motor arıza lambası (MIL)|Malfunction indicator lamp|Motor yönetiminde arıza olduğunu gösteren sarı lamba. Yanıp sönüyorsa dur.|3.4
+Immobilizer|Immobiliser, HISS|Kayıtlı anahtar tanınmadan motorun çalışmasını engelleyen sistem.|3.4
+Arıza kodu|Diagnostic trouble code, OBD|Bilgisayarın hafızaya yazdığı ve teşhis cihazıyla okunan hata.|3.4
+TFT gösterge|TFT display|Renkli ekranlı gösterge.|3.4
+Smart Key (Akıllı Anahtar)|Smart Key|Cebinden çıkarmadan kontağı açmanı sağlayan elektronik anahtar.|3.4
 Rejeneratif fren|Regenerative braking|Yavaşlarken elektrik motorunun bataryayı şarj etmesi.|10.
 Telelever|Telelever|BMW’nin fren kuvvetini ayrı bir kolla karşılayan ve dalmayı azaltan ön süspansiyonu.|7.
 `;
