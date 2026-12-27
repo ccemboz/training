@@ -67,7 +67,8 @@
         "Ön amortisör: geleneksel ve ters (USD)",
         "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
         "Gidon amortisörü",
-        "Yarı aktif süspansiyon"
+        "Yarı aktif süspansiyon",
+        "Alternatif ön takımlar"
       ]
     ],
     [
@@ -141,6 +142,7 @@
     "7.2": "ders-7-2-arka-amortisor.html",
     "7.3": "ders-7-3-gidon-amortisoru.html",
     "7.4": "ders-7-4-yari-aktif-suspansiyon.html",
+    "7.5": "ders-7-5-alternatif-on-takimlar.html",
     "8.1": "ders-8-1-lastik-yapisi.html",
     "8.2": "ders-8-2-hamur-desen.html",
     "8.3": "ders-8-3-jantlar.html",

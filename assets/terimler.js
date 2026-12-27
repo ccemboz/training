@@ -324,7 +324,7 @@ Bobin (selenoid)|Solenoid|Akım verilince manyetik alanla içindeki parçayı ç
 Strok sensörü|Stroke sensor|Süspansiyonun ne kadar sıkıştığını ölçer.|7.4
 Skyhook|Skyhook|Gövdeyi gökyüzüne asılıymış gibi stabil tutmayı hedefleyen kontrol yöntemi.|7.4
 Adaptive ride height (otomatik yükseklik)|Adaptive ride height|Motosiklet durunca alçalan, kalkınca yeniden yükselen süspansiyon.|7.4
-Dalma|Dive|Fren yapınca ön amortisörün kısalması ve ön tarafın alçalması.|7.1,7.4,6.2
+Dalma|Dive|Fren yapınca ön amortisörün kısalması ve ön tarafın alçalması.|7.1,7.4,6.2,7.5
 Karkas|Carcass|Lastiğin yükünü taşıyan iplikli iskelet.|8.1,8.2
 Kuşak|Belt|Sırtın altında lastiğin biçimini koruyan kat. Radyal lastikte çoğunlukla çeliktendir.|8.1,8.2,9.4
 Topuk teli|Bead wire|Lastiği janta kilitleyen çelik tel demeti.|8.1
@@ -527,7 +527,15 @@ Seri hibrit|Series hybrid|Benzinli motorun yalnız jeneratörü çevirdiği, tek
 Seri-paralel hibrit|Series-parallel hybrid|Hıza ve gaza göre seri ya da paralel çalışabilen düzen.|11.2
 e-boost|e-boost|Elektrik motorunun gücünü birkaç saniyeliğine yükselten düğme. Kawasaki’nin adıdır.|11.2
 Jeneratör|Generator|Dönme hareketinden elektrik üreten makine. Elektrik motoru ters çalışınca jeneratör olur.|11.2,11.1
-Telelever|Telelever|BMW’nin fren kuvvetini ayrı bir kolla karşılayan ve dalmayı azaltan ön süspansiyonu.|7.
+Telelever|Telelever|BMW’nin ön takımı. A biçimli kol fren kuvvetini şasiye taşır, ön bacaklar yalnız yön verir, dalma azalır.|7.5
+Duolever|Duolever|BMW’nin double wishbone ön takımına verdiği ad. K serisinde kullanılır.|7.5
+Double wishbone|Double wishbone|Ön tekeri taşıyan parçanın üst ve alt iki kolla şasiye bağlandığı düzen. Honda Gold Wing’de kullanılır.|7.5
+Dalma önleme (anti-dive)|Anti-dive|Fren kuvvetini kollarla karşılayıp ön tarafın alçalmasını azaltan geometri.|7.5
+Küresel mafsal|Ball joint|Her yöne dönebilen bilyeli bağlantı. Kolu ön takıma bağlar.|7.5
+Göbekten yönlendirme|Hub-centre steering|Dönme ekseni ön tekerin göbeğinde olan, tekeri salıncakla taşıyan düzen.|7.5
+Üç tekerli|Leaning three-wheeler|Önünde iki teker olan ve motosiklet gibi yatan araç.|7.5
+LMW|Leaning Multi Wheel|Yamaha’nın birlikte yatan çok tekerli düzenine verdiği ad. Tricity ve Niken’de vardır.|7.5
+Yatma kilidi|Roll lock, tilt lock|Üç tekerlinin düşük hızda dik kalmasını sağlayan kilit.|7.5
 `;
  const BOLUM=['','Motor','Hava ve yakıt','Ateşleme ve elektrik','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği','Elektrikli ve hibrit'];
  const sade=s=>s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').trim();

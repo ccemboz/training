@@ -1,0 +1,56 @@
+{
+  "code": "7.5",
+  "name": "Alternatif ön takımlar",
+  "desc": "Telelever, double wishbone ve üç tekerli düzeni çalıştır. Aynı frende kimin ne kadar daldığını yan yana gör.",
+  "lead": "Ön teker başka nasıl bağlanır?",
+  "title": "Fren kuvvetinin yolunu değiştir",
+  "paragraphs": [
+    "Klasik ön amortisör yön verir, darbeyi yutar ve fren kuvvetini taşır. Üç işi birden yaptığı için sert frende dalar.",
+    "Telelever’de A biçimli kol fren kuvvetinin çoğunu şasiye götürür. Ön bacaklar yalnız yön verir, darbeyi ortadaki tek amortisör yutar.",
+    "Double wishbone’da iki kol tekeri neredeyse düz yukarı götürür. BMW Duolever ve Honda Gold Wing bu düzeni kullanır.",
+    "Üç tekerlide bağlantı kolları yatarken paralelkenara döner. Bir ön teker kayınca öteki tutunabilir."
+  ],
+  "image": "ders-7-5.webp",
+  "alt": "Turuncu A biçimli kolu ve ortak amortisörü görünen Telelever ön takım.",
+  "exercise": "Kolun açısı deneyinde dalmanın tam sıfır olduğu noktayı bul. Üreticiler neden orada durmuyor?",
+  "note": "Düzenlerin tarihi ve modelleri kaynaklıdır. Dalma ve teker yolu modelin geometrisinden hesaplanır.",
+  "sources": [
+    [
+      "Telelever, Duolever ve EVO Telelever · Motofomo",
+      "https://motofomo.com/?p=12724"
+    ],
+    [
+      "Telelever · BMW Motorrad",
+      "https://www.bmw-motorrad.com.au/en/experience/detail/suspension/telelever.html"
+    ],
+    [
+      "Duolever · BMW Motorrad",
+      "https://www.bmwmotorcycles.com/en/engineering/detail/suspension/duolever.html"
+    ],
+    [
+      "EVO Telelever’in farkı · Rider",
+      "https://ridermagazine.com/2024-bmw-r-1300-gs-review-first-ride/"
+    ],
+    [
+      "Gold Wing’in double wishbone süspansiyonu · Honda R&D",
+      "https://global.honda/en/technical-review/PDF/030-2/30-2_44e.pdf"
+    ],
+    [
+      "Gold Wing’de ne kazandırdı? · Rider",
+      "https://ridermagazine.com/2017/10/24/2018-honda-gold-wing-first-ride-review/"
+    ],
+    [
+      "LMW düzeni · Yamaha",
+      "https://global.yamaha-motor.com/about/technology/chassis_hulls/005/"
+    ],
+    [
+      "Göbekten yönlendirme, Bimota Tesi · Wikipedia",
+      "https://en.wikipedia.org/wiki/Bimota_Tesi"
+    ],
+    [
+      "Piaggio MP3’ün yatma kilidi · Cycle Canada",
+      "https://www.cyclecanadaweb.com/?p=121"
+    ]
+  ],
+  "updatedAt": "2026-12-27T20:33:08Z"
+}

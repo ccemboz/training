@@ -1,5 +1,5 @@
 {
-  "latest": "3.4",
+  "latest": "7.5",
   "chapters": [
     [
       "Motor",
@@ -68,7 +68,8 @@
         "Ön amortisör: geleneksel ve ters (USD)",
         "Arka amortisör: doğrudan, Pro-Link, Unit Pro-Link",
         "Gidon amortisörü",
-        "Yarı aktif süspansiyon"
+        "Yarı aktif süspansiyon",
+        "Alternatif ön takımlar"
       ]
     ],
     [
@@ -107,6 +108,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "7.5",
+      "name": "Alternatif ön takımlar",
+      "desc": "Telelever, double wishbone ve üç tekerli düzeni çalıştır. Aynı frende kimin ne kadar daldığını yan yana gör.",
+      "updatedAt": "2026-12-27T20:33:08Z",
+      "image": "ders-7-5.webp",
+      "alt": "Turuncu A biçimli kolu ve ortak amortisörü görünen Telelever ön takım.",
+      "chapter": "Süspansiyon",
+      "file": "ders-7-5-alternatif-on-takimlar.html",
+      "model": true,
+      "json": "content/ders-7-5.json",
+      "search": "Alternatif ön takımlar Telelever, double wishbone ve üç tekerli düzeni çalıştır. Aynı frende kimin ne kadar daldığını yan yana gör. Ön teker başka nasıl bağlanır? Fren kuvvetinin yolunu değiştir Klasik ön amortisör yön verir, darbeyi yutar ve fren kuvvetini taşır. Üç işi birden yaptığı için sert frende dalar. Telelever’de A biçimli kol fren kuvvetinin çoğunu şasiye götürür. Ön bacaklar yalnız yön verir, darbeyi ortadaki tek amortisör yutar. Double wishbone’da iki kol tekeri neredeyse düz yukarı götürür. BMW Duolever ve Honda Gold Wing bu düzeni kullanır. Üç tekerlide bağlantı kolları yatarken paralelkenara döner. Bir ön teker kayınca öteki tutunabilir."
+    },
     {
       "code": "3.4",
       "name": "Elektronik ağ, gösterge ve aydınlatma",
