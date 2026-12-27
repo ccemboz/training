@@ -269,9 +269,9 @@ Orta mil|Steering stem|Furşun içinden geçen ve alt ile üst mesneti birleşti
 Ayar somunu|Steering stem nut|Furş rulmanının boşluğunu alan somun.|6.2
 Alt ve üst mesnet|Triple clamps|Ön amortisör borularını tutan ve furştaki mile bağlayan iki parça.|6.2,7.1
 Direksiyon ekseni|Steering axis|Ön takımın çevresinde döndüğü hayalî çizgi.|6.2,10.2
-Kaster açısı|Rake|Direksiyon ekseni ile düşey arasındaki açı.|6.2,1.1,2.1,6.1,7.1
+Kaster açısı|Rake|Direksiyon ekseni ile düşey arasındaki açı.|6.2,1.1,2.1,6.1,6.4,7.1
 Ofset|Offset|Ön aksın direksiyon eksenine dik uzaklığı.|6.2
-İz mesafesi (trail)|Trail|Direksiyon ekseninin yeri kestiği nokta ile lastiğin yere değdiği yerin ortası arasındaki yatay mesafe.|6.2,1.1,2.1,6.1,7.1,7.3,10.2
+İz mesafesi (trail)|Trail|Direksiyon ekseninin yeri kestiği nokta ile lastiğin yere değdiği yerin ortası arasındaki yatay mesafe.|6.2,1.1,2.1,6.1,6.4,7.1,7.3,10.2
 Temas izi|Contact patch|Lastiğin yola bastığı alan.|8.1
 Aks|Axle|Tekerleğin üzerinde döndüğü mil.|6.2,5.1,5.2,6.1,6.3,7.1,7.3,8.3,9.1,9.4
 Dingil mesafesi|Wheelbase|Ön ve arka aks arasındaki mesafe.|6.2,6.3,1.4,5.2,10.4
@@ -317,7 +317,9 @@ Süspansiyon oranı|Motion ratio|Tekerleğin hareketinin amortisörün hareketin
 Azot haznesi|Nitrogen reservoir|Yağı basınç altında tutup kabarcık oluşmasını önleyen gazlı bölme.|7.2
 Gidon amortisörü|Steering damper|Gidonun ani savrulmasına yağla direnen küçük amortisör.|7.3,8.1,7.4
 Gidon çırpması|Tank slapper|Gidonun hızla iki dayanak arasında gidip gelmesi.|7.3
-Yalpa|Weave|Motosikletin arkası da dahil yılan gibi kıvrılması. Genelde yüksek hızda görülür.|7.3,1.3,1.5
+Elektronik direksiyon desteği (EPS)|Electric power steering|Gidonun miline bağlı elektrik motoru. Yavaşken çevirmeye yardım eder, hızlıyken savrulmaya direnir.|7.3
+Tork sensörü|Torque sensor|Bir mile uygulanan döndürme kuvvetini ölçen sensör.|7.3
+Yalpa|Weave|Motosikletin arkası da dahil yılan gibi kıvrılması. Genelde yüksek hızda görülür.|7.3,1.3,1.5,6.4
 Yarı aktif süspansiyon|Semi-active suspension|Sönümlemeyi elektrikli valfle yol boyunca değiştiren süspansiyon.|7.4,10.1
 İğne valf|Needle valve|Yağın geçtiği aralığı ince ucuyla daraltan valf.|7.4
 Bobin (selenoid)|Solenoid|Akım verilince manyetik alanla içindeki parçayı çeken sargı.|7.4,1.3,1.5,2.2,3.1,9.4
@@ -429,8 +431,19 @@ Acil fren desteği|Emergency brake assist|Sürücü yeterince sert basmazsa fren
 Grup sürüşü desteği|Group ride assist|Çapraz dizilişte giden grupta doğru motosikleti takip eder.|10.5
 eCall (acil çağrı)|eCall|Kazayı algılayıp konumu çağrı merkezine bildiren sistem.|10.5
 Hava yastıklı mont|Airbag jacket|Düşüşte şişip gövdeyi koruyan mont ya da yelek.|10.5
-Karenaj|Fairing|Gövdeyi saran ve rüzgârı yönlendiren plastik parçalar.|10.
-Mono kapak|Seat cowl|Yolcu selesinin yerine takılan kapak.|6.
+Karenaj|Fairing|Gövdeyi saran ve rüzgârı yönlendiren parçalar. Plastik, cam elyafı ya da karbondan yapılır.|6.4
+Siper|Windscreen|Önde duran, havayı sürücünün üstüne yönlendiren saydam parça.|6.4
+Rüzgâr türbülansı|Buffeting|Siperin kenarından kopan girdapların kaskı sallaması.|6.4
+Hava direnci|Aerodynamic drag|Havanın harekete karşı koyduğu kuvvet. Hızın karesiyle artar.|6.4
+Direnç alanı (CdA)|Drag area|Önden görünen yüzey ile biçim katsayısının çarpımı. Küçükse aynı hız için daha az güç gerekir.|6.4
+Girdap bölgesi|Wake|Motosikletin arkasında kalan, onu geri çeken karışık hava.|6.4
+Topcase|Top case|Arkaya, selenin gerisine takılan üst çanta.|6.4
+Yan çanta|Pannier, side case|Arka tekerin iki yanına takılan çanta.|6.4
+ABS plastik|ABS plastic|Seri üretim karenajda yaygın kullanılan, esneyebilen plastik. Fren sistemindeki ABS ile ilgisi yoktur.|6.4
+Cam elyafı|Fiberglass|Reçineyle sertleştirilmiş cam lifleri. Yarış karenajında yaygındır, kolay onarılır.|6.4
+Karbon fiber|Carbon fibre|Reçineyle sertleştirilmiş karbon lifleri. Çok hafif ve serttir, darbede kırılır.|6.4
+Aramid (Kevlar)|Aramid, Kevlar|Darbeye ve sürtünmeye dayanıklı sarı lif. Göçer ama kolay yırtılmaz.|6.4
+Mono kapak|Seat cowl|Yolcu selesinin yerine takılan kapak.|6.4
 Değişken supap zamanlaması|Variable valve timing, VVT|Supapların açılma zamanını ya da miktarını devre göre değiştiren sistem.|1.9,1.1
 VTEC|VTEC|Honda’nın değişken supap sistemi. Motosikletteki bilinen uygulamasında düşük devirde silindir başına iki, yüksek devirde dört supap çalışır.|1.9
 Faz değiştirici|Cam phaser|Zincir dişlisi ile eksantrik mili arasındaki parça. Mili dişliye göre birkaç derece çevirip supap zamanını erkene ya da geçe kaydırır.|1.9
@@ -442,7 +455,8 @@ Kam profili|Cam profile|Kamın dıştan görünen biçimi. Supabın ne kadar, ne
 Supap açılması|Valve lift|Supabın yuvasından kaç mm uzaklaştığı.|1.9
 Merkezkaç kuvveti|Centrifugal force|Dönen parçayı dışarı doğru iten kuvvet. Devrin karesiyle artar.|1.9
 Desmodromik supap|Desmodromic valve|Supabı yayla değil, ikinci bir kamla kapatan düzen. Ducati ile özdeşleşmiştir.|1.
-Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.,1.11
+Ters dönen krank|Counter-rotating crankshaft|Tekerleklerin tersine dönen krank. Motosikletin yatmaya direncini ve ön tarafın kalkma isteğini azaltır.|1.5,1.11
+Ara mil|Jackshaft, idler shaft|İki dişli arasına giren ve dönüş yönünü bir kez daha çeviren mil.|1.5
 Turbo|Turbocharger|Egzoz gazının döndürdüğü, motora basınçlı hava gönderen kompresör.|2.4
 Süperşarj|Supercharger|Gücünü kranktan alan kompresör.|2.4
 Elektrikli kompresör|Electric compressor|Havayı krankın devrinden bağımsız, elektrik motoruyla sıkıştıran kompresör.|2.4

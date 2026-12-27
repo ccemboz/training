@@ -1,5 +1,5 @@
 {
-  "latest": "7.5",
+  "latest": "7.3",
   "chapters": [
     [
       "Motor",
@@ -59,7 +59,8 @@
       [
         "Şasi tipleri",
         "Furş, kaster açısı ve iz mesafesi",
-        "Salıncak"
+        "Salıncak",
+        "Karenaj ve aerodinamik"
       ]
     ],
     [
@@ -108,6 +109,45 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "7.3",
+      "name": "Gidon amortisörü",
+      "desc": "Gidonu çevir, amortisörün içinde yağın nereden geçtiğini gör. Bir tümsekten sonra sallanmanın neden büyüdüğünü ve nasıl söndüğünü dene.",
+      "updatedAt": "2026-12-27T21:09:22Z",
+      "image": "ders-7-3.webp",
+      "alt": "Turuncu şasiye kelepçeyle bağlı altın renkli gidon amortisörü. Milinin ucu siyah üst mesnete bağlanıyor.",
+      "chapter": "Süspansiyon",
+      "file": "ders-7-3-gidon-amortisoru.html",
+      "model": true,
+      "json": "content/ders-7-3.json",
+      "search": "Gidon amortisörü Gidonu çevir, amortisörün içinde yağın nereden geçtiğini gör. Bir tümsekten sonra sallanmanın neden büyüdüğünü ve nasıl söndüğünü dene. Gidon neden kendi kendine bir sağa bir sola sallanmaya başlar? Gidonun hızını kim keser? Bir tümsek ön tekerleği yana iter. Lastik onu düzeltirken ortayı geçip öbür yana taşar. Her taşma bir öncekinden büyükse gidon çırpmaya başlar. Gidon amortisörü gidonun hızlı dönmesine direnir. İçindeki yağ dar bir geçitten geçmek zorundadır. Ayar vidası bu geçidi kısar ya da açar. Sert ayar savrulmayı keser ama gidonu ağırlaştırır. Elektronik tip valfi hıza ve hızlanmaya göre ayarlar, yavaşken gidon hafif kalır. Bütün motosikletin kıvrıldığı yavaş harekete yalpa denir. Klasik gidon amortisörü yalpayı çözmez. Yeni başlayan bir sallanmada önce lastiğe ve furş rulmanına bakılır. Elektronik direksiyon desteği (EPS) gidona elektrik motoruyla yardım eder. Hızlanınca aynı motor savrulmaya direnir. Yamaha 2022’de prototipini motokros yarışlarında denedi."
+    },
+    {
+      "code": "6.4",
+      "name": "Karenaj ve aerodinamik",
+      "desc": "Karenajı tak çıkar, havanın yolunu izle. Siperin boyunu, yan rüzgârı, çantanın etkisini ve karenaj malzemelerini dene.",
+      "updatedAt": "2026-12-27T21:09:22Z",
+      "image": "ders-6-4.webp",
+      "alt": "Yanında turuncu plastik, cam elyafı, karbon ve aramid örnekleri duran turuncu ön karenaj ve saydam siper.",
+      "chapter": "Şasi ve geometri",
+      "file": "ders-6-4-karenaj-aerodinamik.html",
+      "model": true,
+      "json": "content/ders-6-4.json",
+      "search": "Karenaj ve aerodinamik Karenajı tak çıkar, havanın yolunu izle. Siperin boyunu, yan rüzgârı, çantanın etkisini ve karenaj malzemelerini dene. Hızlandıkça seni tutan ne? Havanın yolunu izle Hız iki katına çıkınca hava direnci dört katına, onu yenmek için gereken güç sekiz katına çıkar. Karenaj havayı yana ve yukarı ayırır, arkadaki girdap bölgesini küçültür. Siperin üst kenarından girdaplar kopar. Kaska denk gelirse kafan sallanır, buna rüzgâr türbülansı denir. Siperi kısaltmak ya da uzatmak girdabı kaskın dışına taşır. Çantanın ağırlığı arkayı çökertir, kaster ve iz mesafesi büyür. Rüzgârın yüksekten itişi de ön tekeri hafifletir. İkisi birleşince yüksek hızda yalpa kolaylaşır. ABS plastik esner, sonra çatlar. Cam elyafı kolay onarılır. Karbon en hafifidir ama kırılır. Aramid göçer, dağılmaz."
+    },
+    {
+      "code": "1.5",
+      "name": "Sıralı dört silindir",
+      "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, balansörleri ve yüksek devrin nedenini gör.",
+      "updatedAt": "2026-12-27T21:09:22Z",
+      "image": "ders-1-5.webp",
+      "alt": "Sıralı dört silindirli motor. Silindir kapağının önünde yan yana dört egzoz çıkışı, yanda debriyaj kapağı.",
+      "chapter": "Motor",
+      "file": "ders-1-5-sirali-dort-silindir.html",
+      "model": true,
+      "json": "content/ders-1-5.json",
+      "search": "Sıralı dört silindir Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, balansörleri ve yüksek devrin nedenini gör. Dört silindir neden pürüzsüz çalışır, neden ince ince titrer? Aynı motor, iki farklı krank Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir. Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen balansörler siler. Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir. Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir. Bazı motorlarda krank tekerlerin tersine döner. Motosiklet daha kolay yatar ve ön tarafı daha geç kaldırır. Bedeli araya giren ara mildir."
+    },
     {
       "code": "7.5",
       "name": "Alternatif ön takımlar",
@@ -421,19 +461,6 @@
       "search": "Boxer motor Karşılıklı iki silindirin birbirini nasıl dengelediğini gör. Yatış açısını, gaz verince yana yatmayı ve karter havalandırmasını dene. İki silindiri neden karşılıklı yatıralım? Her pistonun karşısında bir eşi var Boxer motorda iki silindir karşılıklı yatar. Pistonlar aynı anda dışarı gider, aynı anda içeri gelir. Kuvvetler birbirini götürür. İki biyel krankta yan yana durduğu için silindirler tam aynı hizada değildir. Bu kayma hafif bir yalpalama bırakır. Krank motosikletin boyuna uzanır. Güç debriyaj, şanzıman ve şafttan düz geçer, yalnız arka tekerlekte 90° döner. Dururken gaz verince gövde krankın tersine yatar. Ters dönen bir kütle bu tepkiyi azaltır."
     },
     {
-      "code": "1.5",
-      "name": "Sıralı dört silindir",
-      "desc": "Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, balansörleri ve yüksek devrin nedenini gör.",
-      "updatedAt": "2026-12-23T14:25:21Z",
-      "image": "ders-1-5.webp",
-      "alt": "Sıralı dört silindirli motor. Silindir kapağının önünde yan yana dört egzoz çıkışı, yanda debriyaj kapağı.",
-      "chapter": "Motor",
-      "file": "ders-1-5-sirali-dort-silindir.html",
-      "model": true,
-      "json": "content/ders-1-5.json",
-      "search": "Sıralı dört silindir Düz ve crossplane krankı yan yana dene. Ateşleme sırasını, ince titreşimi, balansörleri ve yüksek devrin nedenini gör. Dört silindir neden pürüzsüz çalışır, neden ince ince titrer? Aynı motor, iki farklı krank Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir. Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen balansörler siler. Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir. Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
-    },
-    {
       "code": "1.4",
       "name": "V2 motor",
       "desc": "90°, 60° ve 45° V2 motoru yan yana dene. Ateşleme ritmini, titreşimi, motorun boyunu ve arka silindirin ısısını karşılaştır.",
@@ -536,19 +563,6 @@
       "model": true,
       "json": "content/ders-2-3.json",
       "search": "Elektronik gaz kelebeği Gaz kolunu çevir, sinyalin kelebeğe nasıl ulaştığını izle. Sürüş modlarını değiştir, sensörü boz ve bilgisayarın ne yaptığını gör. Gaz kolu ile motor arasında tel yoksa motor ne istediğini nereden biliyor? Koldan kelebeğe giden yol Telli gazda kol kelebeği doğrudan çeker. Elektronik gazda koldaki sensör yalnızca isteği bildirir, kelebeği bilgisayarın yönettiği küçük bir elektrik motoru açar. Sürüş modu, kol ile kelebek arasındaki oranı değiştirir. Çekiş kontrolü ve hız sabitleyici de kelebeği koldan bağımsız oynatabilir. Kolda ve kelebekte ikişer sensör birbirini denetler. Değerler tutmazsa bilgisayar gücü kısar. Motorun akımı kesilirse yay kelebeği kapalıya yakın konuma çeker. Giderken gaz takılı kalır ve kurtulmazsa debriyaj çekilir, motor durdurma düğmesine basılır, sonra kenara çekilinir."
-    },
-    {
-      "code": "7.3",
-      "name": "Gidon amortisörü",
-      "desc": "Gidonu çevir, amortisörün içinde yağın nereden geçtiğini gör. Bir tümsekten sonra sallanmanın neden büyüdüğünü ve nasıl söndüğünü dene.",
-      "updatedAt": "2026-12-23T09:21:33Z",
-      "image": "ders-7-3.webp",
-      "alt": "Turuncu şasiye kelepçeyle bağlı altın renkli gidon amortisörü. Milinin ucu siyah üst mesnete bağlanıyor.",
-      "chapter": "Süspansiyon",
-      "file": "ders-7-3-gidon-amortisoru.html",
-      "model": true,
-      "json": "content/ders-7-3.json",
-      "search": "Gidon amortisörü Gidonu çevir, amortisörün içinde yağın nereden geçtiğini gör. Bir tümsekten sonra sallanmanın neden büyüdüğünü ve nasıl söndüğünü dene. Gidon neden kendi kendine bir sağa bir sola sallanmaya başlar? Gidonun hızını kim keser? Bir tümsek ön tekerleği yana iter. Lastik onu düzeltirken ortayı geçip öbür yana taşar. Her taşma bir öncekinden büyükse gidon çırpmaya başlar. Gidon amortisörü gidonun hızlı dönmesine direnir. İçindeki yağ dar bir geçitten geçmek zorundadır. Ayar vidası bu geçidi kısar ya da açar. Sert ayar savrulmayı keser ama gidonu ağırlaştırır. Elektronik tip valfi hıza ve hızlanmaya göre ayarlar, yavaşken gidon hafif kalır. Bütün motosikletin kıvrıldığı yavaş harekete yalpa denir. Klasik gidon amortisörü yalpayı çözmez. Yeni başlayan bir sallanmada önce lastiğe ve furş rulmanına bakılır."
     },
     {
       "code": "5.2",

@@ -8,7 +8,8 @@
     "Bir tümsek ön tekerleği yana iter. Lastik onu düzeltirken ortayı geçip öbür yana taşar. Her taşma bir öncekinden büyükse gidon çırpmaya başlar.",
     "Gidon amortisörü gidonun hızlı dönmesine direnir. İçindeki yağ dar bir geçitten geçmek zorundadır. Ayar vidası bu geçidi kısar ya da açar.",
     "Sert ayar savrulmayı keser ama gidonu ağırlaştırır. Elektronik tip valfi hıza ve hızlanmaya göre ayarlar, yavaşken gidon hafif kalır.",
-    "Bütün motosikletin kıvrıldığı yavaş harekete yalpa denir. Klasik gidon amortisörü yalpayı çözmez. Yeni başlayan bir sallanmada önce lastiğe ve furş rulmanına bakılır."
+    "Bütün motosikletin kıvrıldığı yavaş harekete yalpa denir. Klasik gidon amortisörü yalpayı çözmez. Yeni başlayan bir sallanmada önce lastiğe ve furş rulmanına bakılır.",
+    "Elektronik direksiyon desteği (EPS) gidona elektrik motoruyla yardım eder. Hızlanınca aynı motor savrulmaya direnir. Yamaha 2022’de prototipini motokros yarışlarında denedi."
   ],
   "image": "ders-7-3.webp",
   "alt": "Turuncu şasiye kelepçeyle bağlı altın renkli gidon amortisörü. Milinin ucu siyah üst mesnete bağlanıyor.",
@@ -38,7 +39,11 @@
     [
       "Adventure Bike Rider · Gidon çırpması",
       "https://www.adventurebikerider.com/?p=371064"
+    ],
+    [
+      "Yamaha · Direksiyon desteği duyurusu",
+      "https://global.yamaha-motor.com/news/2022/0324/corporate2.html"
     ]
   ],
-  "updatedAt": "2026-12-23T09:21:33Z"
+  "updatedAt": "2026-12-27T21:09:22Z"
 }

@@ -1,0 +1,40 @@
+{
+  "code": "6.4",
+  "name": "Karenaj ve aerodinamik",
+  "desc": "Karenajı tak çıkar, havanın yolunu izle. Siperin boyunu, yan rüzgârı, çantanın etkisini ve karenaj malzemelerini dene.",
+  "lead": "Hızlandıkça seni tutan ne?",
+  "title": "Havanın yolunu izle",
+  "paragraphs": [
+    "Hız iki katına çıkınca hava direnci dört katına, onu yenmek için gereken güç sekiz katına çıkar. Karenaj havayı yana ve yukarı ayırır, arkadaki girdap bölgesini küçültür.",
+    "Siperin üst kenarından girdaplar kopar. Kaska denk gelirse kafan sallanır, buna rüzgâr türbülansı denir. Siperi kısaltmak ya da uzatmak girdabı kaskın dışına taşır.",
+    "Çantanın ağırlığı arkayı çökertir, kaster ve iz mesafesi büyür. Rüzgârın yüksekten itişi de ön tekeri hafifletir. İkisi birleşince yüksek hızda yalpa kolaylaşır.",
+    "ABS plastik esner, sonra çatlar. Cam elyafı kolay onarılır. Karbon en hafifidir ama kırılır. Aramid göçer, dağılmaz."
+  ],
+  "image": "ders-6-4.webp",
+  "alt": "Yanında turuncu plastik, cam elyafı, karbon ve aramid örnekleri duran turuncu ön karenaj ve saydam siper.",
+  "exercise": "Siperin boyu deneyinde kendi boyunu gir. Türbülansın kaskına değmediği en kısa ve en uzun siperi bul.",
+  "note": "Akış çizgileri örnektir. Güç, yatış, tüketim ve yük değerleri örnek bir motosiklet için hesaplandı.",
+  "sources": [
+    [
+      "Sport motosikletin hava akışı hesabı · Energies",
+      "https://www.mdpi.com/1996-1073/15/16/5920"
+    ],
+    [
+      "Kaskı sallayan akış · Minnesota Üniversitesi",
+      "https://conservancy.umn.edu/items/e6311e6e-7138-4491-8ca3-182178614612"
+    ],
+    [
+      "Motosiklette aerodinamik · Bennetts",
+      "https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/motorcycle-aerodynamics"
+    ],
+    [
+      "Sallanma ve yalpa · Continental",
+      "https://www.continental-tires.com/in/en/tire-knowledge/motorcycle-stability-issues/"
+    ],
+    [
+      "Karenaj ve malzemeleri · Wikipedia",
+      "https://en.wikipedia.org/wiki/Motorcycle_fairing"
+    ]
+  ],
+  "updatedAt": "2026-12-27T21:09:22Z"
+}

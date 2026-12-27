@@ -8,7 +8,8 @@
     "Düz kranklı sıralı dört silindirde 1 ve 4 birlikte, 2 ve 3 onların tersine hareket eder. Her yarım turda bir ateşleme gelir.",
     "Büyük kuvvetler birbirini götürür. Geriye turda iki kez gelen ince titreşim kalır. Onu krankın iki katı hızla dönen balansörler siler.",
     "Crossplane (çapraz krank) düzende muylular çeyrek tur arayla dizilir. Ateşleme aralıkları 270, 180, 90 ve 180 derecedir.",
-    "Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir."
+    "Dört silindirin stroku kısadır. Piston aynı hızla giderken krank daha çok döner, güç yüksek devirde gelir.",
+    "Bazı motorlarda krank tekerlerin tersine döner. Motosiklet daha kolay yatar ve ön tarafı daha geç kaldırır. Bedeli araya giren ara mildir."
   ],
   "image": "ders-1-5.webp",
   "alt": "Sıralı dört silindirli motor. Silindir kapağının önünde yan yana dört egzoz çıkışı, yanda debriyaj kapağı.",
@@ -30,7 +31,11 @@
     [
       "Yalpalama ve düz krank farkı",
       "https://www.jalopnik.com/2331221/why-4-cylinder-cross-plane-crank-engines-rare/"
+    ],
+    [
+      "Visordown · Ters dönen krank",
+      "https://www.visordown.com/features/guides/what-counter-rotating-crankshaft-and-why-use-one"
     ]
   ],
-  "updatedAt": "2026-12-23T14:25:21Z"
+  "updatedAt": "2026-12-27T21:09:22Z"
 }
