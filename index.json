@@ -1,5 +1,5 @@
 {
-  "latest": "3.4",
+  "latest": "11.1",
   "chapters": [
     [
       "Motor",
@@ -97,9 +97,28 @@
         "Wheelie, stoppie ve launch control",
         "Radar"
       ]
+    ],
+    [
+      "Elektrikli ve hibrit",
+      [
+        "Elektrikli motosiklet"
+      ]
     ]
   ],
   "lessons": [
+    {
+      "code": "11.1",
+      "name": "Elektrikli motosiklet",
+      "desc": "Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene.",
+      "updatedAt": "2026-12-26T08:06:46Z",
+      "image": "ders-11-1.webp",
+      "alt": "Bataryası, invertörü, elektrik motoru ve kayışı görünen elektrikli motosiklet.",
+      "chapter": "Elektrikli ve hibrit",
+      "file": "ders-11-1-elektrikli-motosiklet.html",
+      "model": true,
+      "json": "content/ders-11-1.json",
+      "search": "Elektrikli motosiklet Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene. Benzin yoksa motosikleti ne götürür? Enerjiyi gidiş dönüş izle İnvertör bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çevirir. Bakır sargılar dönen bir manyetik alan kurar, rotordaki mıknatıslar onu kovalar. Tork sıfır devirde hazırdır, bu yüzden vites ve debriyaj gerekmez. Yavaşlarken teker motoru döndürür. Motor jeneratör olur ve enerjinin bir bölümü bataryaya döner. Buna rejeneratif fren (geri kazanım) denir. Batarya yüzlerce volta ulaşmak için arka arkaya bağlanmış hücrelerden oluşur. Hız arttıkça hava direnci büyür, menzil kısalır."
+    },
     {
       "code": "3.4",
       "name": "Elektronik ağ, gösterge ve aydınlatma",

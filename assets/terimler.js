@@ -478,7 +478,7 @@ AGM akü|Absorbed glass mat battery|Asidi levhalar arasındaki cam elyafa emdiri
 Soğuk marş akımı (CCA)|Cold cranking amps|Akünün soğukta kısa süre verebildiği akım. Yeni akü alırken üreticinin istediğinden düşük olmamalı.|3.3
 Marş rölesi|Starter relay, solenoid|Düğmeden gelen küçük akımla, marş motoruna giden büyük akımı açıp kapayan anahtar.|3.3
 Tek yönlü kavrama|One-way clutch, starter clutch|Gücü yalnız bir yönde geçiren parça. Motor çalışınca marş dişlilerini kranktan ayırır.|3.3
-Stator|Stator|Alternatörün dönmeyen, bobinlerin sarılı olduğu parçası.|3.3
+Stator|Stator|Alternatörün ya da elektrik motorunun dönmeyen, bobinlerin sarılı olduğu parçası.|3.3,11.1
 Alternatörlü marş (ACG)|ACG starter, integrated starter generator|Hem elektrik üreten hem krankı çeviren alternatör. Ayrı marş motoru gerekmez.|3.3
 Kaçak akım|Parasitic drain|Kontak kapalıyken çekilen akım. Alarm ve takip cihazı aküyü bu yolla boşaltır.|3.3
 Multimetre|Multimeter|Gerilimi, akımı ve direnci ölçen el aleti.|3.3
@@ -504,10 +504,24 @@ Immobilizer|Immobiliser, HISS|Kayıtlı anahtar tanınmadan motorun çalışmas�
 Arıza kodu|Diagnostic trouble code, OBD|Bilgisayarın hafızaya yazdığı ve teşhis cihazıyla okunan hata.|3.4
 TFT gösterge|TFT display|Renkli ekranlı gösterge.|3.4
 Smart Key (Akıllı Anahtar)|Smart Key|Cebinden çıkarmadan kontağı açmanı sağlayan elektronik anahtar.|3.4
-Rejeneratif fren|Regenerative braking|Yavaşlarken elektrik motorunun bataryayı şarj etmesi.|10.
+Elektrik motoru|Electric motor|Dönen manyetik alanla rotoru çeviren motor. Sıfır devirde tork verir.|11.1
+Batarya|Traction battery|Elektrikli motosikleti hareket ettiren büyük lityum paket. 12 voltluk küçük olana akü denir.|11.1
+İnvertör|Inverter|Bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çeviren ve gücü ayarlayan parça.|11.1
+Batarya yönetim sistemi (BMS)|Battery management system|Her hücrenin gerilimini ve sıcaklığını izleyen, sınırda akımı kısan elektronik.|11.1
+Batarya hücresi|Battery cell|Bataryanın en küçük parçası. Lityum hücre yaklaşık 3,6 volttur.|11.1
+Batarya modülü|Battery module|Birbirine bağlanmış hücrelerden oluşan blok. Modüller paketi oluşturur.|11.1
+kWh (kilovatsaat)|Kilowatt-hour|Bataryadaki enerji miktarı. Yakıt deposunun hacmi gibi düşünülür.|11.1
+Menzil|Range|Dolu batarya ya da depoyla gidilebilen yol.|11.1
+WMTC|World Motorcycle Test Cycle|Motosikletlerin tüketimini, emisyonunu ve menzilini ölçen ortak test.|11.1,2.5
+Hızlı şarj (CCS2)|DC fast charging|Bataryayı istasyonda doğru akımla dolduran yöntem. CCS2 Avrupa’daki soket tipidir.|11.1
+Duvar ünitesi|Wallbox|Evde ya da iş yerinde kullanılan, prizden güçlü şarj ünitesi.|11.1
+Üç fazlı akım|Three-phase current|Sırayla yükselip alçalan üç alternatif akım. Motorda dönen manyetik alanı kurar.|11.1
+Rotor|Rotor|Motorun ya da alternatörün dönen parçası.|11.1
+Yüksek gerilim|High voltage|Elektrikli motosikletin batarya ve motor devresi. Kabloları turuncudur, yetkisiz açılmaz.|11.1
+Rejeneratif fren (geri kazanım)|Regenerative braking|Yavaşlarken elektrik motorunun jeneratör gibi çalışıp bataryayı doldurması.|11.1
 Telelever|Telelever|BMW’nin fren kuvvetini ayrı bir kolla karşılayan ve dalmayı azaltan ön süspansiyonu.|7.
 `;
- const BOLUM=['','Motor','Hava ve yakıt','Ateşleme','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği'];
+ const BOLUM=['','Motor','Hava ve yakıt','Ateşleme ve elektrik','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği','Elektrikli ve hibrit'];
  const sade=s=>s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').trim();
  const kacis=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const terimler=VERI.trim().split('\n').map(l=>{const[ad,en,ac,d]=l.split('|'),dd=d.split(','),ders=dd[0];return{ad,en,ac,dd,ders:/\.\d/.test(ders)?ders:'',bolum:+ders.split('.')[0]}})
