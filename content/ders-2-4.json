@@ -11,7 +11,7 @@
     "Elektrikli kompresörü elektrik motoru döndürür. Basınç motor devrinden bağımsızdır. Honda bu düzeni V3R 900 E-Compressor’da gösterdi."
   ],
   "image": "ders-2-4.webp",
-  "alt": "Kesiti alınmış turbo, silindir ve basınçlı hava boruları.",
+  "alt": "Kompresör çarkı görünen turbo ve yanında alüminyum intercooler.",
   "exercise": "Gazı aç deneyinde üç tipin de yarım bara bir saniyeden kısa sürede ulaştığı en düşük devri bul.",
   "note": "Ninja H2’nin dişli oranı ve basıncı kaynaklıdır. Öteki basınçlar ve süreler davranışı anlatan örneklerdir. V3R 900’ün satış tarihi açıklanmadı.",
   "sources": [
@@ -48,5 +48,5 @@
       "https://mcnews.com.au/?p=93974"
     ]
   ],
-  "updatedAt": "2026-12-25T18:56:08Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

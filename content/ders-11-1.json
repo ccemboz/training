@@ -11,7 +11,7 @@
     "Batarya yüzlerce volta ulaşmak için arka arkaya bağlanmış hücrelerden oluşur. Hız arttıkça hava direnci büyür, menzil kısalır."
   ],
   "image": "ders-11-1.webp",
-  "alt": "Bataryası, invertörü, elektrik motoru ve kayışı görünen elektrikli motosiklet.",
+  "alt": "Bakır sargılı elektrik motoru, rotoru, lityum hücreli batarya modülü ve turuncu kablolu invertör.",
   "exercise": "Hız ve menzil deneyinde 110 km/sa hızdaki menzili bul. Aynı menzile 80 km/sa ile kaç kWh’lik batarya yeter?",
   "note": "Honda WN7 ve Zero FXE değerleri kaynaklıdır. Menzil, tork ve geri kazanım eğrileri örnek hesaptır.",
   "sources": [
@@ -48,5 +48,5 @@
       "https://serviceinfo.harley-davidson.com/sip/service/procedure/2140462551782999685/BLAISE/1876186/en_US?nid=32102"
     ]
   ],
-  "updatedAt": "2026-12-26T08:06:46Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

@@ -1,5 +1,5 @@
 {
-  "latest": "11.1",
+  "latest": "3.4",
   "chapters": [
     [
       "Motor",
@@ -101,31 +101,19 @@
     [
       "Elektrikli ve hibrit",
       [
-        "Elektrikli motosiklet"
+        "Elektrikli motosiklet",
+        "Hibrit motosiklet"
       ]
     ]
   ],
   "lessons": [
     {
-      "code": "11.1",
-      "name": "Elektrikli motosiklet",
-      "desc": "Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene.",
-      "updatedAt": "2026-12-26T08:06:46Z",
-      "image": "ders-11-1.webp",
-      "alt": "Bataryası, invertörü, elektrik motoru ve kayışı görünen elektrikli motosiklet.",
-      "chapter": "Elektrikli ve hibrit",
-      "file": "ders-11-1-elektrikli-motosiklet.html",
-      "model": true,
-      "json": "content/ders-11-1.json",
-      "search": "Elektrikli motosiklet Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene. Benzin yoksa motosikleti ne götürür? Enerjiyi gidiş dönüş izle İnvertör bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çevirir. Bakır sargılar dönen bir manyetik alan kurar, rotordaki mıknatıslar onu kovalar. Tork sıfır devirde hazırdır, bu yüzden vites ve debriyaj gerekmez. Yavaşlarken teker motoru döndürür. Motor jeneratör olur ve enerjinin bir bölümü bataryaya döner. Buna rejeneratif fren (geri kazanım) denir. Batarya yüzlerce volta ulaşmak için arka arkaya bağlanmış hücrelerden oluşur. Hız arttıkça hava direnci büyür, menzil kısalır."
-    },
-    {
       "code": "3.4",
       "name": "Elektronik ağ, gösterge ve aydınlatma",
       "desc": "CAN hattındaki mesajı izle, göstergeyi katmanlarına ayır. Farı virajda, sinyalleri sert frende dene.",
-      "updatedAt": "2026-12-26T06:25:52Z",
+      "updatedAt": "2026-12-27T17:05:28Z",
       "image": "ders-3-4.webp",
-      "alt": "Saydam bir motosiklette bükümlü CAN hattı, ECU, IMU, ABS ünitesi, gösterge ve far.",
+      "alt": "TFT gösterge, LED far, Smart Key ve bükümlü tel çifti görünen kablo demeti.",
       "chapter": "Ateşleme ve elektrik",
       "file": "ders-3-4-elektronik-ag.html",
       "model": true,
@@ -136,9 +124,9 @@
       "code": "3.3",
       "name": "Şarj, akü ve marş",
       "desc": "Marşa bas, akımın aküden kranka yolunu izle. Alternatörün, regülatörün ve akünün içini gör, arızayı multimetreyle bul.",
-      "updatedAt": "2026-12-25T23:16:05Z",
+      "updatedAt": "2026-12-27T17:05:28Z",
       "image": "ders-3-3.webp",
-      "alt": "Kesilmiş marş motoru, ara dişli, tek yönlü kavrama, krank, marş rölesi ve akü.",
+      "alt": "Akü, bakır sargılı alternatör statoru, kanatlı regülatör ve marş motoru.",
       "chapter": "Ateşleme ve elektrik",
       "file": "ders-3-3-sarj-aku-mars.html",
       "model": true,
@@ -146,38 +134,12 @@
       "search": "Şarj, akü ve marş Marşa bas, akımın aküden kranka yolunu izle. Alternatörün, regülatörün ve akünün içini gör, arızayı multimetreyle bul. Marşa basınca elektrik nereden gelir, sonra nereye gider? Akımın yolunu izle Marş düğmesi yalnız röleyi çeker. Röle akünün büyük akımını marş motoruna ulaştırır, dişliler ve tek yönlü kavrama krankı çevirir. Motor çalışınca elektriği alternatör üretir. Dönen mıknatıslar bobinlerde akım doğurur, devir arttıkça üretim büyür. Regülatör (konjektör) akımı doğrultur ve gerilimi yaklaşık 14,4 voltta tutar. Üretim yetmezse farkı akü öder. Start-stop sisteminde alternatör aynı zamanda marş motorudur. Işıkta motor stop eder, gaz verince sessizce çalışır."
     },
     {
-      "code": "1.11",
-      "name": "V4 motor",
-      "desc": "Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır.",
-      "updatedAt": "2026-12-25T22:50:31Z",
-      "image": "ders-1-11.webp",
-      "alt": "Kesilmiş V4 motor. Önde ve arkada ikişer silindir, ortak muylular, eksantrik milleri ve egzoz boruları.",
-      "chapter": "Motor",
-      "file": "ders-1-11-v4-motor.html",
-      "model": true,
-      "json": "content/ders-1-11.json",
-      "search": "V4 motor Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır. Dört silindir, iki silindir kadar dar olabilir mi? Tek krank, iki muylu, dört piston V4, tek krank üstünde yan yana duran iki V2 gibidir. Her ön silindir arkasındaki silindirle aynı muyluyu paylaşır. 90 derecelik V’de karşı ağırlık turda bir kez gelen titreşimi tam karşılar. Daha dar açı motoru kısaltır ama balansör ister. Krank 180, 360 ya da 70 derece kaydırılmış olabilir. Twin Pulse (ikiz darbe) düzeninde aralıklar 90, 200, 90 ve 340 derecedir. V4 sıralı dörtten dar ama uzundur. Arka iki silindir sürücüye yakındır ve trafikte ısı verir."
-    },
-    {
-      "code": "1.10",
-      "name": "Üç silindirli motor",
-      "desc": "120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör.",
-      "updatedAt": "2026-12-25T20:36:45Z",
-      "image": "ders-1-10.webp",
-      "alt": "Kesilmiş üç silindirli motor. Çift eksantrikli kapak, supaplar, üç piston, krank ve eksantrik zinciri.",
-      "chapter": "Motor",
-      "file": "ders-1-10-uc-silindir.html",
-      "model": true,
-      "json": "content/ders-1-10.json",
-      "search": "Üç silindirli motor 120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör. Üç silindir, iki ile dördün arasında ne bulur? Aynı motor, iki farklı krank 120 derecelik krankta iki turda üç ateşleme olur ve aralık hep 240 derecedir. Pistonların toplam kuvveti sıfıra yakındır. Kuvvetler uçlarda zıt yönlere çektiği için motor uçtan uca sallanır. Krankla aynı hızda ters dönen balansör bunu karşılar. T-plane krankta muylular 90 derece aralıklıdır, ateşleme 180, 270 ve 270 derecede gelir. Ritim iki silindirliye yaklaşır. Aynı hacimde üç silindir, sıralı dörtten dar, iki silindirden geniştir."
-    },
-    {
       "code": "2.5",
       "name": "Egzoz ve emisyon",
       "desc": "Egzoz borusundaki dalgayı izle, katalizörün ve susturucunun içini gör. Boru boyunu, karışımı ve sesi değiştir.",
-      "updatedAt": "2026-12-25T19:24:46Z",
+      "updatedAt": "2026-12-27T17:05:28Z",
       "image": "ders-2-5.webp",
-      "alt": "Kesiti alınmış katalizör, peteğin içinden geçen gazlar ve iki lambda sensörü.",
+      "alt": "Dört borulu egzoz manifoldu, içi görünsün diye kesilmiş katalizör ve oksijen sensörü.",
       "chapter": "Hava ve yakıt",
       "file": "ders-2-5-egzoz-emisyon.html",
       "model": true,
@@ -188,14 +150,66 @@
       "code": "2.4",
       "name": "Turbo, süperşarj ve elektrikli kompresör",
       "desc": "Gazı aç, basıncın nasıl kurulduğunu izle. Turbo, süperşarj ve elektrikli kompresörün içini gör, üçünü yan yana yarıştır.",
-      "updatedAt": "2026-12-25T18:56:08Z",
+      "updatedAt": "2026-12-27T17:05:28Z",
       "image": "ders-2-4.webp",
-      "alt": "Kesiti alınmış turbo, silindir ve basınçlı hava boruları.",
+      "alt": "Kompresör çarkı görünen turbo ve yanında alüminyum intercooler.",
       "chapter": "Hava ve yakıt",
       "file": "ders-2-4-turbo-supersarj.html",
       "model": true,
       "json": "content/ders-2-4.json",
       "search": "Turbo, süperşarj ve elektrikli kompresör Gazı aç, basıncın nasıl kurulduğunu izle. Turbo, süperşarj ve elektrikli kompresörün içini gör, üçünü yan yana yarıştır. Motoru büyütmeden nasıl güçlendirirsin? Gazı aç, basıncın yolunu izle Güç, silindire giren hava kadardır. Kompresör havayı sıkıştırıp aynı silindire daha fazlasını sokar. Buna aşırı besleme denir. Turboyu egzoz gazı döndürür. Düşük devirde gaz az olduğu için basınç geç gelir. Bu beklemeye turbo gecikmesi denir. Süperşarjı krank döndürür, gecikme yoktur ama kranktan güç alır. Kawasaki Ninja H2’de çark krankın 9,2 katı hızla döner. Elektrikli kompresörü elektrik motoru döndürür. Basınç motor devrinden bağımsızdır. Honda bu düzeni V3R 900 E-Compressor’da gösterdi."
+    },
+    {
+      "code": "11.2",
+      "name": "Hibrit motosiklet",
+      "desc": "Benzinli motorla elektrik motorunun aynı vites kutusunu nasıl paylaştığını izle. Hibrit tiplerini yan yana gör.",
+      "updatedAt": "2026-12-27T17:05:28Z",
+      "image": "ders-11-2.webp",
+      "alt": "Silindirlerinin arkasında elektrik motoru taşıyan iki silindirli motor ve yanında 48 voltluk batarya.",
+      "chapter": "Elektrikli ve hibrit",
+      "file": "ders-11-2-hibrit-motosiklet.html",
+      "model": true,
+      "json": "content/ders-11-2.json",
+      "search": "Hibrit motosiklet Benzinli motorla elektrik motorunun aynı vites kutusunu nasıl paylaştığını izle. Hibrit tiplerini yan yana gör. İki motor bir motosiklette ne yapar? Kimin çalıştığını renginden anla Tam hibritte benzinli motor debriyajla, elektrik motoru zincirle aynı vites kutusuna bağlanır. Ayrı ayrı ya da birlikte çalışabilirler. Kalkış elektrikle, hızlanma iki motorla, sabit hız benzinle olur. Yavaşlarken enerjinin bir bölümü bataryaya döner. Paralel düzende iki motor da tekeri çevirir. Seri düzende benzinli motor yalnız elektrik üretir. Seri-paralel duruma göre değişir. Mild hybrid sistemde marş motoru kranka birkaç saniye destek verir, motosiklet yalnız elektrikle yürümez."
+    },
+    {
+      "code": "11.1",
+      "name": "Elektrikli motosiklet",
+      "desc": "Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene.",
+      "updatedAt": "2026-12-27T17:05:28Z",
+      "image": "ders-11-1.webp",
+      "alt": "Bakır sargılı elektrik motoru, rotoru, lityum hücreli batarya modülü ve turuncu kablolu invertör.",
+      "chapter": "Elektrikli ve hibrit",
+      "file": "ders-11-1-elektrikli-motosiklet.html",
+      "model": true,
+      "json": "content/ders-11-1.json",
+      "search": "Elektrikli motosiklet Enerjinin bataryadan tekere yolunu izle. Elektrik motorunun ve bataryanın içini aç, menzili ve şarjı dene. Benzin yoksa motosikleti ne götürür? Enerjiyi gidiş dönüş izle İnvertör bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çevirir. Bakır sargılar dönen bir manyetik alan kurar, rotordaki mıknatıslar onu kovalar. Tork sıfır devirde hazırdır, bu yüzden vites ve debriyaj gerekmez. Yavaşlarken teker motoru döndürür. Motor jeneratör olur ve enerjinin bir bölümü bataryaya döner. Buna rejeneratif fren (geri kazanım) denir. Batarya yüzlerce volta ulaşmak için arka arkaya bağlanmış hücrelerden oluşur. Hız arttıkça hava direnci büyür, menzil kısalır."
+    },
+    {
+      "code": "1.11",
+      "name": "V4 motor",
+      "desc": "Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır.",
+      "updatedAt": "2026-12-27T17:05:28Z",
+      "image": "ders-1-11.webp",
+      "alt": "İki silindir sırası V biçiminde açılan V4 motosiklet motoru.",
+      "chapter": "Motor",
+      "file": "ders-1-11-v4-motor.html",
+      "model": true,
+      "json": "content/ders-1-11.json",
+      "search": "V4 motor Kesilmiş V4’ün içine bak. Üç ayrı krankı, V açısını ve genişliği sıralı dörtle karşılaştır. Dört silindir, iki silindir kadar dar olabilir mi? Tek krank, iki muylu, dört piston V4, tek krank üstünde yan yana duran iki V2 gibidir. Her ön silindir arkasındaki silindirle aynı muyluyu paylaşır. 90 derecelik V’de karşı ağırlık turda bir kez gelen titreşimi tam karşılar. Daha dar açı motoru kısaltır ama balansör ister. Krank 180, 360 ya da 70 derece kaydırılmış olabilir. Twin Pulse (ikiz darbe) düzeninde aralıklar 90, 200, 90 ve 340 derecedir. V4 sıralı dörtten dar ama uzundur. Arka iki silindir sürücüye yakındır ve trafikte ısı verir."
+    },
+    {
+      "code": "1.10",
+      "name": "Üç silindirli motor",
+      "desc": "120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör.",
+      "updatedAt": "2026-12-27T17:05:28Z",
+      "image": "ders-1-10.webp",
+      "alt": "Üç egzoz çıkışı yan yana görünen üç silindirli motosiklet motoru.",
+      "chapter": "Motor",
+      "file": "ders-1-10-uc-silindir.html",
+      "model": true,
+      "json": "content/ders-1-10.json",
+      "search": "Üç silindirli motor 120° ve T-plane krankı kesilmiş motorda karşılaştır. Balansörü sök, motorun nasıl sallandığını gör. Üç silindir, iki ile dördün arasında ne bulur? Aynı motor, iki farklı krank 120 derecelik krankta iki turda üç ateşleme olur ve aralık hep 240 derecedir. Pistonların toplam kuvveti sıfıra yakındır. Kuvvetler uçlarda zıt yönlere çektiği için motor uçtan uca sallanır. Krankla aynı hızda ters dönen balansör bunu karşılar. T-plane krankta muylular 90 derece aralıklıdır, ateşleme 180, 270 ve 270 derecede gelir. Ritim iki silindirliye yaklaşır. Aynı hacimde üç silindir, sıralı dörtten dar, iki silindirden geniştir."
     },
     {
       "code": "1.9",

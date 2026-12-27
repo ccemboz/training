@@ -11,7 +11,7 @@
     "Aynı hacimde üç silindir, sıralı dörtten dar, iki silindirden geniştir."
   ],
   "image": "ders-1-10.webp",
-  "alt": "Kesilmiş üç silindirli motor. Çift eksantrikli kapak, supaplar, üç piston, krank ve eksantrik zinciri.",
+  "alt": "Üç egzoz çıkışı yan yana görünen üç silindirli motosiklet motoru.",
   "exercise": "Titreşim deneyinde 7.000 devirde önce 120° krankı, sonra balansörlü hâlini seç. Turuncu ve mavi çizgi ne kadar küçülüyor?",
   "note": "Ateşleme aralıkları ve denge özellikleri kaynaklıdır. Kuvvet, genişlik ve yatış değerleri örnek bir motor için hesaplandı.",
   "sources": [
@@ -44,5 +44,5 @@
       "https://triumphmotorcycles.com/for-the-ride/racing/moto2/engine"
     ]
   ],
-  "updatedAt": "2026-12-25T20:36:45Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

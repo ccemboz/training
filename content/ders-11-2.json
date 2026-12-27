@@ -1,0 +1,56 @@
+{
+  "code": "11.2",
+  "name": "Hibrit motosiklet",
+  "desc": "Benzinli motorla elektrik motorunun aynı vites kutusunu nasıl paylaştığını izle. Hibrit tiplerini yan yana gör.",
+  "lead": "İki motor bir motosiklette ne yapar?",
+  "title": "Kimin çalıştığını renginden anla",
+  "paragraphs": [
+    "Tam hibritte benzinli motor debriyajla, elektrik motoru zincirle aynı vites kutusuna bağlanır. Ayrı ayrı ya da birlikte çalışabilirler.",
+    "Kalkış elektrikle, hızlanma iki motorla, sabit hız benzinle olur. Yavaşlarken enerjinin bir bölümü bataryaya döner.",
+    "Paralel düzende iki motor da tekeri çevirir. Seri düzende benzinli motor yalnız elektrik üretir. Seri-paralel duruma göre değişir.",
+    "Mild hybrid sistemde marş motoru kranka birkaç saniye destek verir, motosiklet yalnız elektrikle yürümez."
+  ],
+  "image": "ders-11-2.webp",
+  "alt": "Silindirlerinin arkasında elektrik motoru taşıyan iki silindirli motor ve yanında 48 voltluk batarya.",
+  "exercise": "Şehirde tüketim deneyinde hangi duruş sayısı ve hızda hibritin kazancı %10’un altına iniyor?",
+  "note": "Ninja 7 Hybrid ve PCX Hybrid değerleri kaynaklıdır. Kalkış, tüketim ve batarya eğrileri örnek hesaptır.",
+  "sources": [
+    [
+      "Ninja 7 Hybrid’in güç paketi · MCN",
+      "https://motorcyclenews.com/news/new-tech/2024/january/kawasaki-hybrid-engine-and-how-it-works"
+    ],
+    [
+      "Hibrit motosikletin gelişimi · Kawasaki",
+      "https://global.kawasaki.com/en/corp/rd/magazine/186/pdf/n186en03.pdf"
+    ],
+    [
+      "Ninja 7 Hybrid’in tork değerleri · Motorrad",
+      "https://www.motorradonline.de/ratgeber/kawasaki-halbautomatik-hybrid"
+    ],
+    [
+      "Ninja 7 Hybrid testi · Motorrad",
+      "https://www.motorradonline.de/supersportler/kawasaki-ninja-7-hybrid-im-fahrtest/"
+    ],
+    [
+      "Ninja 7 Hybrid incelemesi · Bennetts",
+      "https://www.bennetts.co.uk/bikesocial/reviews/bikes/kawasaki/ninja-7-hybrid-hev-2024-review"
+    ],
+    [
+      "Z7 Hybrid uzun süreli test · Bennetts",
+      "https://www.bennetts.co.uk/bikesocial/reviews/bikes/long-term-test-bikes/kawasaki-long-term-test-bikes/z7-hybrid-2024-review"
+    ],
+    [
+      "PCX Hybrid’in sistemi · Honda",
+      "https://global.honda/en/tech/Hybrid_System_PCX_HYBRID/"
+    ],
+    [
+      "Seri-paralel hibrit prototipi · MCN",
+      "https://motorcyclenews.com/news/2025/march/yamaha-hybrid-tech"
+    ],
+    [
+      "Enerji nereye gidiyor? · fueleconomy.gov",
+      "https://www.fueleconomy.gov/feg/atv-ev.shtml"
+    ]
+  ],
+  "updatedAt": "2026-12-27T17:05:28Z"
+}

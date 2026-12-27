@@ -11,7 +11,7 @@
     "V4 sıralı dörtten dar ama uzundur. Arka iki silindir sürücüye yakındır ve trafikte ısı verir."
   ],
   "image": "ders-1-11.webp",
-  "alt": "Kesilmiş V4 motor. Önde ve arkada ikişer silindir, ortak muylular, eksantrik milleri ve egzoz boruları.",
+  "alt": "İki silindir sırası V biçiminde açılan V4 motosiklet motoru.",
   "exercise": "V açısı deneyinde 90 dereceden 65 dereceye in. Motor kaç santim kısaldı, geriye ne kadar kuvvet kaldı?",
   "note": "Ateşleme aralıkları, açılar ve tarihler kaynaklıdır. Kuvvet, boy, genişlik ve yatış değerleri örnek bir motor için hesaplandı.",
   "sources": [
@@ -56,5 +56,5 @@
       "https://motorsportmagazine.com/articles/motorcycles/motogp/the-real-reasons-yamaha-built-a-v4-motogp-bike"
     ]
   ],
-  "updatedAt": "2026-12-25T22:50:31Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

@@ -11,7 +11,7 @@
     "Start-stop sisteminde alternatör aynı zamanda marş motorudur. Işıkta motor stop eder, gaz verince sessizce çalışır."
   ],
   "image": "ders-3-3.webp",
-  "alt": "Kesilmiş marş motoru, ara dişli, tek yönlü kavrama, krank, marş rölesi ve akü.",
+  "alt": "Akü, bakır sargılı alternatör statoru, kanatlı regülatör ve marş motoru.",
   "exercise": "Multimetre deneyinde “Alternatör üretmiyor” arızasını seç ve üç anda da ölç. Hangi ölçüm arızayı ele veriyor?",
   "note": "Gerilim aralıkları kaynaklıdır. Güç, akım ve park süresi örnek bir motosiklet için hesaplandı.",
   "sources": [
@@ -52,5 +52,5 @@
       "https://serviceinfo.harley-davidson.com/sip/service/procedure/2190682049070495438/BLAISE/376985/en_US?nid=6099"
     ]
   ],
-  "updatedAt": "2026-12-25T23:16:05Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

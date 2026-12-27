@@ -11,7 +11,7 @@
     "Susturucu sesi odacıklarda yankılatarak ya da yünün içinde ısıya çevirerek keser. Egzoz valfi (EXUP) düşük devirde yolu kısar."
   ],
   "image": "ders-2-5.webp",
-  "alt": "Kesiti alınmış katalizör, peteğin içinden geçen gazlar ve iki lambda sensörü.",
+  "alt": "Dört borulu egzoz manifoldu, içi görünsün diye kesilmiş katalizör ve oksijen sensörü.",
   "exercise": "Boru boyu deneyinde 7.000 devirde en çok yardım eden boyu bul. Aynı boy 11.000 devirde ne yapıyor?",
   "note": "Emisyon sınırları kaynaklıdır. Dalga, tork, katalizör ve ses eğrileri davranışı anlatan basit hesaplardır.",
   "sources": [
@@ -48,5 +48,5 @@
       "https://www.moto-tech.com.au/blogs/moto-tech-diagnostics-blog/euro-5-the-new-rules"
     ]
   ],
-  "updatedAt": "2026-12-25T19:24:46Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

@@ -11,7 +11,7 @@
     "Smart Key (Akıllı Anahtar) cepten çıkmadan tanınır. Acil fren sinyali (ESS) sert frende dört sinyali hızla çaktırır."
   ],
   "image": "ders-3-4.webp",
-  "alt": "Saydam bir motosiklette bükümlü CAN hattı, ECU, IMU, ABS ünitesi, gösterge ve far.",
+  "alt": "TFT gösterge, LED far, Smart Key ve bükümlü tel çifti görünen kablo demeti.",
   "exercise": "Virajda ışık deneyinde 30 derece yatışta hızı değiştir. Sabit farla durabileceğin kadar gördüğün en yüksek hız kaç?",
   "note": "Acil fren sinyalinin hız sınırı ve gösterge ışıkları kaynaklıdır. Tel sayısı ve ışık mesafesi örnek hesaptır.",
   "sources": [
@@ -52,5 +52,5 @@
       "https://webom.hondamotopub.com/webom/HMEE/MKR241/html/GMT028001.html"
     ]
   ],
-  "updatedAt": "2026-12-26T06:25:52Z"
+  "updatedAt": "2026-12-27T17:05:28Z"
 }

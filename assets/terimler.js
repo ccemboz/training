@@ -479,7 +479,7 @@ Soğuk marş akımı (CCA)|Cold cranking amps|Akünün soğukta kısa süre vere
 Marş rölesi|Starter relay, solenoid|Düğmeden gelen küçük akımla, marş motoruna giden büyük akımı açıp kapayan anahtar.|3.3
 Tek yönlü kavrama|One-way clutch, starter clutch|Gücü yalnız bir yönde geçiren parça. Motor çalışınca marş dişlilerini kranktan ayırır.|3.3
 Stator|Stator|Alternatörün ya da elektrik motorunun dönmeyen, bobinlerin sarılı olduğu parçası.|3.3,11.1
-Alternatörlü marş (ACG)|ACG starter, integrated starter generator|Hem elektrik üreten hem krankı çeviren alternatör. Ayrı marş motoru gerekmez.|3.3
+Alternatörlü marş (ACG)|ACG starter, integrated starter generator|Hem elektrik üreten hem krankı çeviren alternatör. Ayrı marş motoru gerekmez. Mild hybrid’de kranka destek de verir.|3.3,11.2
 Kaçak akım|Parasitic drain|Kontak kapalıyken çekilen akım. Alarm ve takip cihazı aküyü bu yolla boşaltır.|3.3
 Multimetre|Multimeter|Gerilimi, akımı ve direnci ölçen el aleti.|3.3
 Kutup başı|Battery terminal|Kablonun aküye bağlandığı uç. Gevşerse marş dönmez.|3.3
@@ -488,7 +488,7 @@ Sigorta|Fuse|Akım fazla olunca eriyip devreyi kesen koruyucu.|3.3
 Regülatör (konjektör)|Regulator-rectifier|Alternatörün dalgalı akımını doğru akıma çevirir ve gerilimi yaklaşık 14,4 voltta sınırlar.|3.3
 Lityum akü|Lithium-ion starter battery|Kurşun aküden çok daha hafif akü. Uygun şarj cihazı ister.|3.3
 Marş motoru|Starter motor|Motoru çalıştırmak için krankı çeviren elektrik motoru.|3.3
-Start-stop|Idling stop, start-stop|Motosiklet durunca motoru durduran, gaz verince yeniden çalıştıran sistem.|3.3
+Start-stop|Idling stop, start-stop|Motosiklet durunca motoru durduran, gaz verince yeniden çalıştıran sistem.|3.3,11.2
 CAN hattı|CAN bus|Motosikletteki bilgisayarların aynı iki tel üzerinden konuştuğu ağ.|3.4
 Acil fren sinyali (ESS)|Emergency Stop Signal|Yüksek hızda çok sert fren yapılınca dört sinyali kendiliğinden hızla yakıp söndüren uyarı.|3.4
 Bükümlü tel çifti|Twisted pair|Paraziti azaltmak için birbirine sarılmış iki tel. CAN hattı böyle yapılır.|3.4
@@ -504,9 +504,9 @@ Immobilizer|Immobiliser, HISS|Kayıtlı anahtar tanınmadan motorun çalışmas�
 Arıza kodu|Diagnostic trouble code, OBD|Bilgisayarın hafızaya yazdığı ve teşhis cihazıyla okunan hata.|3.4
 TFT gösterge|TFT display|Renkli ekranlı gösterge.|3.4
 Smart Key (Akıllı Anahtar)|Smart Key|Cebinden çıkarmadan kontağı açmanı sağlayan elektronik anahtar.|3.4
-Elektrik motoru|Electric motor|Dönen manyetik alanla rotoru çeviren motor. Sıfır devirde tork verir.|11.1
-Batarya|Traction battery|Elektrikli motosikleti hareket ettiren büyük lityum paket. 12 voltluk küçük olana akü denir.|11.1
-İnvertör|Inverter|Bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çeviren ve gücü ayarlayan parça.|11.1
+Elektrik motoru|Electric motor|Dönen manyetik alanla rotoru çeviren motor. Sıfır devirde tork verir.|11.1,11.2
+Batarya|Traction battery|Elektrikli motosikleti hareket ettiren büyük lityum paket. 12 voltluk küçük olana akü denir.|11.1,11.2
+İnvertör|Inverter|Bataryanın doğru akımını motorun kullandığı üç fazlı alternatif akıma çeviren ve gücü ayarlayan parça.|11.1,11.2
 Batarya yönetim sistemi (BMS)|Battery management system|Her hücrenin gerilimini ve sıcaklığını izleyen, sınırda akımı kısan elektronik.|11.1
 Batarya hücresi|Battery cell|Bataryanın en küçük parçası. Lityum hücre yaklaşık 3,6 volttur.|11.1
 Batarya modülü|Battery module|Birbirine bağlanmış hücrelerden oluşan blok. Modüller paketi oluşturur.|11.1
@@ -518,7 +518,15 @@ Duvar ünitesi|Wallbox|Evde ya da iş yerinde kullanılan, prizden güçlü şar
 Üç fazlı akım|Three-phase current|Sırayla yükselip alçalan üç alternatif akım. Motorda dönen manyetik alanı kurar.|11.1
 Rotor|Rotor|Motorun ya da alternatörün dönen parçası.|11.1
 Yüksek gerilim|High voltage|Elektrikli motosikletin batarya ve motor devresi. Kabloları turuncudur, yetkisiz açılmaz.|11.1
-Rejeneratif fren (geri kazanım)|Regenerative braking|Yavaşlarken elektrik motorunun jeneratör gibi çalışıp bataryayı doldurması.|11.1
+Rejeneratif fren (geri kazanım)|Regenerative braking|Yavaşlarken elektrik motorunun jeneratör gibi çalışıp bataryayı doldurması.|11.1,11.2
+Hibrit motosiklet|Hybrid motorcycle|Benzinli motorla elektrik motorunu birlikte kullanan motosiklet.|11.2
+Tam hibrit|Strong hybrid, full hybrid|Yalnız elektrikle de yürüyebilen hibrit.|11.2
+Mild hybrid (hafif hibrit)|Mild hybrid|Küçük elektrik motorunun benzinli motora yalnız destek verdiği sistem. Tek başına yürütemez.|11.2
+Paralel hibrit|Parallel hybrid|Benzinli motorun da elektrik motorunun da tekeri çevirebildiği düzen.|11.2
+Seri hibrit|Series hybrid|Benzinli motorun yalnız jeneratörü çevirdiği, tekeri hep elektriğin döndürdüğü düzen.|11.2
+Seri-paralel hibrit|Series-parallel hybrid|Hıza ve gaza göre seri ya da paralel çalışabilen düzen.|11.2
+e-boost|e-boost|Elektrik motorunun gücünü birkaç saniyeliğine yükselten düğme. Kawasaki’nin adıdır.|11.2
+Jeneratör|Generator|Dönme hareketinden elektrik üreten makine. Elektrik motoru ters çalışınca jeneratör olur.|11.2,11.1
 Telelever|Telelever|BMW’nin fren kuvvetini ayrı bir kolla karşılayan ve dalmayı azaltan ön süspansiyonu.|7.
 `;
  const BOLUM=['','Motor','Hava ve yakıt','Ateşleme ve elektrik','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği','Elektrikli ve hibrit'];
