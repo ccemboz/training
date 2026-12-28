@@ -447,6 +447,7 @@ Mono kapak|Seat cowl|Yolcu selesinin yerine takılan kapak.|6.4
 Değişken supap zamanlaması|Variable valve timing, VVT|Supapların açılma zamanını ya da miktarını devre göre değiştiren sistem.|1.9,1.1
 VTEC|VTEC|Honda’nın değişken supap sistemi. Motosikletteki bilinen uygulamasında düşük devirde silindir başına iki, yüksek devirde dört supap çalışır.|1.9
 Faz değiştirici|Cam phaser|Zincir dişlisi ile eksantrik mili arasındaki parça. Mili dişliye göre birkaç derece çevirip supap zamanını erkene ya da geçe kaydırır.|1.9
+Yağ kumanda valfi|Oil control (spool) valve|Solenoidle açılan, motor yağını Hyper VTEC’in pimine ya da faz değiştiriciye yollayan valf.|1.9
 VVA|Variable Valve Actuation|Yamaha’nın iki emme kamı arasında geçen sistemi. Solenoid bir pimi iter, pim iki rocker arm’ı kilitler.|1.9
 ShiftCam|BMW ShiftCam|BMW’nin emme eksantrik milini yana kaydırarak supabın üstüne başka bir kam getiren sistemi.|1.9
 DVT|Desmodromic Variable Timing|Ducati’nin emme ve egzoz millerini yağ basıncıyla ayrı ayrı döndüren sistemi.|1.9
