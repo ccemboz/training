@@ -1,14 +1,16 @@
 {
   "code": "8.2",
   "name": "Hamur, desen ve işaretler",
-  "desc": "Silika ile karbon siyahının farkını, çift hamuru ve beş deseni karşılaştır. Aquaplaningi, basıncı ve M+S işaretinin anlamını öğren.",
+  "desc": "Silika ile karbon siyahının farkını, çift hamuru ve beş deseni karşılaştır. Yanaktaki işaretleri, balans noktasını, sibobu ve lastiğe basılan gazları öğren.",
   "lead": "Aynı siyah lastik neden yağmurda tutar, sıcakta kayar?",
   "title": "Kauçuğun içinden yola",
   "paragraphs": [
     "Kauçuk uzun zincirlerden oluşur. Kükürt zincirleri bağlar, karbon siyahı ve silika hamuru güçlendirir.",
     "Silika soğukta ve ıslakta iyi tutar. Karbon siyahı kuru yolda, yüksek sıcaklıkta ve aşınmada güçlüdür. Hamurun tarifi kullanım amacına göre değişir.",
     "Çift hamurlu lastikte ortada sert ve uzun ömürlü, omuzda yumuşak ve tutan karışım bulunur.",
-    "M+S üreticinin beyanıdır. Üç tepeli dağ içindeki kar tanesi, lastiğin karda test edildiğini gösterir."
+    "M+S üreticinin beyanıdır. Üç tepeli dağ içindeki kar tanesi, lastiğin karda test edildiğini gösterir.",
+    "Yanaktaki renkli nokta lastiğin en hafif yerini gösterir, sibop onun hizasına getirilir. Rengi markaya göre kırmızı ya da sarı olabilir.",
+    "Azot havadan biraz yavaş kaçar. Düzenli ölçtüğünde ikisi arasında hissedilir bir fark kalmaz."
   ],
   "image": "ders-8-2.webp",
   "alt": "Yan yana iki motosiklet lastiği: solda sığ oluklu yol lastiği, sağda iri bloklu macera lastiği.",
@@ -34,7 +36,19 @@
     [
       "Soğuk ve sıcak basınç",
       "https://www.michelin.ca/en/motorcycle/tips-and-advice/advice-motorcycle/tips-to-take-care-of-motorcycle-tires/check-your-tire-pressure"
+    ],
+    [
+      "Kırmızı nokta ve sibop · Continental",
+      "https://www.continental-tires.com/in/en/b2c/tire-knowledge/motorcycle-tyres-faqs"
+    ],
+    [
+      "Sibop iğnesi ve yüksek hız · Metzeler",
+      "https://www.metzeler.com/en-in/tech-safety/safety-maintenance"
+    ],
+    [
+      "Bir yıllık hava ve azot testi · Consumer Reports",
+      "https://www.consumerreports.org/cars/tires/should-you-use-nitrogen-in-your-car-tires-a6260003694/"
     ]
   ],
-  "updatedAt": "2026-12-24T08:10:21Z"
+  "updatedAt": "2026-12-28T22:10:20Z"
 }

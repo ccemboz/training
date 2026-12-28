@@ -361,7 +361,10 @@ Göbek|Hub|Jantın aks çevresinde dönen orta bölümü.|8.3,6.3,9.1,9.3
 Nipel|Spoke nipple|Tel jantta telin gerginliğini ayarlayan küçük somun.|8.3
 Mousse|Mousse|Arazi lastiğinin içine hava yerine konan köpük halka.|8.3
 Topuk kilidi|Rim lock|Düşük basınçta lastiğin jant üzerinde dönmesini önleyen pabuç.|8.3
-Sibop|Tyre valve|Lastiğe hava basılan tek yönlü valf.|8.3
+Sibop|Tyre valve|Lastiğe hava basılan tek yönlü valf.|8.2,8.3
+Balans noktası|Balance dot|Yanaktaki kırmızı ya da sarı boya. Motosiklet lastiğinde en hafif yeri gösterir, sibop bunun hizasına gelir.|8.2
+Sibop iğnesi|Valve core|Sibobun içindeki yaylı küçük valf. Sökülüp değiştirilebilir.|8.2
+Azot|Nitrogen|Lastiğe havanın yerine basılabilen kuru gaz. Biraz daha yavaş kaçar.|8.2
 Kampana fren|Drum brake|Pabuçları içeriden dönen kampanaya bastıran fren.|9.1
 Fren pabucu|Brake shoe|Kampananın içinde açılan, üzerinde balata taşıyan parça.|9.1
 Balata|Brake pad, lining|Diske ya da kampanaya sürterek yavaşlatan malzeme.|9.1,4.1,4.2,4.5,7.3,9.2,9.3,9.4,10.2
