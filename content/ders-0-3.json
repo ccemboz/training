@@ -1,0 +1,31 @@
+{
+  "code": "0.3",
+  "updatedAt": "2026-12-29T09:25:31Z",
+  "name": "Ölçüler ve teknik tablo okuma",
+  "desc": "Sele yüksekliği, dingil mesafesi, güç, tork ve menzil ne anlatır? Boyunu gir, ayağın yere basıyor mu gör. Beş gerçek modelin teknik tablosunu çöz.",
+  "lead": "Katalogdaki sayılar sana ne söyler?",
+  "image": "ders-0-3.webp",
+  "alt": "Aynı motosikletin üstünde üç sürücü: iki ayağı yerde, parmak ucunda ve tek ayağı yerde.",
+  "title": "Ölçüye dokun, fotoğrafta gör",
+  "paragraphs": [
+    "Sele yüksekliği, dingil mesafesi ve yerden yükseklik motosikletin sana uyup uymadığını söyler. Selenin genişliği de en az yüksekliği kadar etkiler.",
+    "Güç, tork ile devrin çarpımıdır. Bu yüzden tork erken, güç daha yüksek devirde doruğa çıkar. 1 kW, 1,36 PS eder.",
+    "Menzili bulmak için depoyu 100 km’deki tüketime böl, 100 ile çarp. Taşıma sınırına sen, yolcun ve eşyan birlikte girer."
+  ],
+  "exercise": "Boyunu gir bölümünde kendi boyunu ve bacak içi ölçünü yaz. Beş motosikletten hangisinde iki ayağın da tam basıyor?",
+  "note": "Sayılar üretici ve yayın değerleridir, 28 Aralık 2026’da kontrol edildi. Fotoğraflar yapay zekâyla üretildi. Ayak hesabı yaklaşıktır.",
+  "sources": [
+    [
+      "PCX125 teknik bilgileri · Honda",
+      "https://www.honda.co.uk/motorcycles/range/scooter/pcx-125/specifications.html"
+    ],
+    [
+      "R 1300 GS teknik bilgileri · BMW Motorrad",
+      "https://www.bmw-motorrad.ie/en/models/adventure/r1300gs/technicaldata.html"
+    ],
+    [
+      "Kısa boylu sürücü rehberi · Honda",
+      "https://www.honda.co.uk/engineroom/bikes/our-ultimate-riding-guide-for-shorter-riders/"
+    ]
+  ]
+}

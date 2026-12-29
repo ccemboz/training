@@ -1,5 +1,5 @@
 {
-  "latest": "0.2",
+  "latest": "0.3",
   "first": 0,
   "chapters": [
     [
@@ -119,6 +119,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "0.3",
+      "name": "Ölçüler ve teknik tablo okuma",
+      "desc": "Sele yüksekliği, dingil mesafesi, güç, tork ve menzil ne anlatır? Boyunu gir, ayağın yere basıyor mu gör. Beş gerçek modelin teknik tablosunu çöz.",
+      "updatedAt": "2026-12-29T09:25:31Z",
+      "image": "ders-0-3.webp",
+      "alt": "Aynı motosikletin üstünde üç sürücü: iki ayağı yerde, parmak ucunda ve tek ayağı yerde.",
+      "chapter": "Motosiklet 101",
+      "file": "ders-0-3-olculer-teknik-tablo.html",
+      "model": true,
+      "json": "content/ders-0-3.json",
+      "search": "Ölçüler ve teknik tablo okuma Sele yüksekliği, dingil mesafesi, güç, tork ve menzil ne anlatır? Boyunu gir, ayağın yere basıyor mu gör. Beş gerçek modelin teknik tablosunu çöz. Katalogdaki sayılar sana ne söyler? Ölçüye dokun, fotoğrafta gör Sele yüksekliği, dingil mesafesi ve yerden yükseklik motosikletin sana uyup uymadığını söyler. Selenin genişliği de en az yüksekliği kadar etkiler. Güç, tork ile devrin çarpımıdır. Bu yüzden tork erken, güç daha yüksek devirde doruğa çıkar. 1 kW, 1,36 PS eder. Menzili bulmak için depoyu 100 km’deki tüketime böl, 100 ile çarp. Taşıma sınırına sen, yolcun ve eşyan birlikte girer."
+    },
     {
       "code": "0.2",
       "name": "Türler ve segmentler",
