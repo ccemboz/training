@@ -1,5 +1,5 @@
 {
-  "latest": "0.3",
+  "latest": "0.4",
   "first": 0,
   "chapters": [
     [
@@ -119,6 +119,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "0.4",
+      "name": "Araç sınıfları, ehliyet ve masraflar",
+      "desc": "L1e’den L7e’ye araç sınıfları, ehliyet yaşları ve sınırları, B ehliyetiyle 125 cc, vergi, sigorta, muayene ve zorunlu ekipman.",
+      "updatedAt": "2026-12-29T11:32:31Z",
+      "image": "ders-0-4.webp",
+      "alt": "Aynı stüdyoda moped, motosiklet, önde iki tekerli scooter ve dört tekerli küçük şehir aracı.",
+      "chapter": "Motosiklet 101",
+      "file": "ders-0-4-siniflar-ehliyet-masraf.html",
+      "model": true,
+      "json": "content/ders-0-4.json",
+      "search": "Araç sınıfları, ehliyet ve masraflar L1e’den L7e’ye araç sınıfları, ehliyet yaşları ve sınırları, B ehliyetiyle 125 cc, vergi, sigorta, muayene ve zorunlu ekipman. Hangi araca, hangi ehliyetle binersin? Araca dokun, sınıfını gör Hafif araçlar L harfiyle başlayan yedi sınıfa ayrılır. İki tekerli motosiklet L3e’dir ve güce göre A1, A2 ve A diye bölünür. Ehliyet sınıfları da bu ayrımı izler. A1 ve M 16, A2 18 yaşında alınır. A için iki yıllık A2 ile 20 yaş, doğrudan 24 yaş gerekir. En az iki yıllık B ehliyeti olan, kısa bir eğitim ve sınavla 125 cc’ye binebilir. 2026’da yeni bir 125 cc’nin vergisi 1.069 TL. Trafik sigortası tavanı ise yeni başlayan için bunun yedi katından fazla."
+    },
     {
       "code": "0.3",
       "name": "Ölçüler ve teknik tablo okuma",

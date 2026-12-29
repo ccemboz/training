@@ -15,9 +15,18 @@ Yaş ağırlık|Wet weight, kerb weight|Bütün sıvıları ve yakıtıyla yola 
 Taşıma kapasitesi|Payload, maximum load|Sürücü, yolcu, eşya ve aksesuarların toplam ağırlık sınırı.|0.3
 Kilovat (kW)|Kilowatt|Güç birimi. 1 kW, 1,36 PS ya da 1,34 hp eder.|0.3
 Krank gücü|Crank power|Motorun çıkışında ölçülen güç. Kataloglarda yazan budur, arka tekerde ölçülen değer daha düşük çıkar.|0.3
+L sınıfı|L-category vehicle|Avrupa’da ve Türkiye’de moped, motosiklet, üç ve hafif dört tekerli araçların ortak sınıfı. L1e’den L7e’ye kadar gider.|0.4
+A1 ehliyeti|A1 licence|16 yaşında alınır. 125 cc’ye ve 11 kW’a kadar motosikletleri kapsar.|0.4
+A2 ehliyeti|A2 licence|18 yaşında alınır. 35 kW’a kadar motosikletleri kapsar.|0.4
+A ehliyeti|A licence|Bütün motosikletleri kapsar. İki yıllık A2 ile 20, doğrudan 24 yaşında alınır.|0.4
+B1 ehliyeti|B1 licence|15 kW’a kadar dört tekerli motosikletlerin ehliyeti. 16 yaşında alınır.|0.4
+MTV|Motor vehicle tax|Motorlu taşıtlar vergisi. Motosiklette motor hacmine ve yaşa göre yılda iki taksitle ödenir.|0.4
+Trafik sigortası|Compulsory third-party insurance|Karşı tarafa verdiğin zararı ödeyen zorunlu sigorta. Kendi motosikletini kapsamaz.|0.4
+Hasarsızlık basamağı|No-claims level|Sigorta fiyatını belirleyen 0–8 arası basamak. Yeni başlayan 4’ten girer, hasarsız geçen yıllar indirim getirir.|0.4
+Sürekli güç|Continuous rated power|Elektrik motorunun ısınmadan uzun süre verebildiği güç. Ehliyet hesabında bu geçer.|0.4
 Scooter|Scooter|Önü açık, ayakların düz tabana bastığı motosiklet. Vitesi çoğunda kendiliğinden değişir.|0.2,4.5
 Cub|Underbone, step-through|Alçak gövdeli, küçük hacimli motosiklet. Vites pedalla değişir, debriyaj kendiliğinden açılır.|0.2
-Moped|Moped|50 cc’yi ve 45 km/h’yi geçmeyen hafif araç sınıfı. Gövdesi çoğunda scooter gibidir.|0.2
+Moped|Moped|50 cc’yi ve 45 km/h’yi geçmeyen hafif araç sınıfı. Gövdesi çoğunda scooter gibidir.|0.2,0.4
 Maxi scooter|Maxi scooter|Büyük hacimli, otoyola uygun scooter.|0.2
 Naked|Naked, roadster|Karenajı olmayan, motoru ve şasisi görünen yol motosikleti.|0.2
 Supersport|Supersport|Yarış motosikletine en yakın, tam karenajlı ve alçak gidonlu tür.|0.2
