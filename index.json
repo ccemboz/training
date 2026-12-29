@@ -1,6 +1,16 @@
 {
-  "latest": "8.2",
+  "latest": "0.2",
+  "first": 0,
   "chapters": [
+    [
+      "Motosiklet 101",
+      [
+        "Motosikletle tanışma",
+        "Türler ve segmentler",
+        "Ölçüler ve teknik tablo okuma",
+        "Araç sınıfları, ehliyet ve masraflar"
+      ]
+    ],
     [
       "Motor",
       [
@@ -109,6 +119,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "0.2",
+      "name": "Türler ve segmentler",
+      "desc": "On altı motosiklet türünü fotoğraflarla tanı. Parçaların nasıl değiştiğini, oturuşu, artılarını ve eksilerini gör.",
+      "updatedAt": "2026-12-29T08:01:14Z",
+      "image": "ders-0-2.webp",
+      "alt": "Yan yana scooter, naked, adventure, supersport ve custom motosikletler.",
+      "chapter": "Motosiklet 101",
+      "file": "ders-0-2-turler-segmentler.html",
+      "model": true,
+      "json": "content/ders-0-2.json",
+      "search": "Türler ve segmentler On altı motosiklet türünü fotoğraflarla tanı. Parçaların nasıl değiştiğini, oturuşu, artılarını ve eksilerini gör. Aynı motosiklet nasıl başka bir türe dönüşür? Türe dokun, parçalar değişsin Tür, motosikletin nerede ve nasıl sürüleceğini anlatır. Gidon, sele, karenaj ve tekerlekler değişince motosikletin karakteri de değişir. Naked, supersport, sport touring, touring, adventure, on-off, custom, LMC (hafif motosiklet), cub, scooter ve big scooter en sık gördüğün türlerdir. Motokros, supermoto, trial, cafe racer ve scrambler da derste. cc motorun hacmidir, gücü değil. Aynı hacimdeki iki motosikletin gücü çok farklı olabilir."
+    },
     {
       "code": "8.2",
       "name": "Hamur, desen ve işaretler",

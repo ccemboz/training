@@ -1,5 +1,15 @@
 {
+  "first": 0,
   "chapters": [
+    [
+      "Motosiklet 101",
+      [
+        "Motosikletle tanışma",
+        "Türler ve segmentler",
+        "Ölçüler ve teknik tablo okuma",
+        "Araç sınıfları, ehliyet ve masraflar"
+      ]
+    ],
     [
       "Motor",
       [
@@ -108,6 +118,7 @@
     ]
   ],
   "models": {
+    "0.2": "ders-0-2-turler-segmentler.html",
     "1.1": "ders-1-1-tek-silindir.html",
     "1.2": "ders-1-2-iki-zamanli-motor.html",
     "1.3": "ders-1-3-paralel-iki-silindir.html",

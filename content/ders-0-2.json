@@ -1,0 +1,31 @@
+{
+  "code": "0.2",
+  "updatedAt": "2026-12-29T08:01:14Z",
+  "name": "Türler ve segmentler",
+  "desc": "On altı motosiklet türünü fotoğraflarla tanı. Parçaların nasıl değiştiğini, oturuşu, artılarını ve eksilerini gör.",
+  "lead": "Aynı motosiklet nasıl başka bir türe dönüşür?",
+  "image": "ders-0-2.webp",
+  "alt": "Yan yana scooter, naked, adventure, supersport ve custom motosikletler.",
+  "title": "Türe dokun, parçalar değişsin",
+  "paragraphs": [
+    "Tür, motosikletin nerede ve nasıl sürüleceğini anlatır. Gidon, sele, karenaj ve tekerlekler değişince motosikletin karakteri de değişir.",
+    "Naked, supersport, sport touring, touring, adventure, on-off, custom, LMC (hafif motosiklet), cub, scooter ve big scooter en sık gördüğün türlerdir. Motokros, supermoto, trial, cafe racer ve scrambler da derste.",
+    "cc motorun hacmidir, gücü değil. Aynı hacimdeki iki motosikletin gücü çok farklı olabilir."
+  ],
+  "exercise": "Karşılaştır bölümünde supersport ile custom’u seç, sürücüyle göster. Sırtın ve ayakların nasıl yer değiştirdiğine bak.",
+  "note": "Görseller yapay zekâyla üretildi, gerçek model değildir. Yol puanları bizim değerlendirmemizdir.",
+  "sources": [
+    [
+      "Motosiklet türleri",
+      "https://en.wikipedia.org/wiki/Types_of_motorcycles"
+    ],
+    [
+      "Türler rehberi · Bennetts BikeSocial",
+      "https://www.bennetts.co.uk/bikesocial/news-and-views/advice/new-riders-and-training/types-of-motorcycles-guide"
+    ],
+    [
+      "Türler ve oturuşlar · Ultimate Motorcycling",
+      "https://ultimatemotorcycling.com/?p=215887"
+    ]
+  ]
+}

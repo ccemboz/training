@@ -7,9 +7,9 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "content"
 CAT = json.loads((ROOT/"scripts/catalog.json").read_text(encoding="utf8"))
-ALLOWED = {f"{i}.{j}":topic for i,(topic,titles) in enumerate(CAT["chapters"],1)
+ALLOWED = {f"{i}.{j}":topic for i,(topic,titles) in enumerate(CAT["chapters"],CAT["first"])
            for j,_ in enumerate(titles,1)}
-LESSON = r"ders-[1-9][0-9]?-[1-9][0-9]?\.json"
+LESSON = r"ders-(?:0|[1-9][0-9]?)-[1-9][0-9]?\.json"
 IMAGE = r"[a-z0-9][a-z0-9_-]{0,79}\.webp"
 FIELDS = set("code updatedAt name desc lead image alt title paragraphs exercise note sources".split())
 
@@ -88,7 +88,7 @@ def index(stage):
             "search":" ".join([d["name"],d["desc"],d["lead"],d["title"],*d["paragraphs"]])})
     require(set(CAT["models"])<={r["code"] for r in rows} and (stage/"hero.webp").is_file(),"Missing core content")
     rows.sort(key=lambda r:(r["updatedAt"],r["code"]),reverse=True)
-    return json.dumps({"latest":rows[0]["code"],"chapters":CAT["chapters"],"lessons":rows},ensure_ascii=False,indent=2)+"\n"
+    return json.dumps({"latest":rows[0]["code"],"first":CAT["first"],"chapters":CAT["chapters"],"lessons":rows},ensure_ascii=False,indent=2)+"\n"
 
 def main():
     p=argparse.ArgumentParser()

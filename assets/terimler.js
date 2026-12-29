@@ -6,6 +6,28 @@
 (()=>{
  'use strict';
  const VERI=`
+Motosiklet|Motorcycle|İki tekerlekli motorlu taşıtların genel adı. Dar anlamda, bacağını selenin üstünden atarak bindiğin ve vitesini kendin değiştirdiğin tür.|0.2
+Scooter|Scooter|Önü açık, ayakların düz tabana bastığı motosiklet. Vitesi çoğunda kendiliğinden değişir.|0.2,4.5
+Cub|Underbone, step-through|Alçak gövdeli, küçük hacimli motosiklet. Vites pedalla değişir, debriyaj kendiliğinden açılır.|0.2
+Moped|Moped|50 cc’yi ve 45 km/h’yi geçmeyen hafif araç sınıfı. Gövdesi çoğunda scooter gibidir.|0.2
+Maxi scooter|Maxi scooter|Büyük hacimli, otoyola uygun scooter.|0.2
+Naked|Naked, roadster|Karenajı olmayan, motoru ve şasisi görünen yol motosikleti.|0.2
+Supersport|Supersport|Yarış motosikletine en yakın, tam karenajlı ve alçak gidonlu tür.|0.2
+Sport touring|Sport touring|Hızlı uzun yol için yarım ya da tam karenajlı, çanta takılabilen tür.|0.2
+Touring|Touring|Büyük siperli, çantalı, uzun yolda sürücü ve yolcu rahatlığına göre yapılmış tür.|0.2
+Adventure|Adventure, ADV|Uzun yola ve bozuk zemine birlikte uygun, yüksek ve korumalı tür.|0.2
+On-off|Dual sport, enduro|Yolda da arazide de sürülebilen, hafif, farlı ve plakalı motosiklet.|0.2
+Custom|Cruiser, chopper|Alçak seleli, ayaklıkları çoğunda önde olan, rahat sürüşlü tür.|0.2
+LMC|Light motorcycle|Hafif motosiklet. Çoğu 125 cc’dir.|0.2
+Motokros|Motocross, MX|Kapalı toprak pistte yarışmak için yapılan, trafiğe çıkamayan motosiklet.|0.2
+Supermoto|Supermoto|Arazi gövdesine 17 inç jant, yol lastiği ve büyük fren takılmış tür.|0.2
+Trial|Trials|Engelleri ayak yere değmeden, ayakta geçmek için yapılan selesiz motosiklet.|0.2
+Cafe racer|Café racer|1960’ların Londra’sından gelen, alçak gidonlu ve tek seleli stil.|0.2
+Scrambler|Scrambler|Yol motosikletinin yüksek egzoz ve hafif dişli lastikle toprağa uyarlanmış hâli.|0.2
+Oturuş üçgeni|Ergonomic triangle|El, kalça ve ayağın birbirine göre yeri. Sürücünün ne kadar eğileceğini belirler.|0.2
+Vites pedalı|Shift lever|Sol ayakla vites küçültüp büyüttüğün pedal.|4.3
+Arka fren pedalı|Rear brake pedal|Motosiklette sağ ayakla bastığın fren.|9.1
+Sele|Seat|Sürücünün ve yolcunun oturduğu yer.|0.2
 Alt ölü nokta (AÖN)|Bottom dead centre, BDC|Pistonun krank miline en yakın olduğu uç konum.|1.1,1.2
 Üst ölü nokta (ÜÖN)|Top dead centre, TDC|Pistonun silindir kapağına en yakın olduğu uç konum.|1.1,1.2,3.2
 Piston|Piston|Silindirin içinde inip çıkar. Yanma basıncını biyel üzerinden krank miline iletir.|1.1
@@ -555,7 +577,7 @@ Göbekten yönlendirme|Hub-centre steering|Dönme ekseni ön tekerin göbeğinde
 LMW|Leaning Multi Wheel|Yamaha’nın birlikte yatan çok tekerli düzenine verdiği ad. Tricity ve Niken’de vardır.|7.5
 Yatma kilidi|Roll lock, tilt lock|Üç tekerlinin düşük hızda dik kalmasını sağlayan kilit.|7.5
 `;
- const BOLUM=['','Motor','Hava ve yakıt','Ateşleme ve elektrik','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği','Elektrikli ve hibrit'];
+ const BOLUM=['Motosiklet 101','Motor','Hava ve yakıt','Ateşleme ve elektrik','Aktarma','Son tahrik','Şasi','Süspansiyon','Lastik','Fren','Sürüş elektroniği','Elektrikli ve hibrit'];
  const sade=s=>s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').trim();
  const kacis=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const terimler=VERI.trim().split('\n').map(l=>{const[ad,en,ac,d]=l.split('|'),dd=d.split(','),ders=dd[0];return{ad,en,ac,dd,ders:/\.\d/.test(ders)?ders:'',bolum:+ders.split('.')[0]}})
@@ -596,7 +618,7 @@ Yatma kilidi|Roll lock, tilt lock|Üç tekerlinin düşük hızda dik kalmasın�
  function kur(){
   const ev=document.createElement('div');document.body.append(ev);kok=ev.attachShadow({mode:'open'});
   const varmi=buDers&&terimler.some(t=>t.dd.includes(buDers));secim=varmi?'ders':'';
-  kok.innerHTML='<style>'+CSS+'</style><dialog aria-labelledby="b"><div class="ust"><div class="bas"><h2 id="b">Terimler<small aria-live="polite"></small></h2><button class="kapat" aria-label="Sözlüğü kapat">×</button></div><input type="search" placeholder="Türkçe ya da İngilizce ara" aria-label="Sözlükte ara"><div class="cip">'+(varmi?'<button data-b="ders">Bu derste</button>':'')+'<button data-b="">Tümü</button>'+BOLUM.slice(1).map((b,i)=>'<button data-b="'+(i+1)+'">'+b+'</button>').join('')+'</div></div><ul tabindex="0" aria-label="Terim listesi"></ul></dialog>';
+  kok.innerHTML='<style>'+CSS+'</style><dialog aria-labelledby="b"><div class="ust"><div class="bas"><h2 id="b">Terimler<small aria-live="polite"></small></h2><button class="kapat" aria-label="Sözlüğü kapat">×</button></div><input type="search" placeholder="Türkçe ya da İngilizce ara" aria-label="Sözlükte ara"><div class="cip">'+(varmi?'<button data-b="ders">Bu derste</button>':'')+'<button data-b="">Tümü</button>'+BOLUM.map((b,i)=>'<button data-b="'+i+'">'+b+'</button>').join('')+'</div></div><ul tabindex="0" aria-label="Terim listesi"></ul></dialog>';
   dlg=kok.querySelector('dialog');ara=kok.querySelector('input');liste=kok.querySelector('ul');
   ara.oninput=ciz;kok.querySelector('.kapat').onclick=()=>dlg.close();
   kok.querySelector('.cip').onclick=e=>{const b=e.target.closest('button');if(b){secim=b.dataset.b;ara.value='';ciz()}};
