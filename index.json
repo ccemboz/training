@@ -1,11 +1,11 @@
 {
-  "latest": "0.4",
+  "latest": "0.1",
   "first": 0,
   "chapters": [
     [
       "Motosiklet 101",
       [
-        "Motosikletle tanışma",
+        "Motosikletin tarihi",
         "Türler ve segmentler",
         "Ölçüler ve teknik tablo okuma",
         "Araç sınıfları, ehliyet ve masraflar"
@@ -119,6 +119,19 @@
     ]
   ],
   "lessons": [
+    {
+      "code": "0.1",
+      "name": "Motosikletin tarihi",
+      "desc": "1885’ten bugüne 53 durak. İlk disk fren, ilk ABS, ilk 300 km/h ve scooter’dan adventure’a türlerin doğuşu.",
+      "updatedAt": "2026-12-29T18:32:50Z",
+      "image": "ders-0-1.webp",
+      "alt": "Dört dönemden dört motosiklet: 1885 Daimler Reitwagen, Vespa, Honda CB750 ve Ducati Multistrada V4.",
+      "chapter": "Motosiklet 101",
+      "file": "ders-0-1-motosikletin-tarihi.html",
+      "model": true,
+      "json": "content/ders-0-1.json",
+      "search": "Motosikletin tarihi 1885’ten bugüne 53 durak. İlk disk fren, ilk ABS, ilk 300 km/h ve scooter’dan adventure’a türlerin doğuşu. Yarım beygirlik ahşap gövdeden 605 km/h’ye nasıl geldik? Aşağı kaydır, yıllar aksın İlk benzinli motosiklet 1885’te yapıldı. Gövdesi ahşaptı, motoru yarım beygirdi, süspansiyonu yoktu. Bugün her motosiklette gördüğümüz disk fren seri üretime 1962’de bir scooter’la girdi. İlk ABS 1988’de, ilk viraj ABS’si 2014’te geldi. Derste hız rekorları, eskiyle yeninin karşılaştırması ve hangi teknolojinin ilk hangi motosiklette kullanıldığını gösteren aranabilir bir liste var."
+    },
     {
       "code": "0.4",
       "name": "Araç sınıfları, ehliyet ve masraflar",

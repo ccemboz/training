@@ -4,7 +4,7 @@
     [
       "Motosiklet 101",
       [
-        "Motosikletle tanışma",
+        "Motosikletin tarihi",
         "Türler ve segmentler",
         "Ölçüler ve teknik tablo okuma",
         "Araç sınıfları, ehliyet ve masraflar"
@@ -118,6 +118,7 @@
     ]
   ],
   "models": {
+    "0.1": "ders-0-1-motosikletin-tarihi.html",
     "0.2": "ders-0-2-turler-segmentler.html",
     "0.3": "ders-0-3-olculer-teknik-tablo.html",
     "0.4": "ders-0-4-siniflar-ehliyet-masraf.html",

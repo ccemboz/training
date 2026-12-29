@@ -1,0 +1,31 @@
+{
+  "code": "0.1",
+  "updatedAt": "2026-12-29T18:32:50Z",
+  "name": "Motosikletin tarihi",
+  "desc": "1885’ten bugüne 53 durak. İlk disk fren, ilk ABS, ilk 300 km/h ve scooter’dan adventure’a türlerin doğuşu.",
+  "lead": "Yarım beygirlik ahşap gövdeden 605 km/h’ye nasıl geldik?",
+  "image": "ders-0-1.webp",
+  "alt": "Dört dönemden dört motosiklet: 1885 Daimler Reitwagen, Vespa, Honda CB750 ve Ducati Multistrada V4.",
+  "title": "Aşağı kaydır, yıllar aksın",
+  "paragraphs": [
+    "İlk benzinli motosiklet 1885’te yapıldı. Gövdesi ahşaptı, motoru yarım beygirdi, süspansiyonu yoktu.",
+    "Bugün her motosiklette gördüğümüz disk fren seri üretime 1962’de bir scooter’la girdi. İlk ABS 1988’de, ilk viraj ABS’si 2014’te geldi.",
+    "Derste hız rekorları, eskiyle yeninin karşılaştırması ve hangi teknolojinin ilk hangi motosiklette kullanıldığını gösteren aranabilir bir liste var."
+  ],
+  "exercise": "“Hangisi önce geldi?” oyununu oyna. On turda kaç doğru yapabiliyorsun?",
+  "note": "Görseller yapay zekâyla üretildi, küçük parçalar ve yazılar gerçeğinden farklı olabilir. Eski dönemde bazı ilkler için kaynaklar anlaşamıyor.",
+  "sources": [
+    [
+      "Motosikletin zaman çizelgesi · Wikipedia",
+      "https://en.wikipedia.org/wiki/Timeline_of_motorized_bicycle_history"
+    ],
+    [
+      "On bir motosiklet yeniliği · Bare Bones",
+      "https://barebonesmc.com/11-motorcycle-innovations-that-changed-the-industry-forever/"
+    ],
+    [
+      "BMW Motorrad kilometre taşları",
+      "https://www.bmwmotorcycles.com/en/engineering/innovation-overview/innovation/milestones.html"
+    ]
+  ]
+}
